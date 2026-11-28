@@ -91,7 +91,7 @@ MENU_LINKS = [("index.html", "Início"), ("lofts.html", "Nossos Lofts-Spa"), ("m
 def menu_html():
     links = "".join('<a href="%s">%s</a>' % (h, n) for h, n in MENU_LINKS)
     return ('<details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></summary>'
-            '<div class="menu-panel" role="navigation" aria-label="Menu principal">%s<a class="cta" href="index.html#calendario">Reservar</a></div></details>' % links)
+            '<div class="menu-panel" role="navigation" aria-label="Menu principal">%s<a class="cta" href="lofts.html#calendario">Reservar</a></div></details>' % links)
 
 
 def links_html():
@@ -100,7 +100,7 @@ def links_html():
 
 
 def rodape_nav():
-    return '<nav class="rodape-nav" aria-label="Rodapé">%s</nav>' % "".join('<a href="%s">%s</a>' % (h, n) for h, n in MENU_LINKS + [("index.html#calendario", "Reservar")])
+    return '<nav class="rodape-nav" aria-label="Rodapé">%s</nav>' % "".join('<a href="%s">%s</a>' % (h, n) for h, n in MENU_LINKS + [("lofts.html#calendario", "Reservar")])
 
 
 def rodape_html():
@@ -139,14 +139,14 @@ BASE_HTML = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
-<link rel="stylesheet" href="assets/paginas.css?v=12">
+<link rel="stylesheet" href="assets/paginas.css?v=48">
 <link rel="stylesheet" href="assets/menu.css?v=2">
 </head>
 <body>
 <header class="nav"><div class="wrap">
   <div class="nav-left"><!--MENU--><!--/MENU--><a class="logo" href="index.html" aria-label="Kaá Ipira Vila Spa, início"><img src="assets/logo-verde.png" alt="Kaá Ipira"><span class="vila-h">Vila Spa</span></a></div>
   <!--LINKS--><!--/LINKS-->
-  <a class="btn" href="index.html#calendario">Reservar</a>
+  <a class="btn" href="lofts.html#calendario">Reservar</a>
 </div></header>
 <main>
 {CONTEUDO}
