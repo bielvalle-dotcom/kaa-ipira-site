@@ -939,6 +939,8 @@ header#nav .navbtns .btn.btn-lofts:hover, header#nav .navbtns .btn.btn-lofts:act
   #detalhes .poema-ilus .b7 { top: 735px !important; left: 215px !important; width: 62px; transform: rotate(-6deg); }
 }
 .poema-ilus .borb-lado { display: none; }
+.poema-ilus .borb-am { display: none !important; }
+.poema-ilus .kx-emenda { display: none; }
 @media (min-width: 701px) {
   .mason.c4 .poema-ilus { top: 403px !important; }
   #detalhes .poema-ilus > img:not(.borb) { clip-path: inset(0 0 30.5% 0); -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 64%, transparent 71%), linear-gradient(to right, transparent 0, #000 16%, #000 80%, transparent 100%) !important; mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 64%, transparent 71%), linear-gradient(to right, transparent 0, #000 16%, #000 80%, transparent 100%) !important; }
@@ -1354,6 +1356,296 @@ main .wrap { max-width: 1100px; }
 #detalhes .poema > .pm-wash { display: none !important; }
 .poema-fig img { mix-blend-mode: normal !important; }
 </style>
+<style>
+/* Computador: aquarela do ofurô menor, na borda direita da foto abaixo; seis itens distribuídos até a base dela */
+@media (min-width: 981px) {
+  .kx-self { align-items: stretch !important; }
+  .kx-self > .kx-aq { justify-self: end; width: 430px; max-width: 100%; align-self: start; margin-right: -4px; }
+  .kx-self > .kx-lado { align-self: stretch !important; margin: 16px 0 14px !important; display: flex !important; flex-direction: column; justify-content: space-between; gap: 28px !important; }
+  .kx-lado .kx-ext { flex: 1; display: flex !important; flex-direction: column; justify-content: flex-end; align-items: center; gap: 26px !important; }
+  .kx-lado .kx-ext ul { max-width: 460px !important; gap: 36px 16px !important; }
+  .kx-lado .kx-ext li { font-size: .86rem !important; gap: 10px !important; }
+  .kx-lado .kx-ico { width: 92px !important; height: 92px !important; }
+  .kx-lado .kx-ico svg { width: 60px !important; height: 60px !important; }
+  #selfspa .wrap > .kx-self + .selfpics { margin-top: 36px !important; }
+}
+</style>
+<style>
+/* Sem o fundo rosa atrás da mulher da borboleta (fica só o da aquarela das casas) */
+.kx-borb .kx-rosa { display: none !important; }
+</style>
+<style>
+/* Mais respiro entre o texto de "Estilo e bem-estar" e a fita da foto da banheira */
+.historia .kx-txt { margin-bottom: 80px; }
+@media (max-width: 700px) { .historia .kx-txt { margin-bottom: 62px; } }
+/* Botões com "Saiba mais" pequeno em cima */
+.kx-cta { display: grid; justify-items: center; gap: 3px; }
+.kx-cta > span { font-style: italic; font-size: .82rem; line-height: 1.2; letter-spacing: .03em; color: var(--olive); }
+.kx-cta a.btn.kx-more { min-height: 0 !important; width: auto !important; padding: 10px 20px !important; font-size: .72rem !important; line-height: 1.3 !important; }
+.kx-equip .kx-cta { margin-top: 12px; }
+/* celular: mulher sentada mais longe do botão e mais perto das fotos */
+@media (max-width: 700px) {
+  main .kx-mato > .figs { margin-top: 48px !important; }
+  main .kx-mato { margin-bottom: -26px; }
+}
+/* computador: a coluna do botão continua terminando na base da foto da banheira */
+@media (min-width: 901px) {
+  main .kx-eq li img { height: 134px; }
+  main .kx-eq li:last-child img { height: 117px; }
+}
+@media (min-width: 901px) and (max-width: 1099px) {
+  main .kx-eq li img { height: 96px; }
+  main .kx-eq li:last-child img { height: 84px; }
+}
+/* computador: botões um pouco maiores e mais respiro entre os ícones e o "Saiba mais" */
+@media (min-width: 701px) {
+  .kx-cta { gap: 5px; }
+  .kx-cta > span { font-size: .92rem; }
+  .kx-cta a.btn.kx-more { padding: 15px 34px !important; font-size: .84rem !important; }
+  main .kx-equip .kx-cta { margin-top: 30px; }
+}
+/* computador: aquarelas menores para o botão terminar na base da foto da banheira */
+@media (min-width: 901px) {
+  .kx-equip { gap: 8px; }
+  .kx-equip .kx-cta { margin-top: 12px; }
+  .kx-eq li img { height: 144px; }
+  .kx-eq li:last-child img { height: 125px; margin-bottom: 6px; }
+}
+</style>
+<style>
+/* ---------- Aquarelas trocadas: borboleta acima das fotos, mulher sentada sobre o ramo ---------- */
+main .kx-mato > .figs .kx-borb { position: relative; width: min(66%, 300px); margin: 0 auto; }
+.kx-mato > .figs .kx-voa { position: absolute; z-index: 2; height: auto; pointer-events: none; transform: rotate(-14deg); }
+.kx-mato > .figs .kx-voa.v1 { width: 40px; left: 4%; right: auto; top: 6px; }
+.kx-mato > .figs .kx-voa.v2 { width: 52px; left: auto; right: 4%; top: 96px; transform: rotate(10deg); }
+.kx-senta { position: relative; z-index: 0; width: min(80%, 340px); margin: 0 auto -30px; }
+.kx-senta .kx-sentada { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+@media (min-width: 701px) { .kx-senta { width: 360px; max-width: 100%; margin-bottom: -36px; } }
+@media (max-width: 700px) {
+  main .kx-mato { margin-bottom: 14px; }
+  /* mulher das lavandas menor e passagem suave do branco para o fim da página */
+  main #detalhes .poema-ilus { max-width: 250px; }
+  main #detalhes .poema-ilus .b6 { top: 70px; width: 48px; }
+  main #detalhes .poema-ilus .b7 { top: 282px; width: 42px; left: -26px; }
+  body main #detalhes.detalhes { background: linear-gradient(#fff 0, #fff calc(100% - 320px), var(--paper) 100%) !important; }
+  body main .mato.section.mato2 { background: linear-gradient(#F4EFDF 0, #F7F3E7 110px, #FBF9F2 230px, #fff 400px) !important; }
+}
+/* TESTE (celular): aquarela da borboleta entre o texto e o botão da matoterapia, mancha bem clarinha */
+@media (max-width: 700px) {
+  body main #matoterapia .kx-mato { display: flex !important; flex-direction: column; align-items: center; gap: 0 !important; margin-bottom: -8px !important; }
+  body main #matoterapia .kx-mato > .txt { display: contents !important; }
+  body main #matoterapia .kx-mato .txt > .vine { order: 1; }
+  body main #matoterapia .kx-mato .txt > h2 { order: 2; margin-top: 16px; }
+  body main #matoterapia .kx-mato .txt > .lede { order: 3; margin-top: 16px; }
+  body main #matoterapia .kx-mato > .figs { order: 4 !important; margin: 10px auto 0 !important; }
+  body main #matoterapia .kx-mato .txt > .kx-cta { order: 5; position: relative; z-index: 3; margin-top: 34px; }
+  body main #matoterapia .kx-verde { opacity: .35; }
+}
+/* celular: sem a mulher sentada; "Detalhes que contam" sobe para perto das três fotos */
+@media (max-width: 700px) {
+  main .kx-senta { display: none; }
+  body main #matoterapia.mato { padding-bottom: 12px !important; }
+  body main #matoterapia .wrap > .duo { margin-bottom: 0 !important; }
+  body main .mato2.section { padding-top: 14px !important; }
+  body main .mato2 .tailrow { margin-top: 0 !important; }
+  body main .mato2 .tailrow .dtxt { margin-top: 0 !important; padding-top: 0 !important; }
+}
+/* computador: mulher sentada um pouco mais acima do ramo; mancha verde só atrás das fotos */
+@media (min-width: 701px) {
+  main .kx-senta { margin: -30px auto -2px; }
+  main #matoterapia .kx-verde { display: none; }
+  main #matoterapia .wrap > .duo { position: relative; isolation: isolate; z-index: 0; }
+  main #matoterapia .wrap > .duo::before { content: ""; position: absolute; z-index: -1; left: -6%; right: -6%; top: -24px; bottom: -60px; pointer-events: none; filter: blur(30px); border-radius: 50%; background: radial-gradient(closest-side, rgba(143,176,138,.45), rgba(160,192,146,.3) 62%, rgba(189,224,190,0) 100%); }
+}
+</style>
+<style>
+/* celular: fundo contínuo entre as três fotos da matoterapia e "Detalhes que contam" */
+@media (max-width: 700px) {
+  body main #matoterapia.mato.section { background: linear-gradient(var(--paper) 0, #fff 240px, #fff 100%) !important; overflow: visible !important; }
+  body main #matoterapia.mato.section::before, body main #matoterapia.mato.section::after { display: none !important; }
+  body main .mato.section.mato2 { background: #fff !important; padding-top: 0 !important; }
+  /* sombra mais leve, com espaço para sumir antes do fim da seção */
+  body main #matoterapia.mato.section { padding-bottom: 30px !important; }
+  body main #matoterapia .wrap > .duo .ph, body main #matoterapia .wrap > .duo .ph img { box-shadow: none !important; }
+  body main #matoterapia .wrap > .duo .ph { filter: drop-shadow(0 4px 8px rgba(60, 50, 20, .14)); }
+}
+</style>
+<style>
+/* celular: bege clarinho das três fotos da matoterapia até as últimas fotos de "Detalhes", com passagens suaves */
+@media (max-width: 700px) {
+  body main #matoterapia.mato.section { background: linear-gradient(var(--paper) 0, #fff 240px, #fff calc(100% - 390px), #FCFAF3 calc(100% - 300px), #F8F5E9 calc(100% - 210px), #F4EFDF calc(100% - 100px), #F4EFDF 100%) !important; }
+  /* --bf = base das últimas fotos (medida pelo script no fim da página) */
+  body main .mato.section.mato2 { background: linear-gradient(#F4EFDF, #F4EFDF) !important; }
+}
+</style>
+<style>
+/* celular: o bege do formulário sobe até o meio da aquarela das lavandas, por trás das manchas verdes */
+@media (max-width: 700px) {
+  body main .mato.section.mato2 { background: linear-gradient(#F4EFDF, #F4EFDF) !important; }
+  /* o bege fica no fundo da página, para as manchas verdes passarem de uma seção para a outra */
+  /* --bm = distância do meio da aquarela até o fim da página (medida pelo script) */
+  body main#topo { background: linear-gradient(to top, #F4EFDF 0, #F4EFDF calc(var(--bm, 1300px) - 140px), #F8F5E9 calc(var(--bm, 1300px) - 50px), #FCFAF4 calc(var(--bm, 1300px) + 40px), #fff calc(var(--bm, 1300px) + 150px), #fff 2800px, transparent 2800px) !important; }
+  body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1 !important; }
+  body main #detalhes.detalhes.section { background: transparent !important; }
+  body main #detalhes.detalhes.section::before, body main #detalhes.detalhes.section::after { display: none !important; }
+  body main #reservar.reservar.section { background: transparent !important; }
+  /* borboletas amarelas em destaque, por cima das originais */
+  main #detalhes .poema-ilus > .borb-am { display: block !important; position: absolute; z-index: 3; width: 30.45% !important; height: auto !important; pointer-events: none; mix-blend-mode: normal !important; -webkit-mask-image: none !important; mask-image: none !important; clip-path: none !important; filter: drop-shadow(0 3px 6px rgba(120, 90, 10, .22)); }
+  main #detalhes .poema-ilus > .am1 { left: 93%; top: -4.8%; }
+  main #detalhes .poema-ilus > .am2 { left: 101%; top: 56%; }
+  /* aquarela e manchas um pouco mais baixas, perto da borboleta do botão (que fica onde estava) */
+  body main #detalhes .poema-ilus { position: relative !important; top: 72px !important; }
+  /* manchas verdes e azuis mais clarinhas, misturadas ao bege */
+  main #detalhes .poema-ilus > .kx-emenda, main #detalhes .poema-ilus::after { opacity: .6; }
+  body main #detalhes.detalhes > .wash.g, body main #reservar.reservar > .wash.g { opacity: .6 !important; }
+  /* a borboleta viva acompanha a curva do canto do botão */
+  main #detalhes .poema-ilus > .am3 { left: 2.5%; top: calc(81.8% - 72px); transform: rotate(-9deg); }
+  /* mancha verdinha no lado esquerdo, sobre o branco entre a aquarela e o bege */
+  main #detalhes .poema-ilus::after { content: ""; position: absolute; z-index: 2; left: -30%; width: 88%; top: 59%; height: 31%; pointer-events: none; mix-blend-mode: multiply; filter: blur(18px); border-radius: 54% 46% 48% 52% / 46% 52% 48% 54%; background: radial-gradient(closest-side, rgba(200,224,200,.9), rgba(204,227,208,.6) 52%, rgba(206,229,218,0) 100%); }
+  /* mancha verde-azulada que sobe por trás do botão e das borboletas e emenda na aquarela */
+  main #detalhes .poema-ilus > .kx-emenda { display: block !important; position: absolute; z-index: 2; left: -34%; width: 168%; top: 59%; height: 56%; pointer-events: none; mix-blend-mode: multiply; filter: blur(20px); border-radius: 50%; background: radial-gradient(closest-side at 50% 38%, rgba(206,229,224,.85), rgba(206,229,224,.5) 45%, rgba(206,229,224,0) 100%), radial-gradient(closest-side at 52% 66%, rgba(190,213,164,.75), rgba(196,218,174,.45) 55%, rgba(196,218,174,0) 100%); }
+  /* mesma aquarela, sem a borboleta apagada que aparecia atrás da viva */
+  body main #detalhes .poema-ilus > img:not(.borb):not(.borb-am) { content: url(assets/poema-ilustracoes-cel.webp?v=3); }
+  /* as duas de cima ficam clarinhas, como as do poema; só a do botão "Reservar já" fica viva */
+  main #detalhes .poema-ilus > .am1 { filter: hue-rotate(8deg) saturate(.62) brightness(1.13) !important; }
+  main #detalhes .poema-ilus > .am2 { filter: hue-rotate(10deg) saturate(.45) brightness(1.16) !important; opacity: .88; }
+
+}
+</style>
+<style>
+/* celular: manchas verde-água, verde e amarelo claro em "Detalhes que contam", como no Self-spa */
+@media (max-width: 700px) {
+  html body main .mato.section.mato2 { background:
+    radial-gradient(ellipse 62% 250px at 100% calc(var(--bf, 1230px) + 45px), rgba(181,220,203,.62) 0%, rgba(191,211,165,.34) 50%, rgba(191,211,165,0) 100%),
+    linear-gradient(#F4EFDF 0, rgba(244,239,223,.75) 60px, rgba(244,239,223,0) 190px, rgba(244,239,223,0) 100%),
+    radial-gradient(ellipse 78% 250px at 4% 200px, rgba(181,220,203,0.7) 0%, rgba(181,220,203,0.39) 52%, rgba(181,220,203,0) 100%),
+    radial-gradient(ellipse 72% 290px at 100% 330px, rgba(232,218,162,0.72) 0%, rgba(232,218,162,0.4) 52%, rgba(232,218,162,0) 100%),
+    radial-gradient(ellipse 66% 270px at 0% 600px, rgba(191,211,165,0.5) 0%, rgba(191,211,165,0.28) 52%, rgba(191,211,165,0) 100%),
+    radial-gradient(ellipse 80% 300px at 96% calc(var(--bf, 1230px) - 500px), rgba(181,220,203,0.62) 0%, rgba(181,220,203,0.34) 52%, rgba(181,220,203,0) 100%),
+    radial-gradient(ellipse 82% 300px at 6% calc(var(--bf, 1230px) - 210px), rgba(232,218,162,0.66) 0%, rgba(232,218,162,0.36) 52%, rgba(232,218,162,0) 100%),
+    radial-gradient(ellipse 60% 220px at 100% calc(var(--bf, 1230px) - 90px), rgba(181,220,203,0.4) 0%, rgba(181,220,203,0.22) 52%, rgba(181,220,203,0) 100%),
+    linear-gradient(#F4EFDF, #F4EFDF) !important; }
+}
+</style>
+<style>
+/* Banheira: segunda fita, no canto inferior direito (a de cima é a ::after original) */
+main .kx-mosaico > figure.ph.kx-grande::before { content: "" !important; display: block !important; position: absolute; z-index: 2; top: auto; left: auto; bottom: -6px; right: -30px; width: 112px; height: 32px; background: var(--tape); box-shadow: 0 1px 3px rgba(60, 50, 20, .18); transform: rotate(-38deg); }
+@media (max-width: 700px) {
+  main .kx-mosaico > figure.ph.kx-grande::before { right: -22px; }
+  /* no celular a fita passa por trás da terceira foto pequena */
+  main .kx-mosaico .kx-tres > figure.ph:nth-child(3) { position: relative; z-index: 3; }
+}
+</style>
+<style>
+/* celular: a fita de cima da piscina passa por baixo da foto da escada
+   (recorte na linha da base da foto de cima; vale para o intervalo de 22px entre elas) */
+@media (max-width: 700px) {
+  main .kx-dupla > .ph:nth-child(2)::before { clip-path: polygon(0 0, 87.5px 0, 112px 19.2px, 112px 100%, 0 100%); }
+}
+</style>
+<style>
+/* celular: bege contínuo por trás das manchas, do começo de "Estilo e bem-estar" até a matoterapia
+   (--h0 e --h1 = início e fim desse trecho, medidos pelo script no fim da página) */
+@media (max-width: 700px) {
+  html body main#topo { background:
+    linear-gradient(transparent 0, transparent var(--h0, 940px), #F8F5E9 calc(var(--h0, 940px) + 80px), #F4EFDF calc(var(--h0, 940px) + 180px), #F4EFDF var(--h1, 5400px), transparent var(--h1, 5400px)),
+    linear-gradient(to top, #F4EFDF 0, #F4EFDF calc(var(--bm, 1300px) - 140px), #F8F5E9 calc(var(--bm, 1300px) - 50px), #FCFAF4 calc(var(--bm, 1300px) + 40px), #fff calc(var(--bm, 1300px) + 150px), #fff 2800px, transparent 2800px) !important; }
+  html body main #historia.historia.section, html body main #selfspa.selfspa.section { background: transparent !important; }
+  html body main #historia.section::before, html body main #selfspa.section::before { display: none !important; }
+  html body main #matoterapia.mato.section { background: linear-gradient(#F4EFDF 0, #F8F5E9 90px, #FCFAF4 170px, #fff 260px, #fff calc(100% - 390px), #FCFAF3 calc(100% - 300px), #F8F5E9 calc(100% - 210px), #F4EFDF calc(100% - 100px), #F4EFDF 100%) !important; }
+}
+</style>
+<style>
+/* computador: bege contínuo por trás de tudo, das primeiras fotos até o rodapé (branco só no poema)
+   (--h0 = início de "Estilo e bem-estar", medido pelo script no fim da página) */
+@media (min-width: 701px) {
+  html body main#topo { background: linear-gradient(transparent 0, transparent calc(var(--h0, 800px) - 220px), #F9F6EA calc(var(--h0, 800px) - 100px), #F4EFDF calc(var(--h0, 800px) + 30px), #F4EFDF 100%) !important; }
+  html body main #historia.historia.section, html body main #selfspa.selfspa.section,
+  html body main #matoterapia.mato.section, html body main #reservar.reservar.section { background: transparent !important; }
+  html body main .hero.section::before,
+  html body main #historia.section::before, html body main #historia.section::after,
+  html body main #selfspa.section::before, html body main #selfspa.section::after,
+  html body main #matoterapia.section::before, html body main #matoterapia.section::after,
+  html body main #detalhes.section::before, html body main #reservar.section::after { display: none !important; }
+  html body main #detalhes.detalhes.section { background: linear-gradient(#F4EFDF 0, #F4EFDF 80px, #fff 520px, #fff calc(100% - 340px), #FBF9F0 calc(100% - 200px), #F4EFDF calc(100% - 40px), #F4EFDF 100%) !important; }
+}
+</style>
+<style>
+.kx-fim, .poema-ilus .kx-lateral { display: none; }
+/* computador: manchas verdes claras no fim, entrando por trás do formulário, e borboleta no "Reservar já" */
+@media (min-width: 701px) {
+  main #detalhes > .kx-fim { display: block; position: absolute; z-index: -1; pointer-events: none; filter: blur(26px); border-radius: 50%; }
+  main #detalhes > .kx-fim.f1 { left: calc(50% - 10px); width: 640px; height: 720px; bottom: -280px; background: radial-gradient(closest-side, rgba(190,216,180,.68), rgba(196,220,190,.42) 52%, rgba(200,224,205,0) 100%); }
+  main #detalhes > .kx-fim.f2 { left: calc(50% - 330px); width: 620px; height: 380px; bottom: -250px; background: radial-gradient(closest-side, rgba(200,224,214,.6), rgba(200,224,205,.32) 55%, rgba(200,224,205,0) 100%); }
+  /* preenche o branco à esquerda da aquarela das lavandas */
+  main #detalhes .poema-ilus > .kx-lateral { display: block; position: absolute; z-index: 2; left: -130px; width: 280px; top: 60px; height: 520px; pointer-events: none; mix-blend-mode: multiply; filter: blur(22px); border-radius: 50%; background: radial-gradient(closest-side, rgba(208,229,204,.9), rgba(214,232,212,.55) 55%, rgba(220,236,229,0) 100%); }
+  main #reservar #reservaja { position: relative; overflow: visible; }
+  main #reservar #reservaja::before { content: ""; position: absolute; left: -46px; top: -62px; width: 82px; height: 90px; background: url(assets/borb-amarela-a.webp) center / contain no-repeat; transform: rotate(-9deg); filter: drop-shadow(0 3px 6px rgba(120, 90, 10, .22)); pointer-events: none; }
+}
+</style>
+<style>
+/* ---------- Sem brancos: bege de fundo em toda a página, nas duas versões ---------- */
+html body main #detalhes.detalhes.section { background: #F4EFDF !important; box-shadow: 0 420px 0 0 #F4EFDF; }
+/* o papel branco da aquarela das lavandas assume o bege */
+html body main #detalhes.detalhes > .wrap, html body main #detalhes .mason.c4 { z-index: auto !important; }
+html body main #detalhes .poema-ilus { mix-blend-mode: normal !important; z-index: auto !important; }
+html body main #detalhes .poema-ilus > img:not(.borb):not(.borb-am) { mix-blend-mode: multiply !important; }
+/* a mulher volta com as cores originais, por cima da aquarela que se mistura ao bege */
+html body main #detalhes .poema-ilus > .kx-mulher { display: block; position: absolute; z-index: 2; left: 0; top: 0; width: 100%; aspect-ratio: 706 / 1770; pointer-events: none; background: url(assets/poema-mulher.webp?v=2) center / 100% 100% no-repeat; filter: drop-shadow(0 0 7px rgba(104, 128, 82, .42)); }
+html body main #detalhes .poema-fig img { mix-blend-mode: normal !important; filter: drop-shadow(0 0 7px rgba(104, 128, 82, .38)); }
+html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1 !important; }
+/* bordas laterais da aquarela bem esfumadas, sem faixa no bege */
+@media (min-width: 701px) { html body main #detalhes .poema-ilus > img:not(.borb) { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 64%, transparent 71%), linear-gradient(to right, transparent 0, #000 16%, #000 82%, transparent 100%) !important; mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 64%, transparent 71%), linear-gradient(to right, transparent 0, #000 16%, #000 82%, transparent 100%) !important; } }
+@media (max-width: 700px) { html body main #detalhes .poema-ilus > img:not(.borb):not(.borb-am) { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 78%, transparent 100%), linear-gradient(to right, transparent 0, #000 16%, #000 82%, transparent 100%) !important; mask-image: linear-gradient(to bottom, transparent 0, #000 8%, #000 78%, transparent 100%), linear-gradient(to right, transparent 0, #000 16%, #000 82%, transparent 100%) !important; } }
+@media (max-width: 700px) {
+  html body main#topo { background: linear-gradient(transparent 0, transparent var(--h0, 940px), #F8F5E9 calc(var(--h0, 940px) + 80px), #F4EFDF calc(var(--h0, 940px) + 180px), #F4EFDF 100%) !important; }
+  html body main #matoterapia.mato.section { background: transparent !important; }
+  /* mancha verde clara atrás da borboleta, entre o poema e a aquarela */
+  html body main #detalhes.detalhes > .wrap { position: relative; }
+  html body main #detalhes .poema-ilus > .b6 { z-index: 3; }
+}
+</style>
+<style>
+/* computador: camomilas sem o contorno esfumado, nítida como no celular */
+@media (min-width: 701px) { html body main #detalhes .poema-fig img { filter: none !important; } }
+</style>
+<style>
+/* celular: mancha verde acima da borboleta mais alta, pegando o fim do poema, sempre pelo fundo
+   (metade em cada seção, centrada 40px acima da divisa) */
+@media (max-width: 700px) {
+  html body main .mato.section.mato2 { background:
+    radial-gradient(ellipse 150px 150px at 70px calc(100% - 40px), rgba(190,216,180,.75) 0%, rgba(196,220,190,.45) 54%, rgba(200,224,205,0) 100%),
+    radial-gradient(ellipse 62% 250px at 100% calc(var(--bf, 1230px) + 45px), rgba(181,220,203,.62) 0%, rgba(191,211,165,.34) 50%, rgba(191,211,165,0) 100%),
+    linear-gradient(#F4EFDF 0, rgba(244,239,223,.75) 60px, rgba(244,239,223,0) 190px, rgba(244,239,223,0) 100%),
+    radial-gradient(ellipse 78% 250px at 4% 200px, rgba(181,220,203,0.7) 0%, rgba(181,220,203,0.39) 52%, rgba(181,220,203,0) 100%),
+    radial-gradient(ellipse 72% 290px at 100% 330px, rgba(232,218,162,0.72) 0%, rgba(232,218,162,0.4) 52%, rgba(232,218,162,0) 100%),
+    radial-gradient(ellipse 66% 270px at 0% 600px, rgba(191,211,165,0.5) 0%, rgba(191,211,165,0.28) 52%, rgba(191,211,165,0) 100%),
+    radial-gradient(ellipse 80% 300px at 96% calc(var(--bf, 1230px) - 500px), rgba(181,220,203,0.62) 0%, rgba(181,220,203,0.34) 52%, rgba(181,220,203,0) 100%),
+    radial-gradient(ellipse 82% 300px at 6% calc(var(--bf, 1230px) - 210px), rgba(232,218,162,0.66) 0%, rgba(232,218,162,0.36) 52%, rgba(232,218,162,0) 100%),
+    radial-gradient(ellipse 60% 220px at 100% calc(var(--bf, 1230px) - 90px), rgba(181,220,203,0.4) 0%, rgba(181,220,203,0.22) 52%, rgba(181,220,203,0) 100%),
+    linear-gradient(#F4EFDF, #F4EFDF) !important; }
+  html body main .mato.section.mato2::before { display: none !important; }
+  html body main #detalhes.detalhes.section { background: radial-gradient(ellipse 150px 150px at 70px -39px, rgba(190,216,180,.75) 0%, rgba(196,220,190,.45) 54%, rgba(200,224,205,0) 100%), #F4EFDF !important; }
+  /* o topo da aquarela começa depois da divisa, para não marcar uma linha */
+  html body main #detalhes .poema-ilus > img:not(.borb):not(.borb-am) { -webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 2.2%, #000 13%, #000 78%, transparent 100%), linear-gradient(to right, transparent 0, #000 16%, #000 82%, transparent 100%) !important; mask-image: linear-gradient(to bottom, transparent 0, transparent 2.2%, #000 13%, #000 78%, transparent 100%), linear-gradient(to right, transparent 0, #000 16%, #000 82%, transparent 100%) !important; }
+  /* 1px de sobreposição para não aparecer fio na divisa */
+  html body main #detalhes.detalhes.section { margin-top: -1px !important; }
+}
+</style>
+<style>
+@media (min-width: 981px) {
+  /* camomilas começam na altura de "No alto das montanhas", levando as borboletas ao redor */
+  html body main #detalhes .poema-fig, html body main #detalhes .poema .borb.b1, html body main #detalhes .poema .borb.b2,
+  html body main #detalhes .poema .borb.b3, html body main #detalhes .poema .borb.b4, html body main #detalhes .poema .borb.b5 { translate: 0 -124px; }
+  /* fica só a primeira e a terceira borboleta acima do poema */
+  html body main #detalhes .poema .borb.b10 { display: none !important; }
+}
+@media (min-width: 701px) {
+  /* a mancha verde sai da direita do botão e vai para trás da aquarela das lavandas; à direita fica o bege */
+  html body main #detalhes > .kx-fim.f1 { left: calc(50% - 420px); width: 460px; height: 470px; bottom: -105px; }
+  html body main #detalhes > .kx-fim.f2 { left: calc(50% - 500px); }
+}
+</style>
 </head>
 <body>
 
@@ -1444,6 +1736,10 @@ main .wrap { max-width: 1100px; }
           <li><img src="assets/aq-poltrona-suave.webp?v=2" alt="Aquarela de uma poltrona ao lado de um ofurô para escalda-pés" width="690" height="440" loading="lazy"><span>Ofurô especial para escalda-pés</span></li>
           <li><img src="assets/aq-kit.webp" alt="Aquarela de uma bandeja com cosméticos vegetais" width="310" height="350" loading="lazy"><span>Kits exclusivos de cosméticos vegetais</span></li>
         </ul>
+            <div class="kx-cta">
+              <span>Saiba mais</span>
+              <a class="btn kx-more" href="lofts.html">Nossos Lofts-Spa</a>
+            </div>
           </div>
         </div>
       </div>
@@ -1498,19 +1794,22 @@ main .wrap { max-width: 1100px; }
     <div class="wrap">
       <div class="kx-mato">
         <div class="figs rv">
-          <span class="kx-verde" aria-hidden="true"></span><img class="kx-sentada" src="assets/aq-mulher-sentada.webp" alt="Aquarela de uma mulher sentada num campo de flores" width="662" height="562" loading="lazy">
+          <span class="kx-verde" aria-hidden="true"></span><img class="kx-voa v1" src="assets/borboleta-2.webp" alt="" aria-hidden="true" width="180" height="205" loading="lazy"><img class="kx-voa v2" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy"><div class="kx-borb"><span class="kx-rosa" aria-hidden="true"></span><img src="assets/aq-mulher-borboleta.webp" alt="Aquarela de uma mulher colhendo lavanda, com uma borboleta pousando perto da mão" width="550" height="652" loading="lazy"></div>
         </div>
         <div class="txt rv">
           <svg class="vine l vine-top" aria-hidden="true"><use href="#vine"/></svg>
           <h2 class="torn">Pratique a matoterapia</h2>
           <p class="lede">De banho de bosque a banhos aromáticos no seu loft-spa: o contato da pele com o mato acalma e energiza o corpo, a mente e a alma.</p>
-          <a class="btn kx-more" href="matoterapia.html">Saiba mais</a>
+          <div class="kx-cta">
+            <span>Saiba mais</span>
+            <a class="btn kx-more" href="matoterapia.html">Matoterapia</a>
+          </div>
         </div>
       </div>
 
       <div class="duo rv">
         <div class="col">
-          <figure class="ph tape"><img src="assets/jardim-salvia.jpg" alt="Jardim de sálvia roxa, capim e araucárias na encosta" width="755" height="960" loading="lazy"></figure>
+          <figure class="ph"><img src="assets/jardim-salvia.jpg" alt="Jardim de sálvia roxa, capim e araucárias na encosta" width="755" height="960" loading="lazy"></figure>
           <figure class="ph b"><img src="assets/mata-troncos.jpg" alt="Troncos altos e luz filtrada na mata" width="340" height="453" loading="lazy"></figure>
           <figure class="ph"><img src="assets/mata-rede.jpg" alt="Rede de madeira entre as árvores, com flores rosa ao fundo" width="340" height="475" loading="lazy"></figure>
         </div>
@@ -1519,8 +1818,8 @@ main .wrap { max-width: 1100px; }
         <div class="wash p m2w9" aria-hidden="true"></div>
         <div class="wash m2w11" aria-hidden="true"></div>
           <div class="dtxt rv">
-            <img class="kx-voa v1" src="assets/borboleta-2.webp" alt="" aria-hidden="true" width="180" height="205" loading="lazy"><img class="kx-voa v2" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy">
-            <div class="kx-borb"><span class="kx-rosa" aria-hidden="true"></span><img src="assets/aq-mulher-borboleta.webp" alt="Aquarela de uma mulher colhendo lavanda, com uma borboleta pousando perto da mão" width="550" height="652" loading="lazy"></div>
+            
+            <div class="kx-senta"><img class="kx-sentada" src="assets/aq-mulher-sentada.webp" alt="Aquarela de uma mulher sentada num campo de flores" width="662" height="562" loading="lazy"></div>
             <svg class="vine l vine-top" aria-hidden="true"><use href="#vine"/></svg>
             <h2 class="torn">Detalhes que contam e encantam</h2>
             <p class="lede">Tudo no Kaá Ipira é intencional. Da variedade de cores e flores dos nossos jardins à singularidade da decoração de cada loft-spa. Aqui é um lugar para contemplar, descomprimir, ver e sentir.</p>
@@ -1533,6 +1832,7 @@ main .wrap { max-width: 1100px; }
   <!-- ============ CAPÍTULO 5 ============ -->
   <section class="detalhes section" id="detalhes">
     <div class="wash t dt-mancha" aria-hidden="true"></div>
+    <span class="kx-fim f1" aria-hidden="true"></span><span class="kx-fim f2" aria-hidden="true"></span>
     <div class="wash g" style="width:70vw;height:66vw;max-width:920px;max-height:880px;right:-16%;bottom:-14vw"></div>
     <div class="wash y" style="width:64vw;height:56vw;max-width:840px;max-height:760px;left:-18%;bottom:-12vw;opacity:.7"></div>
     <div class="wash g" style="width:56vw;height:44vw;max-width:740px;max-height:580px;left:8%;bottom:40px;opacity:.4"></div>
@@ -1552,7 +1852,7 @@ main .wrap { max-width: 1100px; }
             <p>Os cosméticos sussurram o segredo da flora,<br>Traduzem a essência em toques de ternura,<br>A pele, tela viva, onde o mato aflora,<br>Sua beleza irradia, pura doçura.</p>
             <p>Se a matoterapia, é a base dessa melodia.<br>O Kaá Ipira, é um verde verso em natural poesia.</p>
           </div>
-          <figure class="poema-fig"><img class="tail" src="assets/aq-camomila-limpa.webp?v=2" alt="Aquarela de uma mulher de olhos fechados abraçando um buquê de camomilas" width="690" height="1020" loading="lazy"></figure>
+          <figure class="poema-fig"><img class="tail" src="assets/aq-camomila-vestido.webp" alt="Aquarela de uma mulher de olhos fechados abraçando um buquê de camomilas" width="690" height="1020" loading="lazy"></figure>
         </div>
         <img class="borb b1" src="assets/borboleta-2.webp" alt="" aria-hidden="true" width="180" height="205" loading="lazy">
         <img class="borb b2" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy">
@@ -1563,7 +1863,7 @@ main .wrap { max-width: 1100px; }
         <img class="borb b9" src="assets/borboleta-2.webp" alt="" aria-hidden="true" width="180" height="205" loading="lazy">
         <img class="borb b10" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy">
       </div>
-      <div class="poema-ilus rv"><img src="assets/poema-ilustracoes.webp" alt="Aquarela de uma mulher sentada num campo de lavanda, cercada por borboletas amarelas" width="706" height="1770" loading="lazy"><img class="borb b6" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy"><img class="borb b7" src="assets/borboleta-2.webp" alt="" aria-hidden="true" width="180" height="205" loading="lazy"><div class="borb-lado" aria-hidden="true"></div></div>
+      <div class="poema-ilus rv"><img src="assets/poema-ilustracoes.webp" alt="Aquarela de uma mulher sentada num campo de lavanda, cercada por borboletas amarelas" width="706" height="1770" loading="lazy"><span class="kx-emenda" aria-hidden="true"></span><span class="kx-lateral" aria-hidden="true"></span><span class="kx-mulher" aria-hidden="true"></span><img class="borb-am am1" src="assets/borb-amarela-a.webp" alt="" aria-hidden="true" loading="lazy"><img class="borb-am am2" src="assets/borb-amarela-b.webp" alt="" aria-hidden="true" loading="lazy"><img class="borb-am am3" src="assets/borb-amarela-a.webp" alt="" aria-hidden="true" loading="lazy"><img class="borb b6" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy"><img class="borb b7" src="assets/borboleta-2.webp" alt="" aria-hidden="true" width="180" height="205" loading="lazy"><div class="borb-lado" aria-hidden="true"></div></div>
     </div>
   </section>
 
@@ -1922,6 +2222,24 @@ if (location.hash === "#calendario") location.replace("lofts.html#calendario");
     /* fotos que carregam durante a rolagem mudam a altura da página: corrige a parada */
     setTimeout(function () { if (Math.abs(window.pageYOffset - topo()) > 8) window.scrollTo({ top: topo(), behavior: calma ? "auto" : "smooth" }); }, 1100);
   });
+})();
+</script>
+<script>
+/* celular: marca onde terminam as últimas fotos de "Detalhes" para o fundo bege voltar ao branco ali */
+(function () {
+  if (!window.ResizeObserver) return;
+  function medir() {
+    var sec = document.querySelector(".mato2"), fotos = sec && sec.querySelector(".mason.c4");
+    if (fotos && fotos.offsetHeight) sec.style.setProperty("--bf", Math.round(fotos.getBoundingClientRect().bottom - sec.getBoundingClientRect().top) + "px");
+    var main = document.getElementById("topo"), aq = document.querySelector("#detalhes .poema-ilus");
+    var ini = document.getElementById("historia"), fim = document.getElementById("matoterapia");
+    if (main && ini && fim) { var t = main.getBoundingClientRect().top; main.style.setProperty("--h0", Math.round(ini.getBoundingClientRect().top - t) + "px"); main.style.setProperty("--h1", Math.round(fim.getBoundingClientRect().top - t + 2) + "px"); }
+    if (main && aq && aq.offsetHeight) { var a = aq.getBoundingClientRect(); main.style.setProperty("--bm", Math.round(main.getBoundingClientRect().bottom - a.top - a.height / 2) + "px"); }
+  }
+  var ro = new ResizeObserver(medir), sec = document.querySelector(".mato2");
+  if (sec) ro.observe(sec);
+  ["topo", "historia", "selfspa", "detalhes", "reservar"].forEach(function (id) { var e = document.getElementById(id); if (e) ro.observe(e); });
+  window.addEventListener("load", medir);
 })();
 </script>
 </body>
