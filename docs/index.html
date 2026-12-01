@@ -1646,6 +1646,19 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   html body main #detalhes > .kx-fim.f2 { left: calc(50% - 500px); }
 }
 </style>
+<style>
+/* Três borboletas bem clarinhas ao redor da mulher sentada (computador) */
+.kx-senta .kx-bs { position: absolute; z-index: 2; height: auto; pointer-events: none; }
+/* deixa a borboleta azul subir acima do início da seção */
+@media (min-width: 701px) { html body main .mato.section.mato2 { overflow-x: clip !important; overflow-y: visible !important; } }
+.kx-senta .kx-bs.s4 { width: 58px; left: 50%; top: -88px; transform: rotate(-10deg); filter: saturate(1.2) brightness(1.01); opacity: .94; }
+.kx-senta .kx-bs.s1 { width: 46px; left: 2%; top: 34px; transform: rotate(-14deg); filter: saturate(1.2) brightness(1.01); opacity: .94; }
+.kx-senta .kx-bs.s3 { width: 46px; right: -4%; top: 142px; transform: rotate(12deg); filter: hue-rotate(262deg) saturate(1.1) brightness(.93); opacity: .93; }
+</style>
+<style>
+/* computador: sem a borboleta acima de "montanhas" */
+@media (min-width: 701px) { html body main #detalhes .poema .borb.b9 { display: none !important; } }
+</style>
 </head>
 <body>
 
@@ -1819,7 +1832,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
         <div class="wash m2w11" aria-hidden="true"></div>
           <div class="dtxt rv">
             
-            <div class="kx-senta"><img class="kx-sentada" src="assets/aq-mulher-sentada.webp" alt="Aquarela de uma mulher sentada num campo de flores" width="662" height="562" loading="lazy"></div>
+            <div class="kx-senta"><img class="kx-sentada" src="assets/aq-mulher-sentada.webp" alt="Aquarela de uma mulher sentada num campo de flores" width="662" height="562" loading="lazy"><img class="kx-bs s4" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy"><img class="kx-bs s1" src="assets/borboleta-2.webp" alt="" aria-hidden="true" width="180" height="205" loading="lazy"><img class="kx-bs s3" src="assets/borboleta-1.webp" alt="" aria-hidden="true" width="200" height="230" loading="lazy"></div>
             <svg class="vine l vine-top" aria-hidden="true"><use href="#vine"/></svg>
             <h2 class="torn">Detalhes que contam e encantam</h2>
             <p class="lede">Tudo no Kaá Ipira é intencional. Da variedade de cores e flores dos nossos jardins à singularidade da decoração de cada loft-spa. Aqui é um lugar para contemplar, descomprimir, ver e sentir.</p>
