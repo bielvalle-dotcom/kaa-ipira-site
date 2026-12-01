@@ -263,3 +263,6 @@ h1, h2, h3, .li .txt h2.tit, .ritual .txt h2.tit, .card h3, .lp .sec h2, .lp .ct
 .cta-band#calendario .wrap { gap: 10px; }
 .cta-band#calendario .consulta { margin-top: 0; }
 .cta-band#calendario .consulta + p { margin-top: 12px; }
+/* Matoterapia: segunda fileira de fotos da mata */
+.gal-mata { margin-top: 14px; }
+.gal-mata img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
