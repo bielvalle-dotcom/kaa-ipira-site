@@ -68,6 +68,10 @@ def head_seo(k, L, amen):
         "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": n, "value": True} for n in amen],
         "containedInPlace": {"@type": "LodgingBusiness", "name": "Kaá Ipira Vila Spa", "url": BASE},
     }
+    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
+        {"@type": "ListItem", "position": 2, "name": "Nossos Lofts-Spa", "item": BASE + "lofts.html"},
+        {"@type": "ListItem", "position": 3, "name": L["nome"], "item": url}]}
     return "\n".join([
         '<meta name="description" content="%s">' % a(desc),
         '<link rel="canonical" href="%s">' % a(url),
@@ -80,6 +84,7 @@ def head_seo(k, L, amen):
         '<meta property="og:image" content="%s">' % a(img),
         '<meta name="twitter:card" content="summary_large_image">',
         '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False),
+        '<script type="application/ld+json">%s</script>' % json.dumps(bc, ensure_ascii=False),
     ])
 
 
@@ -124,9 +129,9 @@ def aplicar_marcadores(texto):
     return texto
 
 
-FOTO_CARD = {"1": ("quarto-taipa.jpg", "Cama de casal diante da parede de taipa de pilão, com luminárias de franjas e abajures acesos"),
-             "2": ("det-cadeiras.jpg", "Poltronas de madeira com almofadas e um vaso de flores secas"),
-             "3": ("fachada-capuchinha.jpg", "Fachada de ripas de madeira e painel de taipa sobre um canteiro de capuchinhas")}
+FOTO_CARD = {"1": ("quarto-taipa.webp", "Cama de casal diante da parede de taipa de pilão, com luminárias de franjas e abajures acesos"),
+             "2": ("det-cadeiras.webp", "Poltronas de madeira com almofadas e um vaso de flores secas"),
+             "3": ("fachada-capuchinha.webp", "Fachada de ripas de madeira e painel de taipa sobre um canteiro de capuchinhas")}
 
 BASE_HTML = """<!doctype html>
 <html lang="pt-BR">
@@ -191,6 +196,9 @@ def gerar_paginas_internas(lofts, amen):
         url = BASE + meta["path"]
         ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": meta["title"], "description": meta["description"], "url": url,
                "isPartOf": {"@type": "WebSite", "name": "Kaá Ipira Vila Spa", "url": BASE}}]
+        ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE},
+            {"@type": "ListItem", "position": 2, "name": meta["title"].split(" · ")[0].split(" | ")[0].split(":")[0], "item": url}]})
         if faq:
             ld.append({"@context": "https://schema.org", "@type": "FAQPage",
                        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": sem_tags(r)}} for q, r in faq]})
