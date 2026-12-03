@@ -1956,6 +1956,24 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 }
 </style>
 <style>:where(.dk img) { height: auto; }</style>
+<style>
+@media (min-width: 701px) {
+ .dk-matotopo { position: relative; margin-top: 34px; padding: 20px 0 6px; }
+ .dk-matotopo .dk-duas { grid-template-columns: 1fr 1fr; }
+ .dk-matotopo .dk-grupo-borb.cima { top: 0; }
+ .dk .dk-grupo-borb.baixo { top: 0px; }
+ .dk .dk-poema { margin-top: 0; }
+}
+</style>
+<style>
+@media (min-width: 701px) {
+ /* mais respiro entre as quatro fotos e a Matoterapia */
+ .dk .dk-matotopo { margin-top: 90px; }
+ /* mancha verde grande por trás das cinco fotos */
+ .dk .dk-m3 { z-index: 0; }
+ .dk .dk-m3::before { content: ""; position: absolute; z-index: -1; pointer-events: none; left: calc(50% - 49vw); width: 98vw; top: -130px; bottom: -150px; filter: blur(34px); border-radius: 46% 54% 50% 50% / 52% 48% 52% 48%; background: radial-gradient(closest-side at 50% 50%, rgba(176,208,164,.95) 0, rgba(182,212,170,.82) 55%, rgba(195,220,184,.45) 80%, rgba(200,224,190,0) 100%), radial-gradient(closest-side at 24% 68%, rgba(190,222,208,.8), rgba(190,222,208,0)), radial-gradient(closest-side at 80% 30%, rgba(200,220,170,.7), rgba(200,220,170,0)); }
+}
+</style>
 </head>
 <body>
 
@@ -2111,6 +2129,15 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
         <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14l-1.500 8h-11L5 11ZM8 11V8a4 4 0 0 1 8 0v3"/></svg>Cestas de café da manhã</span>
       </div>
   <div class="dk-w dk-quatro dk-gal"><figure class="ph "><img src="assets/spa-foto-a.webp" alt="Ofurô e maca de massagem junto à parede de pedra" loading="lazy" width="542" height="642"></figure><figure class="ph "><img src="assets/spa-foto-b.webp" alt="Espreguiçadeira com vista para a mata" loading="lazy" width="518" height="632"></figure><figure class="ph "><img src="assets/spa-foto-c.webp" alt="Casal de roupão na varanda" loading="lazy" width="498" height="640"></figure><figure class="ph "><img src="assets/spa-foto-d.webp" alt="Pés tocando a água da piscina" loading="lazy" width="520" height="676"></figure></div>
+  <div class="dk-matotopo">
+  <div class="dk-w dk-duas">
+   <img class="dk-mulher" src="assets/aq-mulher-borboleta.webp" alt="Aquarela de uma mulher com cesta de lavandas e uma borboleta" loading="lazy" width="550" height="652">
+   <div class="dk-txt"><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg><h2 class="torn">Pratique a matoterapia</h2>
+    <p class="lede">De banho de bosque a banhos aromáticos no seu loft-spa: o contato da pele com o mato acalma e energiza o corpo, a mente e a alma.</p><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg>
+    <div class="dk-cta"><span>Saiba mais sobre</span><a class="btn" href="matoterapia.html">Matoterapia</a></div></div>
+  </div>
+  <img class="dk-grupo-borb cima" src="assets/dk-borb-cima.webp" alt="" loading="lazy" width="1849" height="922">
+  </div>
   <div class="dk-w dk-mos dk-m3 dk-gal">
    <figure class="ph g"><img src="assets/piscina.webp" alt="Piscina de borda infinita com vista para as montanhas ao entardecer" loading="lazy" width="657" height="804"></figure>
    <figure class="ph "><img src="assets/mata-troncos.webp" alt="Troncos na mata" loading="lazy" width="340" height="453"></figure><figure class="ph "><img src="assets/dk-cachoeira.webp?v=2" alt="Cachoeira no riacho" loading="lazy" width="720" height="960"></figure>
@@ -2118,12 +2145,6 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   </div>
  </section>
  <section class="dk-sec dk-mato">
-  <div class="dk-w dk-duas">
-   <img class="dk-mulher" src="assets/aq-mulher-borboleta.webp" alt="Aquarela de uma mulher com cesta de lavandas e uma borboleta" loading="lazy" width="550" height="652">
-   <div class="dk-txt"><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg><h2 class="torn">Pratique a matoterapia</h2>
-    <p class="lede">De banho de bosque a banhos aromáticos no seu loft-spa: o contato da pele com o mato acalma e energiza o corpo, a mente e a alma.</p><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg>
-    <div class="dk-cta"><span>Saiba mais sobre</span><a class="btn" href="matoterapia.html">Matoterapia</a></div></div>
-  </div>
   <div class="dk-w dk-duas dk-poema">
    <div class="dk-txt">
             <p>No alto das montanhas,<br>o mato nos abraça<br>e com nossa vila spa,<br>vagarosamente se entrelaça.</p>
@@ -2133,7 +2154,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
           </div>
    <img class="dk-camomilas" src="assets/aq-camomila-vestido.webp" alt="Aquarela de uma mulher de olhos fechados abraçando um buquê de camomilas" loading="lazy" width="690" height="1020">
   </div>
-  <img class="dk-grupo-borb" src="assets/dk-grupo-borboletas.webp" alt="" loading="lazy" width="1849" height="1886">
+  <img class="dk-grupo-borb baixo" src="assets/dk-borb-baixo.webp" alt="" loading="lazy" width="1849" height="964">
  </section>
   <div class="dk-w dk-fim">
    <span class="dk-mancha m1" aria-hidden="true"></span><span class="dk-mancha m2" aria-hidden="true"></span><span class="dk-mancha m3" aria-hidden="true"></span><span class="dk-mancha m4" aria-hidden="true"></span>
