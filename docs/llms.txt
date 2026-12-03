@@ -1,0 +1,19 @@
+# Kaá Ipira Vila Spa
+
+> Mini vila spa na Serra da Mantiqueira, em Gonçalves (MG), Brasil, a 1.600 m de altitude e cercada por uma reserva florestal. São 3 lofts-spa para casal e a prática da Matoterapia.
+
+## Fatos
+- Endereço: Estrada do Sertão do Cantagalo, KM 7, Gonçalves, MG.
+- Lofts-spa: Kaápim, Kaámomila e Kaápuchinha.
+- Cada loft tem banheira com 200 microfuros de air massagem, ofurô para escalda-pés e cosméticos vegetais.
+- Área externa: ofurô terapêutico, sauna a vapor, piscina natural, lagos, riachos, bosques e trilhas.
+- Experiências disponíveis: massagem relaxante, bambuterapia, drenagem e esfoliação, celebrações especiais e cestas de café da manhã.
+- Nome: do tupi, Kaá = mato e Aipira = pele.
+- Contato: reservas@kaaipira.com.br
+
+## Páginas
+- [Início](https://bielvalle-dotcom.github.io/kaa-ipira-site/)
+- [Nossos Lofts-Spa](https://bielvalle-dotcom.github.io/kaa-ipira-site/lofts.html)
+- [Matoterapia](https://bielvalle-dotcom.github.io/kaa-ipira-site/matoterapia.html)
+- [Como chegar](https://bielvalle-dotcom.github.io/kaa-ipira-site/como-chegar.html)
+- [Perguntas frequentes](https://bielvalle-dotcom.github.io/kaa-ipira-site/perguntas-frequentes.html)
