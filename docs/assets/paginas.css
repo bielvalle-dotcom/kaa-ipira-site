@@ -254,8 +254,30 @@ h1, h2, h3, .li .txt h2.tit, .ritual .txt h2.tit, .card h3, .lp .sec h2, .lp .ct
   .lp-open .lp-texto p { display: inline; }
   .lp-open .lp-texto .fecho { display: none; }
   .lp-open { margin-bottom: 0; }
-  .lofts-pg .lp-sep { display: block; margin: 26px auto 14px; }
-  .lofts-pg .lp-apresenta { display: block; margin: 0 0 22px; text-align: center; white-space: nowrap; color: var(--olive); font-weight: 700; font-size: var(--tt); line-height: 1.4; letter-spacing: .01em; }
+  .lofts-pg .lp-sep { display: block; margin: 30px auto 22px; }
+  .lofts-pg .lp-apresenta { display: block; margin: 26px 0 20px; text-align: center; white-space: nowrap; color: var(--olive); font-weight: 700; font-size: var(--tt); line-height: 1.4; letter-spacing: .01em; }
+}
+/* Pergunta e texto antes dos boxes; frase final depois dos boxes (computador e celular) */
+.lofts-pg .lp-pergunta { display: grid; gap: 10px; max-width: 620px; margin: 0 auto 30px; text-align: center; }
+.lofts-pg .lp-bloco { display: grid; max-width: 960px; margin: 44px auto 10px; text-align: center; }
+.lofts-pg .lp-sub { margin: 0 auto 2px; text-align: center; text-wrap: balance; color: var(--olive); font-weight: 700; font-size: var(--tt); line-height: 1.4; letter-spacing: .01em; }
+.lofts-pg .lp-corpo, .lofts-pg .lp-fecho2 { margin: 0; text-wrap: balance; }
+.lofts-pg .lp-corpo { font-size: 1rem; line-height: 1.85; }
+.lofts-pg .lp-fecho2 { color: var(--olive); font-weight: 700; font-size: var(--tt); line-height: 1.4; }
+@media (max-width: 760px) {
+  .lofts-pg .lp-pergunta, .lofts-pg .lp-bloco { display: contents; }
+  .lofts-pg .lp-sub, .lofts-pg .lp-corpo { order: 4; }
+  .lofts-pg .lp-fecho2 { order: 5; }
+  .lofts-pg .lp-sub { margin: 0 auto 12px; }
+  .lofts-pg .lp-corpo, .lofts-pg .lp-fecho2 { max-width: 620px; margin: 0 auto 12px; text-align: center; }
+  .lofts-pg .lp-corpo { font-size: 15px; margin-bottom: 28px; }
+  .lofts-pg .lp-fecho2 { margin: 34px auto 12px; }
+}
+/* Celular: ramo e título acima dos boxes dos lofts (como no computador) */
+@media (max-width: 760px) {
+  .lp-open .lp-texto .fecho { display: none; }
+  .lofts-pg .lp-sep { display: block; order: 4; margin: 0 auto 18px; }
+  .lofts-pg .lp-apresenta { display: block; order: 4; margin: 8px auto 12px; max-width: 520px; text-align: center; text-wrap: balance; color: var(--olive); font-weight: 700; font-size: var(--tt); line-height: 1.4; letter-spacing: .01em; }
 }
 /* Ramo e formulário logo abaixo dos boxes dos lofts */
 .lofts-pg { padding-bottom: 14px; }
@@ -266,3 +288,141 @@ h1, h2, h3, .li .txt h2.tit, .ritual .txt h2.tit, .card h3, .lp .sec h2, .lp .ct
 /* Matoterapia: segunda fileira de fotos da mata */
 .gal-mata { margin-top: 14px; }
 .gal-mata img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
+
+/* Celular: ilustração da parede menor, com o texto contornando-a (as duas partes do texto emendadas) */
+.lp-taipa-m { display: none; }
+@media (max-width: 760px) {
+  .lofts-pg .lp-open > .lp-taipa { display: none; }
+  .lofts-pg .lp-open .lp-texto { display: block; order: 2; width: 100%; max-width: 520px; margin: 0 auto 28px; text-align: justify; text-align-last: auto; hyphens: auto; font-size: 15px; line-height: 1.9; }
+  .lofts-pg .lp-open .lp-texto p { display: inline; margin: 0; max-width: none; font-size: 15px; line-height: 1.9; text-align: justify; text-align-last: auto; }
+  .lofts-pg .lp-open .lp-texto .lp-taipa-m { display: block; float: right; width: 35%; max-width: 132px; margin: 6px 0 6px 14px; }
+}
+
+/* Título no meio do texto principal: mesma fonte de "Contemporaneamente ancestral" */
+.lofts-pg .lp-open .lp-texto .lp-meio { display: block; margin: 20px 0 14px; text-align: center; text-align-last: center; line-height: 1.35; text-wrap: balance; letter-spacing: 0; hyphens: none; }
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-meio { margin: 24px 0 16px; } }
+
+@media (min-width: 761px) { .lofts-pg .lp-pergunta { max-width: none; } .lofts-pg .lp-corpo { white-space: nowrap; text-wrap: nowrap; } }
+
+/* Computador: a ilustração da parede fica à direita, ao lado do título do meio do texto */
+@media (min-width: 761px) {
+  .lofts-pg .lp-open { row-gap: 0; align-items: start; }
+  .lofts-pg .lp-open .lp-intro, .lofts-pg .lp-open .lp-texto { display: contents; }
+  .lofts-pg .lp-open .lp-tit { grid-column: 1 / span 2; grid-row: 1; }
+  .lofts-pg .lp-open .lp-texto .lp-parte1 { grid-column: 1 / span 2; grid-row: 2; display: block; }
+  .lofts-pg .lp-open .lp-texto .lp-meio { grid-column: 1 / span 2; grid-row: 3; align-self: center; margin: 16px 0 6px; }
+  .lofts-pg .lp-open .lp-texto .lp-parte2 { grid-column: 1 / span 2; grid-row: 4; display: block; }
+  .lofts-pg .lp-open > .lp-taipa { grid-column: 3; grid-row: 3 / span 2; align-self: start; }
+}
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-taipa-m { margin-top: 2px; } }
+
+/* Computador: ilustração centrada na altura do título do meio (sobe ao lado do 1º parágrafo e desce ao lado do 2º) */
+@media (min-width: 761px) {
+  .lofts-pg .lp-open > .lp-taipa { grid-row: 3; align-self: center; margin: -52% 0; }
+}
+/* Celular: só o título contorna a ilustração; o 2º parágrafo começa abaixo dela */
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto .lp-parte2 { display: block; }
+}
+@media (min-width: 761px) { .lofts-pg .lp-open .lp-texto .lp-meio { margin: 30px 0 20px; } .lofts-pg .lp-open > .lp-taipa { margin: -52% 0; } }
+
+/* Celular: ilustração maior, centrada no título do meio, contornada pelo fim do texto 1 e pelo começo do texto 2 */
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto .lp-p1a, .lofts-pg .lp-open .lp-texto .lp-p1b { display: inline; }
+  .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: 48%; max-width: 168px; margin: 4px 0 0 14px; }
+}
+
+.br-m { display: none; }
+@media (max-width: 760px) { .br-m { display: inline; } }
+
+/* Ramo acima da frase final (computador e celular); no celular some a frase "Três Lofts-spa…" */
+.lofts-pg .lp-sep3 { margin: 0 auto 16px; }
+.lofts-pg .lp-bloco { gap: 0; }
+@media (max-width: 760px) {
+  .lofts-pg .lp-sep3 { order: 5; margin: 34px auto 14px; }
+  .lofts-pg .lp-fecho2 { margin: 0 auto 12px; }
+  .lofts-pg .lp-corpo { display: none; }
+}
+
+/* Celular: "Contemporaneamente ancestral" com a mesma largura da frase acima dele */
+@media (max-width: 760px) { .lofts-pg .lp-tit h1 { font-size: 19.7px; white-space: nowrap; } }
+
+/* Cards dos lofts: frase-tema em itálico e botões alinhados na base */
+.card .in { display: flex; flex-direction: column; gap: 12px; }
+.card .in p.tema { margin: 0; font-style: italic; font-weight: 600; color: var(--olive); line-height: 1.5; }
+.card .in .btn { margin-top: auto; align-self: flex-start; }
+.card .in p:not(.tema) { margin: 0 0 12px; }
+
+/* Duas manchas grandes (verde e amarelada) atrás do texto de abertura, do lado oposto à ilustração */
+.lofts-pg .wrap { position: relative; isolation: isolate; }
+.lofts-pg .mancha.lo1 { left: -14%; top: 70px; width: 60%; height: 360px; border-radius: 54% 46% 48% 52% / 46% 54% 46% 54%; background: radial-gradient(closest-side, rgba(150,186,140,.62), rgba(150,186,140,.32) 62%, transparent); filter: blur(30px); }
+.lofts-pg .mancha.lo2 { left: 6%; top: 250px; width: 54%; height: 340px; border-radius: 48% 52% 56% 44% / 54% 44% 56% 46%; background: radial-gradient(closest-side, rgba(228,212,138,.62), rgba(228,212,138,.3) 62%, transparent); filter: blur(30px); }
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo1 { left: -16%; top: 150px; width: 84%; height: 320px; }
+  .lofts-pg .mancha.lo2 { left: -8%; top: 430px; width: 80%; height: 320px; }
+}
+
+/* Lofts: manchas verde e amarela juntas, nascendo atrás da ilustração e invadindo o texto */
+.lofts-pg .mancha.lo1 { left: 300px; top: 0; width: 900px; height: 470px; }
+.lofts-pg .mancha.lo2 { left: 380px; top: 40px; width: 840px; height: 620px; }
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo1 { left: 8%; top: 70px; width: 100%; height: 360px; }
+  .lofts-pg .mancha.lo2 { left: 20%; top: 110px; width: 92%; height: 500px; }
+}
+.lofts-pg .mancha.lo1 { background: radial-gradient(closest-side, rgba(150,186,140,.78), rgba(150,186,140,.5) 55%, rgba(150,186,140,.16) 82%, transparent); }
+.lofts-pg .mancha.lo2 { background: radial-gradient(closest-side, rgba(228,212,138,.78), rgba(228,212,138,.5) 55%, rgba(228,212,138,.16) 82%, transparent); }
+
+/* Lofts: borda da aquarela se dissolve nas manchas (sem corte marcado) */
+.lp-taipa img {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 22%, #000 90%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 16%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 22%, #000 90%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 16%, #000 84%, transparent 100%);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+
+/* Lofts (computador): borboleta amarela clara ao lado do título "Qual é o tempo do seu amor?" */
+@media (min-width: 761px) {
+  .lofts-pg .lp-pergunta { position: relative; }
+  .lofts-pg .lp-pergunta::after { content: ""; position: absolute; left: calc(50% + 113px); top: -70px; width: 64px; height: 70px; background: url(borb-amarela-a.webp) center / contain no-repeat; transform: rotate(-9deg); filter: drop-shadow(0 3px 6px rgba(120, 90, 10, .22)); pointer-events: none; }
+}
+
+/* Lofts (celular): borboleta amarela no título "Qual é o tempo do seu amor?" */
+@media (max-width: 760px) {
+  .lofts-pg .lp-sub { position: relative; }
+  .lofts-pg .lp-sub::after { content: ""; position: absolute; left: calc(50% + 114px); top: -56px; width: 46px; height: 50px; background: url(borb-amarela-a.webp) center / contain no-repeat; transform: rotate(-9deg); filter: drop-shadow(0 3px 5px rgba(120, 90, 10, .22)); pointer-events: none; }
+}
+
+/* Lofts: texto 1 e texto 2 emendados num só (contornando a ilustração); título do meio depois deles */
+.lofts-pg .lp-open .lp-texto .lp-parte2 { display: inline; }
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto .lp-parte2 { display: inline; }
+  .lofts-pg .lp-open .lp-texto .lp-meio { clear: both; margin: 22px 0 6px; }
+}
+@media (min-width: 761px) {
+  .lofts-pg .lp-open .lp-texto .lp-meio { grid-column: 1 / span 2; grid-row: 3; margin: 26px 0 0; }
+  .lofts-pg .lp-open > .lp-taipa { grid-column: 3; grid-row: 2 / span 2; align-self: center; margin: 0; }
+}
+
+/* Computador: ilustração alinhada ao texto principal; frase do meio numa linha só, centrada, abaixo */
+@media (min-width: 761px) {
+  .lofts-pg .lp-open > .lp-taipa { grid-column: 3; grid-row: 1 / span 2; align-self: center; margin: -24px 0; }
+  .lofts-pg .lp-open .lp-texto .lp-meio { grid-column: 1 / -1; grid-row: 3; margin: 30px 0 0; white-space: nowrap; text-wrap: nowrap; }
+}
+/* Celular: a ilustração começa depois de 3 linhas inteiras do texto */
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto .lp-parte1::before { content: ""; float: right; width: 0; height: 86px; }
+  .lofts-pg .lp-open .lp-texto .lp-taipa-m { clear: right; margin: 0 0 62px 14px; }
+}
+/* Celular: o fim do texto começa só depois da ilustração, em linhas completas */
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-baixo { display: block; clear: both; } }
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: 48%; max-width: 168px; } }
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-taipa-m { margin-bottom: 34px; } }
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: 55%; max-width: 196px; margin-bottom: 8px; } }
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto, .lofts-pg .lp-open .lp-texto p { font-size: 14px; line-height: 1.95; }
+  .lofts-pg .lp-open .lp-texto .lp-parte1::before { height: 82px; }
+}
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-taipa-m { margin-bottom: -16px; } }
+
+/* Lofts: terceira mancha, amarela clara, sobre a verde acima da ilustração (por baixo do texto) */
+.lofts-pg .mancha.lo3 { left: 430px; top: -30px; width: 700px; height: 300px; border-radius: 52% 48% 46% 54% / 50% 46% 54% 50%; background: radial-gradient(closest-side, rgba(238,226,150,.7), rgba(238,226,150,.42) 55%, rgba(238,226,150,.14) 82%, transparent); filter: blur(30px); }
+@media (max-width: 760px) { .lofts-pg .mancha.lo3 { left: 22%; top: 30px; width: 96%; height: 280px; } }

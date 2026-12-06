@@ -31,6 +31,7 @@ img { max-width: 100%; height: auto; display: block; } p { margin: 0; } a { colo
 .eyebrow { font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--olive); }
 h1 { margin: 0; font-family: var(--script); font-weight: 400; color: var(--olive); font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.15; }
 .lede { max-width: 56ch; }
+.lede.ficha { margin-top: 10px; font-weight: 600; color: var(--olive, #6b7a45); }
 .gal { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 8px; }
 .gal figure { margin: 0; filter: drop-shadow(0 12px 18px rgba(50,60,35,.2)); position: relative; }
 .gal figure:first-child { grid-column: 1 / -1; }
@@ -132,6 +133,7 @@ h1, h2, h3, .disp h2 { font-size: var(--tt) !important; }
       <span class="eyebrow" id="l-nome"></span>
       <h1 id="l-titulo"></h1>
       <p class="lede" id="l-texto"></p>
+      <p class="lede ficha" id="l-ficha"></p>
     </div>
     <div class="gal" id="l-gal"></div>
     <div class="completo"><div class="cw b1"></div><div class="cw g1"></div><div class="cw g2"></div><div class="completo-t"><h2 class="facts-t">Dias de Spa num Loft-Spa</h2><p class="facts-p">Nossos lofts são bem equipados. Eles tem tudo o que você precisa para um final de semana com conforto no mato</p></div>
@@ -164,7 +166,7 @@ h1, h2, h3, .disp h2 { font-size: var(--tt) !important; }
   var K = window.KAA, $ = function (i) { return document.getElementById(i); };
   var q = document.body.getAttribute("data-loft") || new URLSearchParams(location.search).get("loft"); if (!K.LOFTS[q]) q = "1";
   var L = K.LOFTS[q];
-  $("l-nome").textContent = L.nome; $("l-titulo").textContent = L.nome.replace("Loft-Spa ", ""); $("l-texto").textContent = L.texto; $("l-prat").lastChild.textContent = " no " + L.nome;
+  $("l-nome").textContent = L.nome; $("l-titulo").textContent = L.nome.replace("Loft-Spa ", ""); $("l-texto").textContent = L.texto; $("l-ficha").textContent = ({"1": "Nosso loft-spa mais amplo, com mais de 130 m², área gourmet externa, ofurô aquecido e fogo de chão, tudo privativo.", "2": "São 110 m² com área gourmet externa, ofurô aquecido e fogo de chão privativos.", "3": "São 110 m² com área gourmet externa, ofurô aquecido e fogo de chão privativos."})[q]; $("l-prat").lastChild.textContent = " no " + L.nome;
 
   $("l-gal").innerHTML = L.fotos.map(function (f) { return '<figure><img src="assets/' + f[0] + '" alt="' + f[1] + '" loading="lazy"></figure>'; }).join("");
   $("others").innerHTML = Object.keys(K.LOFTS).map(function (k) { return '<a href="' + K.LOFTS[k].slug + '.html"' + (k === q ? ' aria-current="page"' : '') + '>' + K.LOFTS[k].nome + '</a>'; }).join("");

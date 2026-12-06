@@ -129,6 +129,16 @@ def aplicar_marcadores(texto):
     return texto
 
 
+# Frase-tema e descrição de cada card na página Nossos Lofts-Spa
+CARDS_TXT = {
+    "1": ("O tempo de crescer lado a lado.",
+          "Assim como o capim, que cria raízes sem perder a liberdade de dançar com o vento, o Kaápim celebra a cumplicidade. Espaço para viver o amor em toda a sua liberdade."),
+    "2": ("O tempo de cuidar do amor.",
+          "Inspirado na delicadeza da camomila, um refúgio onde o afeto encontra a serenidade. Um convite a prolongar os abraços, cultivar a intimidade e redescobrir a beleza de estar juntos."),
+    "3": ("O tempo de florescer juntos.",
+          "Inspirado na flor que encanta os sentidos, o Kaápuchinha celebra a vitalidade do amor. Um lugar para despertar sensações e transformar instantes em memórias que florescem."),
+}
+
 FOTO_CARD = {"1": ("quarto-taipa.webp", "Cama de casal diante da parede de taipa de pilão, com luminárias de franjas e abajures acesos"),
              "2": ("det-cadeiras.webp", "Poltronas de madeira com almofadas e um vaso de flores secas"),
              "3": ("fachada-capuchinha.webp", "Fachada de ripas de madeira e painel de taipa sobre um canteiro de capuchinhas")}
@@ -144,7 +154,7 @@ BASE_HTML = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
-<link rel="stylesheet" href="assets/paginas.css?v=53">
+<link rel="stylesheet" href="assets/paginas.css?v=113">
 <link rel="stylesheet" href="assets/menu.css?v=2">
 </head>
 <body>
@@ -183,10 +193,10 @@ def gerar_paginas_internas(lofts, amen):
         cards = ""
         for k, L in lofts.items():
             f, alt = FOTO_CARD[k]
-            curto = L["texto"].split(". ")[0].rstrip(".") + "."
+            tema, desc_card = CARDS_TXT[k]
             cards += ('<article class="card"><span class="tag">%s</span><figure class="ph%s"><img src="assets/%s" alt="%s" loading="lazy"></figure>'
-                      '<div class="in"><h3>%s</h3><p>%s</p><a class="btn" href="%s.html">Conheça este loft</a></div></article>\n'
-                      % (a(L["nome"]), " b" if k == "2" else "", f, a(alt), a(L["nome"].replace("Loft-Spa ", "")), a(curto), L["slug"]))
+                      '<div class="in"><h3>%s</h3><p class="tema">%s</p><p>%s</p><a class="btn" href="%s.html">Conheça este loft</a></div></article>\n'
+                      % (a(L["nome"]), " b" if k == "2" else "", f, a(alt), a(L["nome"].replace("Loft-Spa ", "")), a(tema), a(desc_card), L["slug"]))
         corpo = corpo.replace("{{CARDS_LOFTS}}", cards)
         metade = (len(amen) + 1) // 2
         corpo = corpo.replace("{{AMENIDADES}}", "".join('<ul class="tick">%s</ul>' % "".join("<li>%s</li>" % a(x) for x in col) for col in (amen[:metade], amen[metade:])))
