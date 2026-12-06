@@ -426,3 +426,13 @@ h1, h2, h3, .li .txt h2.tit, .ritual .txt h2.tit, .card h3, .lp .sec h2, .lp .ct
 /* Lofts: terceira mancha, amarela clara, sobre a verde acima da ilustração (por baixo do texto) */
 .lofts-pg .mancha.lo3 { left: 430px; top: -30px; width: 700px; height: 300px; border-radius: 52% 48% 46% 54% / 50% 46% 54% 50%; background: radial-gradient(closest-side, rgba(238,226,150,.7), rgba(238,226,150,.42) 55%, rgba(238,226,150,.14) 82%, transparent); filter: blur(30px); }
 @media (max-width: 760px) { .lofts-pg .mancha.lo3 { left: 22%; top: 30px; width: 96%; height: 280px; } }
+
+/* Lofts: borboleta centralizada acima do Vini, com respiro entre ela e a frase do meio */
+@media (min-width: 761px) {
+  .lofts-pg .lp-sep { margin: 112px auto 22px; }
+  .lofts-pg .lp-pergunta::after { left: calc(50% - 32px); top: -122px; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .lp-sep { margin: 66px auto 18px; }
+  .lofts-pg .lp-sub::after { left: calc(50% - 23px); top: -96px; }
+}
