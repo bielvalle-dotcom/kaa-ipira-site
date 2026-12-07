@@ -436,3 +436,95 @@ h1, h2, h3, .li .txt h2.tit, .ritual .txt h2.tit, .card h3, .lp .sec h2, .lp .ct
   .lofts-pg .lp-sep { margin: 66px auto 18px; }
   .lofts-pg .lp-sub::after { left: calc(50% - 23px); top: -96px; }
 }
+
+/* Lofts: menos espaço entre as linhas do texto principal */
+@media (min-width: 761px) { .lofts-pg .lp-open .lp-texto { line-height: 2.05; } .lofts-pg .lp-open .lp-texto p { line-height: 2.05; } }
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto, .lofts-pg .lp-open .lp-texto p { line-height: 1.7; }
+  .lofts-pg .lp-open .lp-texto .lp-parte1::before { height: 73px; }
+}
+
+/* Lofts (computador): ilustração menor e linhas mais juntas, para o texto caber em 5 linhas */
+@media (min-width: 761px) {
+  .lofts-pg .lp-open { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, .72fr); }
+  .lofts-pg .lp-open .lp-texto, .lofts-pg .lp-open .lp-texto p { line-height: 1.9; }
+}
+
+/* Lofts (computador): frase do meio centrada no mesmo eixo do texto principal acima dela */
+@media (min-width: 761px) {
+  .lofts-pg .lp-open .lp-texto .lp-meio { grid-column: 1 / span 2; justify-self: center; width: max-content; max-width: none; }
+}
+@media (min-width: 761px) {
+  .lofts-pg .lp-open .lp-texto .lp-meio { justify-self: stretch; width: auto; white-space: normal; text-wrap: balance; margin-top: 22px; }
+}
+@media (min-width: 761px) {
+  .lofts-pg .lp-open .lp-texto .lp-meio { white-space: nowrap; text-wrap: nowrap; font-size: clamp(15px, 1.53vw, 22px); margin-top: 26px; }
+}
+/* Lofts (computador): frase colada ao texto, como a última frase dele; mais respiro até a borboleta e o Vini */
+@media (min-width: 761px) {
+  .lofts-pg .lp-open .lp-texto .lp-meio { margin-top: 4px; }
+  .lofts-pg .lp-sep { margin-top: 150px; }
+}
+
+/* Lofts: manchas só na seção 1 (texto + aquarela); não descem até a borboleta e o Vini */
+@media (min-width: 761px) {
+  .lofts-pg .mancha.lo1 { left: 340px; top: -20px; width: 800px; height: 270px; }
+  .lofts-pg .mancha.lo2 { left: 420px; top: 5px; width: 740px; height: 270px; }
+  .lofts-pg .mancha.lo3 { left: 470px; top: -50px; width: 640px; height: 210px; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo1 { top: 40px; height: 330px; }
+  .lofts-pg .mancha.lo2 { top: 70px; height: 360px; }
+  .lofts-pg .mancha.lo3 { top: 20px; height: 240px; }
+}
+/* Lofts: manchas descem e crescem até a frase do meio */
+@media (min-width: 761px) {
+  .lofts-pg .mancha.lo1 { height: 330px; }
+  .lofts-pg .mancha.lo2 { top: 0; height: 330px; }
+  .lofts-pg .mancha.lo3 { height: 250px; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo1 { height: 400px; }
+  .lofts-pg .mancha.lo2 { height: 430px; }
+  .lofts-pg .mancha.lo3 { height: 290px; }
+}
+
+/* Lofts: mancha amarela grande à esquerda do texto, só na seção 1, quase tocando as outras */
+.lofts-pg .mancha.lo4 { left: -170px; top: 30px; width: 600px; height: 300px; border-radius: 48% 52% 54% 46% / 52% 46% 54% 48%; background: radial-gradient(closest-side, rgba(232,216,140,.72), rgba(232,216,140,.46) 55%, rgba(232,216,140,.15) 82%, transparent); filter: blur(30px); }
+@media (max-width: 760px) { .lofts-pg .mancha.lo4 { left: -30%; top: 70px; width: 96%; height: 380px; } }
+
+/* Lofts: Vini sobe (fecha a parte de cima); borboleta desce para cima do título "Qual é o tempo do seu amor?" */
+@media (min-width: 761px) {
+  .lofts-pg .lp-sep { margin: 40px auto 104px; }
+  .lofts-pg .lp-pergunta::after { left: calc(50% - 32px); top: -70px; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .lp-sep { margin: 28px auto 64px; }
+  .lofts-pg .lp-sub::after { left: calc(50% - 23px); top: -54px; }
+}
+@media (min-width: 761px) { .lofts-pg .lp-sep { margin-top: 22px; } }
+@media (max-width: 760px) { .lofts-pg .lp-sep { margin-top: 6px; } }
+
+/* Lofts: Vini centrado com o texto; borboleta sobre a letra Q de "Qual é o tempo do seu amor?" */
+@media (min-width: 761px) {
+  .lofts-pg .lp-sep { position: relative; left: -13.9%; }
+  .lofts-pg .lp-pergunta::after { left: calc(50% - 203px); top: -58px; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .lp-sub::after { left: -13px; top: -46px; }
+}
+/* Lofts (computador): borboleta à esquerda do título "Qual é o tempo do seu amor?" */
+@media (min-width: 761px) { .lofts-pg .lp-pergunta::after { left: calc(50% - 336px); top: -25px; } }
+
+/* Lofts: volta à solução anterior — borboleta centralizada acima do Vini, que fica acima do título */
+@media (min-width: 761px) {
+  .lofts-pg .lp-sep { position: static; left: auto; margin: 112px auto 22px; }
+  .lofts-pg .lp-pergunta::after { left: calc(50% - 32px); top: -122px; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .lp-sep { margin: 66px auto 18px; }
+  .lofts-pg .lp-sub::after { left: calc(50% - 23px); top: -96px; }
+}
+/* Lofts: mais espaço entre o texto de cima e a borboleta (início de outra seção) */
+@media (min-width: 761px) { .lofts-pg .lp-sep { margin-top: 170px; } }
+@media (max-width: 760px) { .lofts-pg .lp-sep { margin-top: 104px; } }
