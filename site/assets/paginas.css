@@ -656,7 +656,6 @@ h1, h2, h3, .li .txt h2.tit, .ritual .txt h2.tit, .card h3, .lp .sec h2, .lp .ct
 }
 
 /* Computador: a frase "Porque há lugares..." ocupa o lugar do título (o h1 segue só para o Google e leitores de tela) */
-@media (max-width: 760px) { .lofts-pg .lp-tit h2.lp-meio-topo { display: none; } }
 @media (min-width: 761px) {
   .lofts-pg .lp-tit h1 { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .lofts-pg .lp-texto h2.lp-meio { display: none; }
@@ -710,3 +709,433 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
   .lofts-pg .lp-jardim { margin-top: -12px; }
 }
 @media (max-width: 760px) { .lofts-pg .lp-jardim .j-fm1, .lofts-pg .lp-jardim .j-fm2, .lofts-pg .lp-jardim .j-fm3 { width: 23.5%; } .lofts-pg .lp-jardim .j-fm1 { left: 19%; } .lofts-pg .lp-jardim .j-fm2 { left: 39%; } .lofts-pg .lp-jardim .j-fm3 { left: 59.5%; } }
+
+/* Os Lofts-Spa: disponibilidade nas datas escolhidas na home */
+.lofts-pg .card { scroll-margin-top: 96px; }
+.lofts-pg .card .in p.card-disp { margin: auto 0 0; font-weight: 600; font-size: .95rem; }
+.lofts-pg .card .in p.card-disp[hidden] { display: none; }
+.lofts-pg .card .in p.card-disp.sim { color: #2E7637; }
+.lofts-pg .card .in p.card-disp.nao { color: #8A3B2C; }
+.lofts-pg .card .in p.card-disp:not([hidden]) + .btn { margin-top: 0; }
+.lofts-pg .card .in a.btn.reservado { background: #F4EFDF !important; border-color: rgba(106,116,68,.35) !important; color: #566049 !important; }
+.lofts-pg .card .in a.btn.reservado:hover, .lofts-pg .card .in a.btn.reservado:focus-visible { background: #D6A9AC !important; border-color: #D6A9AC !important; color: #FBF8EE !important; }
+
+/* jardim dos lofts mais claro (computador e celular) */
+.lofts-pg .lp-jardim { opacity: .72; }
+
+/* tela estreita: jardim maior e contínuo atrás do livro */
+@media (max-width: 760px) {
+  .lofts-pg .lp-jardim .j-fe { left: -1%; width: 28%; }
+  .lofts-pg .lp-jardim .j-fm1 { left: 15.5%; width: 32%; }
+  .lofts-pg .lp-jardim .j-fm2 { left: 34%; width: 32%; }
+  .lofts-pg .lp-jardim .j-fm3 { left: 52.5%; width: 32%; }
+  .lofts-pg .lp-jardim .j-fd { right: -1%; left: auto; width: 24%; }
+}
+
+/* jardim mais afastado do texto; no celular, um vine de cada lado da pergunta */
+@media (min-width: 761px) {
+  .lofts-pg .lp-jardim { margin-top: 52px; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .lp-jardim { margin-top: 20px; margin-bottom: -6px; }
+  .lofts-pg .lp-jardim .j-vine { display: none; }
+  .lofts-pg .lp-jardim .j-vine2, .lofts-pg .lp-jardim .j-vine3 { display: block; position: absolute; top: calc(100% + 1px); bottom: auto; width: calc((100% - 232px) / 2); height: auto; aspect-ratio: 220 / 26; margin: 0; transform: none; }
+  .lofts-pg .lp-jardim .j-vine2 { left: 0; right: auto; }
+  .lofts-pg .lp-jardim .j-vine3 { right: 0; left: auto; }
+}
+
+/* Celular: a frase também ocupa o lugar do título (o h1 segue só para o Google e leitores de tela) */
+@media (max-width: 760px) {
+  .lofts-pg .lp-tit h1 { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio-topo { display: block; margin: 0; font-size: 17px; line-height: 1.4; text-align: center; text-wrap: balance; }
+  .lofts-pg .lp-jardim { margin-top: 44px; }
+}
+
+/* celular: jardim e pergunta mais próximos do texto; computador: jardim mais abaixo */
+@media (max-width: 760px) {
+  .lofts-pg .lp-jardim { margin-top: 14px; margin-bottom: -18px; }
+  .lofts-pg .lp-jardim .j-vine2, .lofts-pg .lp-jardim .j-vine3 { top: calc(100% - 11px); }
+}
+@media (min-width: 761px) {
+  .lofts-pg .lp-jardim { margin-top: 92px; }
+}
+
+/* computador: jardim um pouco mais alto */
+@media (min-width: 761px) { .lofts-pg .lp-jardim { margin-top: 56px; } }
+
+/* celular: texto contínuo ao lado da taipa ("florescer, de crescer…" na mesma linha) */
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-baixo { display: inline; clear: none; } }
+
+/* celular: raminhos acompanham o tamanho da frase, sem passar por cima dela */
+@media (max-width: 760px) { .lofts-pg .lp-jardim .j-vine2, .lofts-pg .lp-jardim .j-vine3 { width: calc((100% - 13.5 * var(--tt) - 16px) / 2); } }
+
+/* computador: título da largura do texto abaixo; jardim e livro mais claros */
+@media (min-width: 761px) {
+  .lofts-pg .lp-open .lp-tit { container-type: inline-size; justify-self: stretch; }
+  .lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio-topo { font-size: 3.24cqi; }
+  .lofts-pg .lp-jardim { opacity: .56; }
+}
+
+/* celular: taipa um pouco menor, mais largura para o texto */
+@media (max-width: 760px) { .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: 44%; max-width: 162px; margin-left: 10px; } }
+
+/* celular: frase dos três lofts, em uma linha, abaixo da pergunta; jardim mais afastado dela */
+@media (max-width: 760px) {
+  .lofts-pg .lp-pergunta .lp-corpo { display: block; white-space: nowrap; text-wrap: nowrap; font-size: min(15px, calc((100vw - 32px) / 38)); line-height: 1.6; letter-spacing: 0; text-align: center; justify-self: center; margin: -6px auto 22px; }
+  .lofts-pg .lp-jardim { margin-bottom: -2px; }
+  .lofts-pg .lp-jardim .j-vine2, .lofts-pg .lp-jardim .j-vine3 { top: calc(100% + 5px); }
+}
+@media (min-width: 761px) {
+  .lofts-pg .lp-jardim { margin-bottom: 40px; }
+  .lofts-pg .lp-jardim .j-vine2, .lofts-pg .lp-jardim .j-vine3 { bottom: calc(-21% - 22px); }
+}
+
+/* celular: frase dos três lofts em duas linhas, letra maior */
+@media (max-width: 760px) { .lofts-pg .lp-pergunta .lp-corpo { font-size: min(15px, calc((100vw - 36px) / 24.5)); line-height: 1.7; margin-top: -4px; } }
+
+/* celular: "Três maneiras…" em 12px; computador mantém "Diferentes maneiras…" */
+.lofts-pg .lp-so-m { display: none; }
+@media (max-width: 760px) { .lofts-pg .lp-so-m { display: inline; } .lofts-pg .lp-so-d { display: none; } .lofts-pg .lp-pergunta .lp-corpo { font-size: 12px; } }
+
+/* TESTE 2: pergunta e vines fecham o texto, acima do jardim; abaixo dele só a frase dos três lofts */
+.lofts-pg .lp-chamada-topo { display: flex; align-items: center; justify-content: center; align-self: stretch; }
+.lofts-pg .lp-chamada-topo .lp-sub { order: 0; flex: none; margin: 0; white-space: nowrap; }
+.lofts-pg .lp-chamada-topo .vine { flex: 1 1 0; width: auto; min-width: 0; height: auto; aspect-ratio: 220 / 26; margin: 0; }
+.lofts-pg .lp-jardim .j-vine, .lofts-pg .lp-jardim .j-vine2, .lofts-pg .lp-jardim .j-vine3 { display: none !important; }
+@media (max-width: 760px) {
+  .lofts-pg .lp-chamada-topo { order: 4; gap: 8px; margin: -8px 0 0; }
+  .lofts-pg .lp-jardim { margin-top: 40px; margin-bottom: -18px; }
+  .lofts-pg .lp-pergunta .lp-corpo { font-size: min(15px, calc((100vw - 36px) / 22)); margin-top: 0; }
+}
+@media (min-width: 761px) {
+  /* mesma largura da coluna do texto: começa e termina com ele */
+  .lofts-pg .lp-chamada-topo { gap: 22px; width: calc((100% - 60px) * 2 / 2.72 + 30px); margin: 34px 0 0; align-self: flex-start; }
+  .lofts-pg .lp-jardim { margin-top: 60px; margin-bottom: -10px; }
+}
+
+/* celular: sem "Um tempo para celebrar o tempo"; título sobe e cresce */
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-tit .eyebrow { display: none; }
+  .lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio-topo { font-size: min(24px, calc((100vw - 40px) / 15.4)); }
+}
+/* computador: pergunta mais perto do texto; frase dos lofts maior, verde, na largura do jardim */
+@media (min-width: 761px) {
+  .lofts-pg .lp-chamada-topo { margin-top: 6px; }
+  .lofts-pg .lp-jardim { margin-top: 90px; }
+  .lofts-pg .lp-pergunta .lp-corpo { font-size: 2.45cqi; color: var(--olive); }
+}
+
+/* celular: título em 20px; frase dos lofts verde */
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio-topo { font-size: min(20px, calc((100vw - 40px) / 15.4)); }
+  .lofts-pg .lp-pergunta .lp-corpo { color: var(--olive); }
+}
+/* computador: frase dos lofts começa e termina com o jardim */
+@media (min-width: 761px) { .lofts-pg .lp-pergunta .lp-corpo { font-size: 2.222cqi; position: relative; left: -.25cqi; } }
+
+/* celular: as manchas azul clara e amarela do computador, descendo do texto até o jardim */
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo9 { display: block; left: -12%; top: 300px; width: 100%; height: 430px; border-radius: 52% 48% 48% 52% / 46% 54% 46% 54%; background: radial-gradient(closest-side, rgba(166,206,184,.62), rgba(166,206,184,.38) 55%, rgba(166,206,184,.12) 82%, transparent); filter: blur(30px); }
+  .lofts-pg .mancha.lo8 { display: block; left: 22%; top: 500px; width: 92%; height: 340px; border-radius: 46% 54% 54% 46% / 54% 46% 54% 46%; background: radial-gradient(closest-side, rgba(228,212,138,.72), rgba(228,212,138,.46) 55%, rgba(228,212,138,.15) 82%, transparent); filter: blur(30px); }
+}
+
+/* celular: azul e amarela sobem para trás do texto e da taipa; terminam na 1ª borboleta */
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo9 { top: 160px; height: 370px; }
+  .lofts-pg .mancha.lo8 { top: 230px; height: 300px; }
+}
+
+/* celular: pergunta do tamanho do título, com um só vine maior embaixo */
+@media (max-width: 760px) {
+  .lofts-pg .lp-chamada-topo { flex-direction: column; gap: 10px; margin-top: 0; }
+  .lofts-pg .lp-chamada-topo .vine:first-child { display: none; }
+  .lofts-pg .lp-chamada-topo .vine { flex: none; width: min(210px, 56vw); }
+  .lofts-pg .lp-chamada-topo .lp-sub { font-size: min(20px, calc((100vw - 40px) / 15.4)); }
+  .lofts-pg .lp-jardim { margin-top: 38px; }
+}
+
+/* vines da pergunta mais clarinhos; no celular a pergunta sobe */
+.lofts-pg .lp-chamada-topo .vine { opacity: .5; }
+@media (max-width: 760px) { .lofts-pg .lp-chamada-topo { margin-top: -14px; } }
+.lofts-pg .lp-open .lp-texto .lp-nh, .lofts-pg .lp-open .lp-texto .lp-p1b { -webkit-hyphens: none; hyphens: none; }
+
+/* celular: "…ao longo do tempo." e "Assim como o mato…" em nova linha; taipa depois de 2 linhas */
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto .lp-parte1::before { content: ""; float: right; width: 0; height: 3.9em; }
+  .lofts-pg .lp-open .lp-texto .lp-taipa-m { float: right; clear: right; width: 44%; max-width: 168px; margin: 0 0 0 10px; }
+}
+
+/* celular: linhas definidas — "…mora. Assim como" / "o mato, o amor tem seus ciclos." / "Tem tempo de criar raízes, de" / "florescer…" */
+@media (max-width: 760px) {
+  .lofts-pg .lp-open .lp-texto .lp-junto { white-space: nowrap; }
+  .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: calc(100% - 228px); max-width: 168px; }
+  /* vine acima da pergunta, e a pergunta mais perto das borboletas */
+  .lofts-pg .lp-chamada-topo .vine:first-child { display: block; }
+  .lofts-pg .lp-chamada-topo .vine:last-child { display: none; }
+  .lofts-pg .lp-jardim { margin-top: 14px; }
+}
+@media (max-width: 385px) { .lofts-pg .lp-open .lp-texto, .lofts-pg .lp-open .lp-texto p { font-size: 13px; } .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: calc(100% - 212px); } }
+
+/* celular: vine menor (do "é" ao "seu" da pergunta) e mais respiro antes das borboletas */
+@media (max-width: 760px) {
+  .lofts-pg .lp-chamada-topo .vine:first-child { width: calc(7.8 * min(20px, (100vw - 40px) / 15.4)); height: calc(.92 * min(20px, (100vw - 40px) / 15.4)); position: relative; left: calc(-.37 * min(20px, (100vw - 40px) / 15.4)); }
+  .lofts-pg .lp-jardim { margin-top: 48px; }
+}
+
+/* celular: amarela no canto superior esquerdo (do título ao começo do texto) e azul maior, subindo sobre o amarelo */
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo7 { display: block; left: -30%; top: -30px; width: 96%; height: 290px; border-radius: 50% 50% 46% 54% / 46% 54% 46% 54%; background: radial-gradient(closest-side, rgba(234,214,128,.9), rgba(234,214,128,.62) 55%, rgba(234,214,128,.2) 82%, transparent); filter: blur(30px); }
+  .lofts-pg .mancha.lo9 { left: -10%; top: 100px; width: 112%; height: 480px; }
+}
+
+/* celular: amarela da direita desce abaixo da pergunta, até o livro e a parte de cima do jardim à direita (como no computador) */
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo8 { left: 30%; top: 360px; width: 92%; height: 290px; background: radial-gradient(closest-side, rgba(232,214,130,.85), rgba(232,214,130,.56) 55%, rgba(232,214,130,.18) 82%, transparent); }
+}
+
+/* celular: amarela da direita mais alta (termina no começo do livro) e invadindo o azul atrás da pergunta */
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo8 { left: 18%; top: 270px; width: 100%; height: 280px; }
+  .lofts-pg .mancha.lo9 { height: 440px; }
+}
+
+/* celular: amarela de cima mais clara; duas borboletas brancas junto das amarelas */
+@media (max-width: 760px) {
+  .lofts-pg .mancha.lo7 { background: radial-gradient(closest-side, rgba(236,218,140,.6), rgba(236,218,140,.4) 55%, rgba(236,218,140,.13) 82%, transparent); }
+  .lofts-pg .lp-jardim .j-c2, .lofts-pg .lp-jardim .j-c4 { display: block; position: absolute; width: 9%; height: auto; }
+  .lofts-pg .lp-jardim .j-c2 { left: 22%; top: 2%; }
+  .lofts-pg .lp-jardim .j-c4 { left: 68%; top: 12%; }
+}
+
+/* celular: amarela clara nas divisões entre os lofts, atrás das fotos (o fundo dos cartões deixa a cor aparecer) */
+.lofts-pg .mancha.m5, .lofts-pg .mancha.m6 { display: none; }
+@media (max-width: 760px) {
+  .lofts-pg .mancha.m5, .lofts-pg .mancha.m6 { display: block; position: absolute; z-index: -1; width: 124%; height: 460px; border-radius: 50% 50% 46% 54% / 46% 54% 46% 54%; background: radial-gradient(closest-side, rgba(236,218,136,.72), rgba(236,218,136,.48) 55%, rgba(236,218,136,.16) 82%, transparent); filter: blur(30px); pointer-events: none; }
+  .lofts-pg .mancha.m5 { left: -18%; top: calc(32.3% - 230px); }
+  .lofts-pg .mancha.m6 { left: -6%; top: calc(66.5% - 230px); }
+  .lofts-pg .cards-area .card { background: rgba(253,251,244,.58); }
+}
+
+/* celular: três borboletas brancas (mais altas, a terceira perto de "amor") e a amarela do livro maior */
+@media (max-width: 760px) {
+  .lofts-pg .lp-jardim .j-c2 { left: 28%; top: -9%; }
+  .lofts-pg .lp-jardim .j-c4 { left: 67%; top: -5%; }
+  .lofts-pg .lp-jardim .j-c3 { display: block; position: absolute; width: 9%; height: auto; left: 79%; top: -21%; }
+  .lofts-pg .lp-jardim .j-b2 { width: 19%; left: 41%; top: -22%; }
+}
+
+/* celular: jardim da direita invertido e junto do resto; amarela invertida beijando a lavanda alta; sem a 3ª branca */
+@media (max-width: 760px) {
+  .lofts-pg .lp-jardim .j-fd { transform: scaleX(-1); width: 27%; right: auto; left: 72.5%; }
+  .lofts-pg .lp-jardim .j-b4 { left: 74.6%; right: auto; top: 15.5%; bottom: auto; width: 11%; transform: scaleX(-1) rotate(-6deg); }
+  .lofts-pg .lp-jardim .j-c3 { display: none; }
+}
+
+/* celular: bloco sobe; mais ar entre o vine e a pergunta; verde/azul à esquerda (por trás de todas) e amarela à direita; 3ª branca à esquerda */
+@media (max-width: 760px) {
+  section.lofts-pg { padding-top: 8px; }
+  .lofts-pg .lp-tit { margin-top: 4px; }
+  .lofts-pg .lp-chamada-topo { gap: 24px; }
+  .lofts-pg .mancha.lo9 { left: -36%; z-index: -2; }
+  .lofts-pg .mancha.lo1 { left: -16%; z-index: -2; }
+  .lofts-pg .mancha.lo8 { left: 40%; }
+  .lofts-pg .lp-jardim .j-c1 { display: block; position: absolute; width: 9%; height: auto; left: 7.5%; top: 7%; }
+}
+
+/* celular: manchas = as mesmas do computador (imagem tirada delas), no lugar das manchas soltas do topo */
+@media (max-width: 760px) {
+  .lofts-pg .wrap > .mancha[class*="lo"] { display: none; }
+  .lofts-pg .wrap > .mancha.lo1 { display: block; left: 0; top: -8px; width: 100%; height: 582px; border-radius: 0; filter: none; z-index: -2; background: url("lofts-manchas-m.webp") 0 0 / 100% 100% no-repeat; }
+}
+
+/* celular: amarela à esquerda (do título ao fim do texto) e amarela da aquarela avançando sobre o azul, em transição suave */
+@media (max-width: 760px) {
+  .lofts-pg .wrap > .mancha.lo2, .lofts-pg .wrap > .mancha.lo3 { display: block; z-index: -1; filter: blur(30px); border-radius: 50%; background: radial-gradient(closest-side, rgba(236,216,128,.78), rgba(236,216,128,.54) 52%, rgba(236,216,128,.2) 80%, transparent); }
+  .lofts-pg .wrap > .mancha.lo2 { left: -84px; top: -66px; width: 300px; height: 466px; }
+  .lofts-pg .wrap > .mancha.lo3 { left: 130px; top: 40px; width: 230px; height: 320px; }
+}
+
+/* celular: azul clara no meio, por cima das duas amarelas (atrás de "paredes feitas de terra… o amor tem seus ciclos") */
+@media (max-width: 760px) {
+  .lofts-pg .wrap > .mancha.lo9 { display: block; z-index: -1; left: 40px; top: 60px; width: 250px; height: 280px; border-radius: 50%; filter: blur(28px); background: radial-gradient(closest-side, rgba(184,220,214,.5), rgba(184,220,214,.34) 52%, rgba(184,220,214,.13) 80%, transparent); }
+}
+
+/* celular: amarela da esquerda em forma orgânica (encosta na borda no título, recua na altura de "A mesma terra…", volta embaixo);
+   pergunta mais perto do vine e mais ar até as borboletas */
+@media (max-width: 760px) {
+  .lofts-pg .wrap > .mancha.lo2 { left: -20px; top: -66px; width: 270px; height: 480px; border-radius: 0; filter: blur(20px);
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 270 480' preserveAspectRatio='none'%3E%3Cpath fill='%23ecd880' fill-opacity='.7' d='M0 40C50 0 190 20 205 100C218 165 140 170 148 225C156 280 240 290 210 355C185 410 110 385 90 435C68 480 5 470 0 425L0 375C20 345 82 335 80 272C78 212 18 200 0 150Z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
+  .lofts-pg .wrap > .mancha.lo1 { -webkit-mask-image: radial-gradient(ellipse 96px 112px at 0 200px, transparent 38%, #000 100%); mask-image: radial-gradient(ellipse 96px 112px at 0 200px, transparent 38%, #000 100%); }
+  .lofts-pg .lp-chamada-topo { gap: 8px; }
+  .lofts-pg .lp-jardim { margin-top: 66px; }
+}
+
+/* celular: amarela do topo bem mais clara e começando na segunda frase "Há lugares"; primeira frase em fundo claro */
+@media (max-width: 760px) {
+  .lofts-pg .wrap > .mancha.lo2 { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 270 480' preserveAspectRatio='none'%3E%3Cpath fill='%23ecdc92' fill-opacity='.4' d='M0 136C45 112 180 108 198 160C212 205 140 208 148 250C156 292 240 300 210 360C185 412 110 385 90 435C68 480 5 470 0 425L0 378C20 352 82 342 80 292C78 244 18 228 0 198Z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
+  .lofts-pg .wrap > .mancha.lo1 { -webkit-mask-image: linear-gradient(to bottom, transparent 34px, rgba(0,0,0,.3) 80px, #000 190px), radial-gradient(ellipse 96px 112px at 0 215px, transparent 38%, #000 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 34px, rgba(0,0,0,.3) 80px, #000 190px), radial-gradient(ellipse 96px 112px at 0 215px, transparent 38%, #000 100%); mask-composite: intersect; }
+  .lofts-pg .wrap > .mancha.lo3 { top: 74px; height: 290px; }
+}
+
+/* celular: amarela clara à esquerda, na altura de "A mesma terra… o mato" */
+@media (max-width: 760px) {
+  .lofts-pg .wrap > .mancha.lo4 { display: block; z-index: -1; left: -48px; top: 122px; width: 170px; height: 160px; border-radius: 48% 52% 58% 42% / 52% 44% 56% 48%; filter: blur(18px); background: radial-gradient(closest-side, rgba(238,220,134,.8), rgba(238,220,134,.56) 55%, rgba(238,220,134,.2) 82%, transparent); }
+}
+
+/* celular: posições das borboletas da esquerda (marcadas com X) */
+@media (max-width: 760px) {
+  .lofts-pg .lp-jardim .j-c1 { left: 5.8%; top: 32%; }
+  .lofts-pg .lp-jardim .j-b1 { left: 17%; top: 5%; bottom: auto; right: auto; }
+  .lofts-pg .lp-jardim .j-c2 { left: 8.4%; top: -2%; }
+}
+
+/* celular: amarela clara embaixo à direita (de "sentir e viver o amor" até acima da borboleta branca), passando um pouco sobre o azul */
+@media (max-width: 760px) {
+  .lofts-pg .wrap > .mancha.lo8 { display: block; z-index: -1; left: 136px; top: 244px; width: 240px; height: 260px; border-radius: 50% 50% 48% 52% / 48% 52% 48% 52%; filter: blur(24px); background: radial-gradient(closest-side, rgba(240,222,140,.7), rgba(240,222,140,.5) 55%, rgba(240,222,140,.18) 82%, transparent); }
+}
+
+/* celular: branca selecionada vai para o X (entre a amarela da esquerda e a grande) */
+@media (max-width: 760px) { .lofts-pg .lp-jardim .j-c1 { left: 26%; top: -19%; } }
+
+/* celular: só as flores descem, mais perto da frase; livro e borboletas ficam onde estavam */
+@media (max-width: 760px) { .lofts-pg .lp-jardim .j-fe, .lofts-pg .lp-jardim .j-fd, .lofts-pg .lp-jardim .j-fm1, .lofts-pg .lp-jardim .j-fm2, .lofts-pg .lp-jardim .j-fm3 { translate: 0 8px; } }
+
+/* Celular: topo dos Lofts igual ao design final feito no Canva (página 4) */
+@media (max-width: 760px) {
+  .lofts-pg > .wrap > .mancha[class*="lo"], .lofts-pg .lp-taipa-m > *, .lofts-pg .lp-jardim > * { visibility: hidden !important; }
+  .lofts-pg > .wrap::before { content: ""; position: absolute; left: 0; top: -7.6px; width: 100%; aspect-ratio: 750 / 1544; background: url("lofts-fundo-m.webp") center top / 100% 100% no-repeat; z-index: -2; pointer-events: none; }
+  .lofts-pg .lp-jardim::before { content: ""; position: absolute; left: -18px; top: -69px; width: calc(100% + 36px); aspect-ratio: 750 / 460; background: url("lofts-jardim-m.webp") center top / 100% 100% no-repeat; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .lp-meio.lp-meio-topo { font-size: calc(.853 * min(20px, (100vw - 40px) / 15.4)) !important; }
+  .lofts-pg .lp-chamada-topo .lp-sub { font-size: calc(.836 * min(20px, (100vw - 40px) / 15.4)) !important; }
+  .lofts-pg .lp-chamada-topo .vine { width: calc(6.2 * min(20px, (100vw - 40px) / 15.4)) !important; }
+}
+@media (max-width: 760px) {
+  .lofts-pg .lp-tit { padding-top: 6.3px; }
+  .lofts-pg .lp-texto { position: relative; left: -3px; top: -.6px; }
+  .lofts-pg .lp-chamada-topo .lp-sub { translate: 0 .9px; }
+  .lofts-pg .lp-chamada-topo .vine { translate: 6.2px 1.1px; }
+  .lofts-pg .lp-jardim { margin-top: 72.5px !important; }
+  .lofts-pg .lp-corpo { padding-top: 23.8px !important; }
+}
+@media (max-width: 760px) { .lofts-pg .lp-jardim { opacity: 1 !important; } }
+
+/* Celular: o topo dos Lofts é o próprio desenho do usuário; o texto continua na página, só invisível */
+.lofts-pg .lp-topo-m { display: none; }
+@media (max-width: 760px) {
+  .lofts-pg > .wrap::before { display: none !important; }
+  .lofts-pg .lp-topo-m { display: block; width: 100vw; margin: -8px 0 13.7px calc(50% - 50vw); }
+  .lofts-pg .lp-topo-m img { display: block; width: 100%; height: auto; max-width: none; }
+  .lofts-pg .lp-tit, .lofts-pg .lp-texto, .lofts-pg .lp-chamada-topo, .lofts-pg .lp-jardim, .lofts-pg .lp-corpo { position: absolute !important; width: 1px !important; height: 1px !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; clip-path: inset(50%) !important; }
+}
+
+/* Celular: página dos Lofts com o mesmo bege claro do resto do site */
+@media (max-width: 760px) { html body:has(.lofts-pg), html:has(.lofts-pg) { background-color: #FBF8EE !important; } }
+@media (max-width: 760px) { html body section.lofts-pg, html body:has(.lofts-pg) section.cta-band { background-color: #FBF8EE !important; } }
+
+/* Celular: passagem suave do fim do desenho dos Lofts para o bege claro da página */
+@media (max-width: 760px) { .lofts-pg .lp-topo-m::after { content: ""; display: block; height: 36px; margin-bottom: -36px; background: linear-gradient(rgb(243,239,225), #FBF8EE); } .lofts-pg .lp-topo-m { margin-bottom: 13.7px !important; } }
+
+/* Computador: amarela do canto superior esquerdo mais fraca e descendo por trás da pergunta */
+@media (min-width: 761px) {
+  html body .lofts-pg > .wrap > .mancha.lo4 { opacity: .45 !important; height: 380px !important; }
+  html body .lofts-pg > .wrap > .mancha.lo6 { opacity: .55 !important; height: 500px !important; width: 800px !important; }
+}
+@media (min-width: 761px) {
+  .lofts-pg > .wrap::after { content: ""; position: absolute; left: 40px; top: 170px; width: 820px; height: 330px; border-radius: 50%; z-index: -1; pointer-events: none; filter: blur(30px); background: radial-gradient(closest-side, rgba(238,222,148,.62), rgba(238,222,148,.4) 55%, rgba(238,222,148,.13) 82%, rgba(238,222,148,0)); }
+}
+@media (min-width: 761px) { html body .lofts-pg > .wrap > .mancha.lo5 { opacity: .4 !important; } }
+@media (min-width: 761px) {
+  html body .lofts-pg > .wrap > .mancha.lo2 { opacity: .45 !important; height: 430px !important; background: radial-gradient(closest-side, rgba(240,226,156,.78), rgba(240,226,156,.5) 55%, rgba(240,226,156,.16) 82%, rgba(240,226,156,0)) !important; }
+  html body .lofts-pg > .wrap > .mancha.lo3 { opacity: .5 !important; height: 330px !important; }
+}
+@media (min-width: 761px) { html body .lofts-pg > .wrap > .mancha.lo1 { opacity: .12 !important; } html body .lofts-pg > .wrap > .mancha.lo9 { opacity: .4 !important; } }
+@media (min-width: 761px) {
+  html body .lofts-pg > .wrap > .mancha.lo2 { opacity: .95 !important; background: radial-gradient(closest-side, rgba(230,214,138,.8), rgba(230,214,138,.54) 55%, rgba(230,214,138,.17) 82%, rgba(230,214,138,0)) !important; }
+  html body .lofts-pg > .wrap > .mancha.lo3 { opacity: .8 !important; }
+  html body .lofts-pg > .wrap > .mancha.lo9 { opacity: .22 !important; }
+  html body .lofts-pg > .wrap > .mancha.lo5 { opacity: .24 !important; }
+  html body .lofts-pg > .wrap > .mancha.lo7 { opacity: .5 !important; }
+}
+/* Computador: verde-azulado bem claro no meio, atrás do texto */
+@media (min-width: 761px) {
+  .lofts-pg > .wrap::after { z-index: -2; }
+  html body .lofts-pg > .wrap > .mancha.lo9 { left: 218px !important; top: -2px !important; right: auto !important; bottom: auto !important; width: 380px !important; height: 330px !important; transform: none !important; translate: none !important; opacity: 1 !important; filter: blur(24px) !important; background: radial-gradient(closest-side, rgba(194,218,170,.44), rgba(194,218,170,.29) 55%, rgba(194,218,170,.1) 82%, rgba(194,218,170,0)) !important; }
+}
+/* Computador: ramos do fim da página dos Lofts claros como os do topo */
+@media (min-width: 761px) { html body .lofts-pg .lp-bloco > svg.vine, html body section#calendario > .wrap > svg.vine { opacity: .5 !important; } }
+@media (min-width: 761px) { html body section#calendario > .wrap > svg.vine { display: none !important; } }
+@media (min-width: 761px) {
+  html body .lofts-pg > .wrap > .mancha.lo2 { opacity: .66 !important; }
+  html body .lofts-pg > .wrap > .mancha.lo3 { opacity: .55 !important; }
+  html body .lofts-pg > .wrap > .mancha.lo8 { opacity: .62 !important; }
+  .lofts-pg > .wrap::after { opacity: .7; }
+}
+/* Computador: ramos maiores ao lado da pergunta; começam no texto e terminam no fim da ilustração */
+@media (min-width: 761px) {
+  html body .lofts-pg > .wrap > .lp-chamada-topo { width: auto !important; max-width: none !important; margin-left: 0 !important; margin-right: 11px !important; justify-content: space-between !important; gap: 16px !important; }
+  html body .lofts-pg > .wrap > .lp-chamada-topo > svg.vine { width: min(280px, 27%) !important; height: auto !important; aspect-ratio: 210 / 26; flex: 0 0 auto; }
+}
+@media (min-width: 761px) { html body .lofts-pg > .wrap > .lp-chamada-topo { margin-top: 44px !important; } }
+@media (min-width: 761px) { html body .lofts-pg > .wrap > .lp-jardim { margin-top: 48px !important; } }
+/* Computador: ramo direito termina junto da pintura da ilustração e a frase fica no meio */
+@media (min-width: 761px) {
+  .lofts-pg .lp-chamada-topo > svg.vine:last-of-type { translate: -22px 0; }
+  .lofts-pg .lp-chamada-topo > .lp-sub { translate: -11px 0; }
+}
+@media (min-width: 761px) { html body .lofts-pg .lp-jardim > .j-c2 { left: 9.84% !important; top: 8% !important; right: auto !important; bottom: auto !important; } }
+@media (min-width: 761px) { html body .lofts-pg .lp-jardim > .j-b1 { left: 32.71% !important; top: 25.62% !important; right: auto !important; bottom: auto !important; } }
+@media (min-width: 761px) { html body .lofts-pg .lp-jardim > .j-c4 { left: 59.4% !important; top: 17.66% !important; right: auto !important; bottom: auto !important; } }
+/* Computador: aquarela da taipa um pouco menor, para os blocos subirem */
+@media (min-width: 761px) { html body .lofts-pg .lp-taipa > img { width: 212px !important; height: auto !important; margin: 0 5px 0 auto !important; } }
+/* Computador: borboletas brancas espalhadas, sem ficar juntas */
+@media (min-width: 761px) {
+  html body .lofts-pg .lp-jardim > .j-c1 { left: 21.1% !important; top: 18.2% !important; right: auto !important; bottom: auto !important; }
+  html body .lofts-pg .lp-jardim > .j-c3 { left: 80.9% !important; top: 13.6% !important; right: auto !important; bottom: auto !important; }
+}
+@media (min-width: 761px) { html body .lofts-pg > .wrap > .lp-chamada-topo { margin-top: 14px !important; } }
+@media (min-width: 761px) { html body .lofts-pg .lp-tit > .eyebrow { display: none !important; } }
+@media (min-width: 761px) { html body .lofts-pg .lp-taipa > img { translate: 0 -22px; } }
+
+/* ===== Os Lofts-Spa · desktop · cópia do design final do Canva ===== */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) { background: #f5f0df url("lofts-fundo-d.webp?v=2") center top / 100% auto no-repeat !important; }
+  html body:has(.lofts-pg) section.lofts-pg, html body:has(.lofts-pg) section.cta-band { background: transparent !important; }
+  html body .lofts-pg .mancha, html body .lofts-pg > .wrap::before, html body .lofts-pg > .wrap::after { display: none !important; }
+
+  html body .lofts-pg > .wrap { display: flex !important; flex-direction: column; }
+  html body .lofts-pg > .wrap > .lp-chamada-topo { order: -1; margin: 49px 11px 0 0 !important; }
+
+  html body .lofts-pg > .wrap > .lp-open { display: block !important; position: relative; box-sizing: border-box; width: 1026px; max-width: none; height: 258px; margin: 18px 0 0 -8px !important; padding: 19px 264px 33px 24px; background: rgba(248,237,211,.94); }
+  html body .lofts-pg .lp-open > .lp-taipa { position: absolute !important; right: 30px; top: 7px; width: 209px; margin: 0 !important; }
+  html body .lofts-pg .lp-open > .lp-taipa > img { width: 209px !important; height: auto !important; margin: 0 !important; translate: none !important; }
+  html body .lofts-pg .lp-open::before { content: ""; position: absolute; left: 991px; top: 148px; width: 72px; height: 86px; background: url("lofts-ramo-selo.webp?v=1") center / 100% 100% no-repeat; pointer-events: none; }
+  html body .lofts-pg .lp-open::after { content: ""; position: absolute; left: 983px; top: 205px; width: 74px; height: 71px; opacity: .68; background: url("lofts-selo.webp?v=1") center / 100% 100% no-repeat; pointer-events: none; }
+
+  html body .lofts-pg > .wrap > .lp-pergunta { align-self: stretch; width: 100%; margin: 0 0 26px !important; }
+  html body .lofts-pg > .wrap > .lp-jardim { margin-top: 95.3px !important; }
+  html body .lofts-pg .lp-open .lp-tit { margin-bottom: 31px !important; }
+
+
+  html body .lofts-pg .lp-jardim > .j-livro { width: 176.5px !important; height: auto !important; left: 426.6px !important; top: 28.2px !important; right: auto !important; bottom: auto !important; }
+  html body .lofts-pg .lp-jardim > .j-b1 { width: 59.4px !important; height: auto !important; left: -13.3px !important; top: -37.0px !important; right: auto !important; bottom: auto !important; }
+  html body .lofts-pg .lp-jardim > .j-b2 { width: 56.8px !important; height: auto !important; left: 485.4px !important; top: -46.9px !important; right: auto !important; bottom: auto !important; rotate: 21.63deg !important; }
+  html body .lofts-pg .lp-jardim > .j-b3 { width: 55.1px !important; height: auto !important; left: 856.7px !important; top: 8.0px !important; right: auto !important; bottom: auto !important; rotate: -12.16deg !important; }
+  html body .lofts-pg .lp-jardim > .j-b5 { width: 55.1px !important; height: auto !important; left: 935.9px !important; top: -18.8px !important; right: auto !important; bottom: auto !important; }
+  html body .lofts-pg .lp-jardim > .j-c1 { width: 57.1px !important; height: auto !important; left: 98.2px !important; top: 18.4px !important; right: auto !important; bottom: auto !important; }
+  html body .lofts-pg .lp-jardim > .j-c2 { width: 57.1px !important; height: auto !important; left: 299.1px !important; top: -51.7px !important; right: auto !important; bottom: auto !important; scale: -1 1 !important; }
+  html body .lofts-pg .lp-jardim > .j-c3 { width: 57.1px !important; height: auto !important; left: 740.0px !important; top: -54.7px !important; right: auto !important; bottom: auto !important; }
+  html body .lofts-pg .lp-jardim > .j-c4 { width: 57.1px !important; height: auto !important; left: 602.4px !important; top: 4.0px !important; right: auto !important; bottom: auto !important; }
+
+  html body .lofts-pg > .wrap > .lp-bloco { display: block !important; position: relative; width: auto; max-width: none; height: 234px; margin: 0 !important; }
+  html body .lofts-pg .lp-bloco::before { content: ""; position: absolute; left: 12px; top: 14px; width: 237px; height: 186px; background: url("lofts-petalas-esq.webp?v=1") center / 100% 100% no-repeat; pointer-events: none; }
+  html body .lofts-pg .lp-bloco::after { content: ""; position: absolute; left: 805px; top: -14px; width: 267px; height: 264px; background: url("lofts-petalas-dir.webp?v=1") center / 100% 100% no-repeat; pointer-events: none; }
+  html body .lofts-pg .lp-bloco > .lp-fecho2 { position: absolute; left: 50%; top: 44px; font-size: 21.7px; transform: translateX(calc(-50% + 42px)); white-space: nowrap; z-index: 1; }
+  html body .lofts-pg .lp-bloco > svg.lp-sep3 { position: absolute; left: 50%; top: 132px; width: 317px; height: 37.5px; margin: 0 !important; transform: translateX(calc(-50% + 49px)) scaleX(-1); }
+
+  html body section#calendario { padding-bottom: 83px; }
+  html body section#calendario > .wrap { display: flex !important; flex-direction: column; align-items: stretch; gap: 0; }
+  html body section#calendario > .wrap > p { order: -1; margin: 0 auto 1px !important; text-align: center; }
+  html body section#calendario .consulta { margin-top: 0; }
+}

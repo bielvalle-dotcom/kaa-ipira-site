@@ -89,14 +89,14 @@ def head_seo(k, L, amen):
 
 
 # ---------------------------------------------------------------- menu, rodapé e páginas internas
-MENU_LINKS = [("index.html", "Início"), ("lofts.html", "Nossos Lofts-Spa"), ("matoterapia.html", "Matoterapia"),
+MENU_LINKS = [("index.html", "Início"), ("lofts.html", "Os Lofts-Spa"), ("matoterapia.html", "Matoterapia"),
               ("como-chegar.html", "Gonçalves - MG"), ("perguntas-frequentes.html", "Perguntas frequentes")]
 
 
 def menu_html():
     links = "".join('<a href="%s">%s</a>' % (h, n) for h, n in MENU_LINKS)
     return ('<details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></summary>'
-            '<div class="menu-panel" role="navigation" aria-label="Menu principal">%s<a class="cta" href="lofts.html#calendario">Reservar</a></div></details>' % links)
+            '<div class="menu-panel" role="navigation" aria-label="Menu principal">%s<a class="cta" href="reservar.html">Reserve Já</a></div></details>' % links)
 
 
 def links_html():
@@ -154,14 +154,14 @@ BASE_HTML = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
-<link rel="stylesheet" href="assets/paginas.css?v=178">
+<link rel="stylesheet" href="assets/paginas.css?v=280">
 <link rel="stylesheet" href="assets/menu.css?v=2">
 </head>
 <body>
 <header class="nav"><div class="wrap">
   <div class="nav-left"><!--MENU--><!--/MENU--><a class="logo" href="index.html" aria-label="Kaá Ipira Vila Spa, início"><img src="assets/logo-verde.png" alt="Kaá Ipira"><span class="vila-h">Vila Spa</span></a></div>
   <!--LINKS--><!--/LINKS-->
-  <a class="btn" href="lofts.html#calendario">Reservar</a>
+  <a class="btn" href="reservar.html">Reserve Já</a>
 </div></header>
 <main>
 {CONTEUDO}
@@ -194,9 +194,9 @@ def gerar_paginas_internas(lofts, amen):
         for k, L in lofts.items():
             f, alt = FOTO_CARD[k]
             tema, desc_card = CARDS_TXT[k]
-            cards += ('<article class="card"><span class="tag">%s</span><figure class="ph%s"><img src="assets/%s" alt="%s" loading="lazy"></figure>'
-                      '<div class="in"><h3>%s</h3><p class="tema">%s</p><p>%s</p><a class="btn" href="%s.html">Conheça este loft</a></div></article>\n'
-                      % (a(L["nome"]), " b" if k == "2" else "", f, a(alt), a(L["nome"].replace("Loft-Spa ", "")), a(tema), a(desc_card), L["slug"]))
+            cards += ('<article class="card" id="card-%s" data-loft="%s"><span class="tag">%s</span><figure class="ph%s"><img src="assets/%s" alt="%s" loading="lazy"></figure>'
+                      '<div class="in"><h3>%s</h3><p class="tema">%s</p><p>%s</p><p class="card-disp" hidden></p><a class="btn" href="%s.html">Conheça e Reserve</a></div></article>\n'
+                      % (L["slug"], k, a(L["nome"]), " b" if k == "2" else "", f, a(alt), a(L["nome"].replace("Loft-Spa ", "")), a(tema), a(desc_card), L["slug"]))
         corpo = corpo.replace("{{CARDS_LOFTS}}", cards)
         metade = (len(amen) + 1) // 2
         corpo = corpo.replace("{{AMENIDADES}}", "".join('<ul class="tick">%s</ul>' % "".join("<li>%s</li>" % a(x) for x in col) for col in (amen[:metade], amen[metade:])))
@@ -243,7 +243,7 @@ def gerar():
             open(caminho, "w", encoding="utf-8").write(novo_c)
     internas = gerar_paginas_internas(lofts, amen)
     for k, L in lofts.items():
-        t = modelo
+        t = modelo.replace('href="reservar.html">Reserve Já</a>', 'href="reservar.html?loft=%s">Reserve Já</a>' % k)
         titulo = SEO[k][0]
         t = t.replace("<title>Loft-spa · Kaá Ipira Vila Spa</title>", "<title>%s</title>\n%s" % (a(titulo), head_seo(k, L, amen)))
         t = t.replace("<body{{BODYATTR}}>", '<body data-loft="%s">' % k)

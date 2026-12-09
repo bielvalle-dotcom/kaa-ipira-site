@@ -1974,6 +1974,15 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
  .dk .dk-m3::before { content: ""; position: absolute; z-index: -1; pointer-events: none; left: calc(50% - 49vw); width: 98vw; top: -130px; bottom: -150px; filter: blur(34px); border-radius: 46% 54% 50% 50% / 52% 48% 52% 48%; background: radial-gradient(closest-side at 50% 50%, rgba(176,208,164,.95) 0, rgba(182,212,170,.82) 55%, rgba(195,220,184,.45) 80%, rgba(200,224,190,0) 100%), radial-gradient(closest-side at 24% 68%, rgba(190,222,208,.8), rgba(190,222,208,0)), radial-gradient(closest-side at 80% 30%, rgba(200,220,170,.7), rgba(200,220,170,0)); }
 }
 </style>
+<style>
+/* formulário final: comentários (3 linhas) e disponibilidade */
+.fld textarea { font: inherit; font-size: 1rem; letter-spacing: .02em; line-height: 1.5; width: 100%; min-width: 0; box-sizing: border-box; resize: none; overflow-y: auto; height: calc(4.5em + 26px); padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); }
+.fld textarea:focus { outline: none; border-color: var(--moss); box-shadow: 0 0 0 3px rgba(46,118,55,.15); }
+#f-disp { margin: 0; font-size: .92rem; line-height: 1.45; padding: 14px 16px; }
+#f-disp[hidden] { display: none; }
+#f-disp ul { gap: 10px; }
+.reservar .grid > .duvidas-fora { grid-column: 1 / -1; justify-self: center; position: relative; z-index: 3; margin: 24px auto 0; padding-top: 0; border-top: 0; }
+</style>
 </head>
 <body>
 
@@ -1994,9 +2003,9 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <div class="nav-left"><!--MENU--><details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></summary><div class="menu-panel" role="navigation" aria-label="Menu principal"><a href="index.html">Início</a><a href="lofts.html">Nossos Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a class="cta" href="lofts.html#calendario">Reservar</a></div></details><!--/MENU--><a class="logo" href="#topo" aria-label="Kaá Ipira Vila Spa, início"><img src="assets/logo-verde.png" alt="Kaá Ipira" width="1000" height="334"><span class="vila-h">Vila Spa</span></a></div>
-    <!--LINKS--><div class="hlinks" role="navigation" aria-label="Páginas"><a href="lofts.html">Nossos Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a></div><!--/LINKS-->
-    <div class="navbtns"><a class="btn ghost btn-wa" id="wa-m" href="#form" aria-label="Reservar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.3l-4.5 1.2Z"/><path d="M9 8.5c0 3.5 2.8 6.3 6.3 6.3l1.2-1.3-1.9-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-1.9L9 8.5Z"/></svg><span>Reservar</span></a></div>
+    <div class="nav-left"><!--MENU--><details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></summary><div class="menu-panel" role="navigation" aria-label="Menu principal"><a href="index.html">Início</a><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a class="cta" href="reservar.html">Reserve Já</a></div></details><!--/MENU--><a class="logo" href="#topo" aria-label="Kaá Ipira Vila Spa, início"><img src="assets/logo-verde.png" alt="Kaá Ipira" width="1000" height="334"><span class="vila-h">Vila Spa</span></a></div>
+    <!--LINKS--><div class="hlinks" role="navigation" aria-label="Páginas"><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a></div><!--/LINKS-->
+    <div class="navbtns"><a class="btn ghost btn-wa" id="wa-m" href="reservar.html" aria-label="Reserve Já"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.3l-4.5 1.2Z"/><path d="M9 8.5c0 3.5 2.8 6.3 6.3 6.3l1.2-1.3-1.9-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-1.9L9 8.5Z"/></svg><span>Reserve Já</span></a></div>
   </div>
 </header>
 
@@ -2357,31 +2366,31 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
           <h2 class="torn">A próxima página é sua</h2>
           <p class="lede">Escolha o loft e as datas. Montamos a mensagem para você enviar à pousada, e a equipe responde com a disponibilidade e os pacotes de massagens e terapias.</p>
           <svg class="vine l" aria-hidden="true"><use href="#vine"/></svg>
-          <a class="btn" href="#form" id="reservaja">Reservar já</a>
+          <a class="btn" href="#form" id="reservaja">Consulte a disponibilidade</a>
         </div>
         <form class="card2 rv" id="form" novalidate>
           <div class="fld"><label for="f-name">Seu nome</label><input id="f-name" type="text" autocomplete="name" placeholder="Como podemos te chamar?"></div>
           <div class="two tl">
             <div class="fld"><label for="f-tel">WhatsApp</label><input id="f-tel" type="tel" autocomplete="tel" placeholder="(DDD) 9 0000-0000"></div>
-            <div class="fld"><label for="f-loft">Loft</label><select id="f-loft"><option value="">Ainda não sei</option><option value="Loft-Spa Kaápim">Loft-Spa Kaápim</option><option value="Loft-Spa Kaámomila">Loft-Spa Kaámomila</option><option value="Loft-Spa Kaápuchinha">Loft-Spa Kaápuchinha</option></select></div>
+            <div class="fld"><label for="f-g">Hóspedes</label><select id="f-g"><option value="1">1 pessoa</option><option value="2" selected>2 pessoas</option></select></div>
           </div>
           <div class="two">
             <div class="fld"><label for="f-in">Chegada</label><input id="f-in" type="date"></div>
             <div class="fld"><label for="f-out">Partida</label><input id="f-out" type="date"></div>
           </div>
-          <div class="fld"><label for="f-g">Hóspedes</label>
-            <select id="f-g"><option value="1">1 pessoa</option><option value="2" selected>2 pessoas</option><option value="3">3 pessoas</option><option value="4">4 pessoas</option></select></div>
-          <label class="optin"><input id="f-ok" type="checkbox"> <span>Aceito receber mensagens da Kaá Ipira (novidades, ofertas e serviços) por WhatsApp ou e-mail.</span></label>
+          <div class="bres" id="f-disp" role="status" aria-live="polite" hidden></div>
+          <div class="fld"><label for="f-obs">Comentários ou Dúvidas</label><textarea id="f-obs" rows="3"></textarea></div>
+          <label class="optin"><input id="f-ok" type="checkbox"> <span>Aceito receber mensagens do Kaá Ipira Vila Spa (novidades, serviços extras, ofertas) por WhatsApp ou e-mail.</span></label>
           <div class="msg" id="msg" aria-live="polite" hidden></div>
           <div class="actions">
-            <button class="btn" type="submit" id="copy">Reservar</button>
+            <button class="btn" type="submit" id="copy">Enviar Mensagem</button>
           </div>
           <p class="status" id="status" role="status"></p>
-          <div class="duvidas">
-            <p>Dúvidas? Fale com a gente!</p>
+        </form>
+          <div class="duvidas duvidas-fora">
+            <p>Fale com a gente</p>
             <a class="btn" id="wa2" href="#form" target="_blank" rel="noopener">Nosso WhatsApp</a>
           </div>
-        </form>
       </div>
     </div>
   </section>
@@ -2391,7 +2400,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   <div class="wrap">
     <img src="assets/logo-branca.png" alt="Kaá Ipira" width="340" height="114">
     <p class="tag">Estilo e bem-estar no meio do mato</p>
-    <!--RODAPENAV--><nav class="rodape-nav" aria-label="Rodapé"><a href="index.html">Início</a><a href="lofts.html">Nossos Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a href="lofts.html#calendario">Reservar</a></nav><!--/RODAPENAV-->
+    <!--RODAPENAV--><nav class="rodape-nav" aria-label="Rodapé"><a href="index.html">Início</a><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a href="lofts.html#calendario">Reservar</a></nav><!--/RODAPENAV-->
     <small class="rodape-leg"><span>Kaá Ipira Matoterapia LTDA.</span><span>Estrada do Sertão do Cantagalo, KM 7. Gonçalves – MG</span><span>CNPJ: (a informar)</span><span>E-mail: <a href="mailto:reservas@kaaipira.com.br">reservas@kaaipira.com.br</a></span></small>
   </div>
 </footer>
@@ -2400,9 +2409,8 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 <script src="assets/menu.js?v=2" defer></script>
 <script>
 (function () {
-  // Número do WhatsApp da pousada, só dígitos com DDI e DDD (ex.: "5535999999999").
-  // Enquanto estiver vazio, o botão do WhatsApp fica escondido e a mensagem é apenas copiada.
-  var WHATSAPP = "";
+  // O número do WhatsApp fica em assets/disp.js (KAA.WHATSAPP).
+  var WHATSAPP = (window.KAA && window.KAA.WHATSAPP) || "";
 
   var $ = function (id) { return document.getElementById(id); };
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -2429,57 +2437,55 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   ["f-in"].forEach(function (id) { $(id).value = iso(fri); $(id).min = iso(base); });
   ["f-out"].forEach(function (id) { $(id).value = iso(sun); $(id).min = iso(base); });
 
-  function br(s) { var p = s.split("-"); return p[2] + "/" + p[1]; }
-  function plural(n) { return n + (n === "1" ? " pessoa" : " pessoas"); }
-  var text = "";
-  function waLink(t) { if (WHATSAPP) { var w = $("wa2"); w.href = "https://wa.me/" + WHATSAPP + (t ? "?text=" + encodeURIComponent(t) : ""); w.target = "_blank"; w.rel = "noopener"; } }
-  function build() {
-    var tel = $("f-tel").value.trim();
-    var name = $("f-name").value.trim(), loft = $("f-loft").value, a = $("f-in").value, b = $("f-out").value, g = $("f-g").value;
-    var st = $("status"); st.className = "status"; text = "";
-    if (!a || !b || b <= a) { $("msg").textContent = "Escolha uma partida posterior à chegada para montar a mensagem."; return; }
-    var nights = Math.round((new Date(b) - new Date(a)) / 86400000);
-    text = "Olá! " + (name ? "Meu nome é " + name + ". " : "") +
-      "Gostaria de consultar a disponibilidade " + (loft ? "do " + loft + " " : "") +
-      "de " + br(a) + " a " + br(b) + " (" + nights + (nights === 1 ? " noite" : " noites") + "), para " + plural(g) + ". " +
-      "Também gostaria de saber sobre os pacotes de massagens e terapias." +
-      (tel ? " Meu WhatsApp: " + tel + "." : "") +
-      ($("f-ok").checked ? " Aceito receber mensagens da Kaá Ipira." : "");
-    $("msg").textContent = text;
-    waLink(text);
+  // Disponibilidade: aparece quando a pessoa escolhe as datas
+  function disponibilidade() {
+    var K = window.KAA, A = $("f-in").value, B = $("f-out").value, box = $("f-disp"), rows = [], any = false, err = null;
+    var q = "?" + new URLSearchParams({ "in": A, out: B, g: $("f-g").value }).toString();
+    Object.keys(K.LOFTS).forEach(function (k) {
+      var r = K.check(k, A, B), L = K.LOFTS[k];
+      if (r.erro) { err = r.erro; return; }
+      if (r.ok) any = true;
+      rows.push("<li><b>" + L.nome + "</b>: " + (r.ok ? '<span class="tg">disponível</span>' : '<span class="tr">indisponível</span> (reservado de ' + K.fmt(r.conflito[0]) + " a " + K.fmt(r.conflito[1]) + ")") +
+        ' · <a href="lofts.html' + q + '">' + (r.ok ? "Conheça e Reserve" : "Consulte outras datas") + '</a></li>');
+    });
+    box.hidden = false;
+    box.className = "bres " + (err ? "" : (any ? "ok" : "no"));
+    box.innerHTML = err ? "<p>" + err + "</p>" : "<ul>" + rows.join("") + "</ul>";
   }
-  ["f-name", "f-tel", "f-ok", "f-loft", "f-in", "f-out", "f-g"].forEach(function (id) { $(id).addEventListener("input", build); });
-  build();
+  $("f-in").addEventListener("input", function () {
+    if ($("f-in").value && $("f-out").value <= $("f-in").value) { var d = new Date($("f-in").value + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + 2); $("f-out").value = iso(d); }
+  });
+  ["f-in", "f-out"].forEach(function (id) { $(id).addEventListener("input", disponibilidade); });
+  $("f-g").addEventListener("input", function () { if (!$("f-disp").hidden) disponibilidade(); });
 
-  waLink(text);
-  if (!WHATSAPP) $("wa2").removeAttribute("target");
-  $("form").addEventListener("submit", function (e) { e.preventDefault(); payGo("f"); });
+  // Enviar Mensagem → WhatsApp da pousada com os dados do formulário
+  function br(s) { return s.split("-").reverse().join("/"); }
+  function mensagem() {
+    var name = $("f-name").value.trim(), tel = $("f-tel").value.trim(), obs = $("f-obs").value.trim(), g = $("f-g").value;
+    var linhas = ["Olá! Gostaria de consultar a disponibilidade."];
+    if (name) linhas.push("Nome: " + name);
+    if (tel) linhas.push("WhatsApp: " + tel);
+    linhas.push("Hóspedes: " + g, "Chegada: " + br($("f-in").value), "Partida: " + br($("f-out").value));
+    if (obs) linhas.push("Comentários ou dúvidas: " + obs);
+    if ($("f-ok").checked) linhas.push("Aceito receber mensagens do Kaá Ipira Vila Spa.");
+    return linhas.join("\n");
+  }
+  $("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var st = $("status"), A = $("f-in").value, B = $("f-out").value;
+    st.className = "status";
+    if (!A || !B || B <= A) { st.className = "status err"; st.textContent = "Escolha uma partida posterior à chegada para continuar."; return; }
+    var texto = mensagem();
+    if (WHATSAPP) { st.textContent = ""; window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto), "_blank", "noopener"); return; }
+    // sem número cadastrado: copia a mensagem
+    function mostrar() { $("msg").hidden = false; $("msg").style.whiteSpace = "pre-line"; $("msg").textContent = texto; st.textContent = "Copie a mensagem acima e envie para a pousada."; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(function () { st.textContent = "Mensagem copiada. Cole no WhatsApp da pousada."; }, mostrar); else mostrar();
+  });
 
-  function goForm(loft) {
-    if (loft !== undefined) $("f-loft").value = loft;
-    build();
-    $("reservar").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
-  }
-  // Reservar → página de pagamento, levando loft, datas e hóspedes (e os dados do formulário final)
-  function payGo(p) {
-    var K = window.KAA, v = $(p + "-loft").value, k = "", u = new URLSearchParams(), A = $(p + "-in").value, B = $(p + "-out").value;
-    if (!A || !B || B <= A) {
-      if (p === "f") { var st = $("status"); st.className = "status err"; st.textContent = "Escolha uma partida posterior à chegada para continuar."; }
-      else { var box = $("res-" + p); box.hidden = false; box.className = "bres"; box.innerHTML = "<p>Escolha uma partida posterior à chegada.</p>"; }
-      return;
-    }
-    Object.keys(K.LOFTS).forEach(function (x) { if (K.LOFTS[x].nome === v) k = x; });
-    if (k) u.set("loft", k);
-    u.set("in", A); u.set("out", B); u.set("g", $(p + "-g").value);
-    if (p === "f") {
-      if ($("f-name").value.trim()) u.set("nome", $("f-name").value.trim());
-      if ($("f-tel").value.trim()) u.set("tel", $("f-tel").value.trim());
-      if ($("f-ok").checked) u.set("ok", "1");
-    }
-    location.href = "reservar.html?" + u.toString();
-  }
-  document.querySelectorAll("[data-pay]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); payGo(a.dataset.pay); }); });
-  document.querySelectorAll("[data-loft]").forEach(function (b) { b.addEventListener("click", function () { goForm(b.dataset.loft); }); });
+  // "Nosso WhatsApp": mensagem já preenchida
+  var wa2 = $("wa2");
+  if (WHATSAPP) wa2.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Olá, gostaria de saber mais informação sobre…");
+  else wa2.removeAttribute("target");
 })();
 </script>
 <script>
@@ -2685,23 +2691,6 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 <script>
 /* Links antigos para o calendário da página inicial levam à página dos lofts */
 if (location.hash === "#calendario") location.replace("lofts.html#calendario");
-</script>
-<script>
-/* "Reservar" do cabeçalho: para na aquarela, com o botão "Reservar já" e o começo do formulário */
-(function () {
-  var b = document.getElementById("wa-m"), f = document.getElementById("form");
-  if (!b || !f) return;
-  b.addEventListener("click", function (e) {
-    e.preventDefault();
-    var cel = window.matchMedia("(max-width: 700px)").matches;
-    var alvo = Math.min(window.innerHeight - (cel ? 60 : 150), cel ? 760 : 564); /* onde fica o topo do formulário na tela */
-    var calma = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    function topo() { return Math.round(f.getBoundingClientRect().top + window.pageYOffset - alvo); }
-    window.scrollTo({ top: topo(), behavior: calma ? "auto" : "smooth" });
-    /* fotos que carregam durante a rolagem mudam a altura da página: corrige a parada */
-    setTimeout(function () { if (Math.abs(window.pageYOffset - topo()) > 8) window.scrollTo({ top: topo(), behavior: calma ? "auto" : "smooth" }); }, 1100);
-  });
-})();
 </script>
 <script>
 /* celular: marca onde terminam as últimas fotos de "Detalhes" para o fundo bege voltar ao branco ali */
