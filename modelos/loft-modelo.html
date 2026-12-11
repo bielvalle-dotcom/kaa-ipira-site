@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="assets/tablet.js?v=2"></script>
 <title>Loft-spa · Kaá Ipira Vila Spa</title>
 <link rel="icon" href="assets/logo-verde.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -119,6 +120,8 @@ h1, h2, h3, .disp h2 { font-size: var(--tt) !important; }
 @media (max-width: 700px) { :root { --tt: calc(3.3vw + 3px); } }
 </style>
 <link rel="stylesheet" href="assets/menu.css?v=2">
+<style>/* a fita decorativa das fotos não pode criar rolagem lateral (aparecia no tablet) */
+html, body { overflow-x: clip; }</style>
 </head>
 <body{{BODYATTR}}>
 <header class="nav"><div class="wrap">

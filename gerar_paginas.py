@@ -148,13 +148,14 @@ BASE_HTML = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script src="assets/tablet.js?v=2"></script>
 <title>{TITLE}</title>
 {SEO}
 <link rel="icon" href="assets/logo-verde.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
-<link rel="stylesheet" href="assets/paginas.css?v=320">
+<link rel="stylesheet" href="assets/paginas.css?v=358">
 <link rel="stylesheet" href="assets/menu.css?v=2">
 </head>
 <body>

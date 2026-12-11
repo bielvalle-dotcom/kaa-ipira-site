@@ -1307,3 +1307,196 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
   html body:has(main .hero-p) main, html body:has(main .hero-p) main section, html body:has(main .hero-p) main .mato-pg { background: transparent !important; }
   html body:has(main .hero-p) main .mancha { display: none !important; }
 }
+@media (max-width: 760px) {
+  /* TESTE: "Um lugar na natureza" e o jardim abrem a página; "Há lugares", texto e taipa vêm antes dos cartões */
+  html body .lofts-pg > .wrap > .lp-bloco { order: 0 !important; margin: 20px 0 0 !important; }
+  html body .lofts-pg .lp-jardim { order: 1 !important; margin-bottom: 0 !important; }
+  html body .lofts-pg .lp-tit { order: 2 !important; margin-top: 40px !important; }
+  html body .lofts-pg .lp-chamada-topo { order: 3 !important; }
+  html body .lofts-pg .lp-texto { order: 4 !important; }
+  html body .lofts-pg .lp-pergunta svg.vine.lp-vine-m { order: 5 !important; }
+  html body .lofts-pg .lp-pergunta .lp-corpo { order: 6 !important; }
+  html body .lofts-pg .cards-area { order: 7 !important; }
+  html body .lofts-pg #calendario { order: 8 !important; }
+}
+.lofts-pg .lp-tit-lofts { display: none; }
+@media (max-width: 760px) {
+  /* TESTE: "Há lugares" com a mesma letra de "Um lugar na natureza" */
+  html body .lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio.lp-meio-topo { font-size: 20px !important; font-weight: 700 !important; line-height: 28px !important; letter-spacing: .45px !important; }
+  /* "Um lugar na natureza" vira o título dos lofts; "Três Lofts-spa" é o subtítulo, menor, logo abaixo */
+  html body .lofts-pg .lp-bloco > .lp-fecho2 { display: none !important; }
+  html body .lofts-pg .lp-pergunta .lp-tit-lofts { display: block; order: 6 !important; margin: 18px 0 0; padding: 0 20px; text-align: center; text-wrap: balance; font-family: "Playfair Display", Didot, Georgia, serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: .45px; color: rgb(106,116,68); }
+  html body .lofts-pg .lp-pergunta .lp-corpo { order: 7 !important; padding-top: 12px !important; font-size: 14.5px !important; line-height: 1.65 !important; }
+  html body .lofts-pg .cards-area { order: 8 !important; }
+  html body .lofts-pg #calendario { order: 9 !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: sem o raminho do topo; as florzinhas vão para os cantos de "Um lugar na natureza"; raminho entre título e subtítulo */
+  html body .lofts-pg > .wrap > .lp-bloco { display: none !important; }
+  html body .lofts-pg .lp-pergunta .lp-tit-lofts { position: relative; align-self: stretch; padding: 0 20px; }
+  html body .lofts-pg .lp-tit-lofts::before, html body .lofts-pg .lp-tit-lofts::after { content: ""; position: absolute; top: 50%; width: 54px; height: 54px; margin-top: -28px; pointer-events: none; }
+  html body .lofts-pg .lp-tit-lofts::before { left: -14px; background: url("lofts-petalas-esq.webp?v=1") center / contain no-repeat; }
+  html body .lofts-pg .lp-tit-lofts::after { right: -14px; background: url("lofts-petalas-dir.webp?v=1") center / contain no-repeat; }
+  html body .lofts-pg .lp-pergunta svg.vine.lp-vine-m.lp-vine-m2 { order: 6 !important; margin: 12px auto 0 !important; }
+  html body .lofts-pg .lp-pergunta .lp-corpo { padding-top: 10px !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: "Há lugares" perto do jardim; raminho centralizado sobre a coluna do texto */
+  html body .lofts-pg .lp-tit { margin-top: 6px !important; }
+  html body .lofts-pg .lp-chamada-topo { align-self: flex-start !important; width: 56% !important; align-items: center !important; margin: 22px 0 0 !important; }
+  html body .lofts-pg .lp-texto { margin-top: 16px !important; }
+  /* "Três Lofts-spa" é o título da sessão; "Um lugar na natureza" vai para depois dos cartões, antes do formulário */
+  html body .lofts-pg .lp-pergunta .lp-corpo { order: 6 !important; font-size: 20px !important; font-weight: 700 !important; line-height: 28px !important; letter-spacing: .45px !important; padding: 16px 0 0 !important; text-wrap: balance; }
+  html body .lofts-pg .lp-pergunta .lp-tit-lofts { order: 9 !important; margin: 18px 0 0; }
+  html body .lofts-pg .lp-pergunta svg.vine.lp-vine-m.lp-vine-m2 { order: 10 !important; margin: 16px auto 0 !important; }
+  html body .lofts-pg #calendario { order: 11 !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: mais respiro entre o jardim e "Há lugares"; taipa menor para o texto ter menos linhas */
+  html body .lofts-pg .lp-tit { margin-top: 30px !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 { padding-right: 32% !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: 35% !important; max-width: 180px !important; right: -16px !important; }
+  html body .lofts-pg .lp-texto::before { top: calc(50% + 20px); }
+  html body .lofts-pg .lp-texto::after { top: calc(50% + 46px); }
+  html body .lofts-pg .lp-chamada-topo { width: 68% !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: sem o raminho entre "Há lugares" e o texto */
+  html body .lofts-pg .lp-chamada-topo { display: none !important; }
+  html body .lofts-pg .lp-texto { margin-top: 26px !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: "Há lugares" centralizado no jardim, espaçamento normal, letra um pouco maior */
+  html body .lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio.lp-meio-topo { align-self: center; font-size: clamp(18px, 5.5vw, 22.5px) !important; line-height: 1.45 !important; letter-spacing: .45px !important; text-align: center !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: texto em duas partes: a primeira na largura toda, a segunda dividindo a tela com a taipa */
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 { display: grid !important; grid-template-columns: minmax(0, 1fr) 108px; column-gap: 8px; row-gap: 16px; padding-right: 0 !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 > p { display: block !important; margin: 0 !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 > .lp-p1a { grid-column: 1 / -1; grid-row: 1; }
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 > .lp-parte2 { grid-column: 1; grid-row: 2; width: auto !important; max-width: none !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-taipa-m { grid-column: 2; grid-row: 2; align-self: center; position: relative !important; top: auto !important; right: auto !important; transform: none !important; width: 124px !important; max-width: none !important; margin: 0 -16px 0 0 !important; }
+  html body .lofts-pg .lp-texto::before { top: auto; bottom: 52px; }
+  html body .lofts-pg .lp-texto::after { top: auto; bottom: 26px; }
+}
+@media (max-width: 760px) {
+  /* TESTE: só o último trecho divide a tela com a taipa, que fica maior */
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 { grid-template-columns: minmax(0, 1fr) min(44%, 190px) !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 > .lp-parte2 { align-self: center; }
+  html body .lofts-pg .lp-open .lp-texto .lp-taipa-m { width: calc(100% + 16px) !important; }
+  html body .lofts-pg .lp-texto::before { bottom: 40px; }
+  html body .lofts-pg .lp-texto::after { bottom: 14px; }
+}
+.lofts-pg .lp-lugar-m { display: none; }
+@media (max-width: 760px) {
+  /* TESTE: texto num bloco só, na largura toda */
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 { display: block !important; padding-right: 0 !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-parte1 > p { display: inline !important; }
+  html body .lofts-pg .lp-open .lp-texto .lp-taipa-m, html body .lofts-pg .lp-texto::before, html body .lofts-pg .lp-texto::after { display: none !important; }
+  /* "Um lugar na natureza" e a aquarela da taipa formam uma sessão entre os cartões e o formulário */
+  html body .lofts-pg .lp-pergunta .lp-lugar-m { order: 9 !important; display: grid; grid-template-columns: minmax(0, 1fr) min(46%, 220px); align-items: center; column-gap: 6px; position: relative; margin: 34px 0 22px; }
+  html body .lofts-pg .lp-lugar-m::before { content: ""; position: absolute; left: -14px; top: -22px; width: 70px; height: 62px; background: url("lofts-petalas-esq.webp?v=1") center / contain no-repeat; pointer-events: none; }
+  html body .lofts-pg .lp-lugar-m .lg-txt { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  html body .lofts-pg .lp-lugar-m .lg-txt p { margin: 0; text-wrap: balance; font-family: "Playfair Display", Didot, Georgia, serif; font-size: clamp(18px, 5.2vw, 22px); font-weight: 700; line-height: 1.45; letter-spacing: .45px; color: rgb(106,116,68); }
+  html body .lofts-pg .lp-lugar-m .lg-txt svg.vine { display: block !important; width: 108px !important; height: 14px !important; margin: 14px auto 0 !important; translate: none !important; opacity: .6; }
+  html body .lofts-pg .lp-lugar-m .lg-aq { position: relative; margin: 0 -18px 0 0; }
+  html body .lofts-pg .lp-lugar-m .lg-aq img { display: block; width: 100%; height: auto; }
+  html body .lofts-pg .lp-lugar-m .lg-aq::before, html body .lofts-pg .lp-lugar-m .lg-aq::after { content: ""; position: absolute; right: 8px; pointer-events: none; }
+  html body .lofts-pg .lp-lugar-m .lg-aq::before { bottom: 34px; width: 36px; height: 43px; background: url("lofts-ramo-selo.webp?v=1") center / contain no-repeat; }
+  html body .lofts-pg .lp-lugar-m .lg-aq::after { bottom: 8px; width: 35px; height: 33px; opacity: .85; background: url("lofts-selo.webp?v=1") center / contain no-repeat; }
+}
+@media (max-width: 760px) {
+  /* TESTE: "Três Lofts-spa" volta a ser leve, para não competir com "Há lugares" */
+  html body .lofts-pg .lp-pergunta .lp-corpo { font-size: clamp(14.5px, 4.3vw, 17px) !important; font-weight: 400 !important; line-height: 1.7 !important; letter-spacing: 0 !important; }
+  /* frase em duas linhas, aquarela menor e flores maiores descendo até a frase */
+  html body .lofts-pg .lp-pergunta .lp-lugar-m { grid-template-columns: max-content minmax(0, 1fr); column-gap: 8px; margin: 40px 0 18px; }
+  html body .lofts-pg .lp-lugar-m .lg-txt { padding-top: 60px; }
+  html body .lofts-pg .lp-lugar-m .lg-txt p { font-size: clamp(14px, 4vw, 19px); line-height: 1.6; white-space: nowrap; letter-spacing: .2px; text-wrap: nowrap; }
+  html body .lofts-pg .lp-lugar-m .lg-aq { justify-self: end; width: 100%; max-width: 176px; }
+  html body .lofts-pg .lp-lugar-m::before { left: -16px; top: -26px; width: 138px; height: 96px; }
+  html body .lofts-pg .lp-lugar-m .lg-aq::before { right: 4px; bottom: 28px; width: 28px; height: 34px; }
+  html body .lofts-pg .lp-lugar-m .lg-aq::after { right: 4px; bottom: 6px; width: 28px; height: 27px; }
+}
+@media (max-width: 760px) {
+  /* TESTE: ilustração centralizada acima da frase, tudo mais junto */
+  html body .lofts-pg .lp-pergunta .lp-lugar-m { display: flex; flex-direction: column; align-items: center; margin: 14px 0 6px; }
+  html body .lofts-pg .lp-lugar-m .lg-aq { order: -1; align-self: center; width: min(52%, 250px); max-width: none; margin: 0; }
+  html body .lofts-pg .lp-lugar-m .lg-txt { padding-top: 2px; }
+  html body .lofts-pg .lp-lugar-m .lg-txt svg.vine { margin-top: 8px !important; }
+  html body .lofts-pg .lp-lugar-m::before { left: -14px; top: 18px; width: 118px; height: 104px; }
+}
+@media (max-width: 760px) {
+  /* TESTE: sem o raminho e sem "Três Lofts-spa"; os cartões vêm logo depois do texto */
+  html body .lofts-pg .lp-pergunta svg.vine.lp-vine-m, html body .lofts-pg .lp-pergunta .lp-corpo { display: none !important; }
+  html body .lofts-pg .cards-area { margin-top: 36px !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: bloco de texto mais estreito, centralizado e alinhado nas duas margens */
+  html body .lofts-pg .lp-open .lp-intro .lp-texto { width: 77vw !important; margin-left: auto !important; margin-right: auto !important; align-self: center; }
+  html body .lofts-pg .lp-open .lp-intro .lp-texto .lp-parte1 { text-align: justify !important; text-align-last: left !important; -webkit-hyphens: auto; hyphens: auto; text-wrap: pretty; word-spacing: -.3px !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: flores maiores no alto, frase abaixo delas à esquerda e aquarela menor à direita, um pouco mais baixa */
+  html body .lofts-pg .lp-pergunta .lp-lugar-m { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: start; column-gap: 6px; margin: 18px 0 14px; }
+  html body .lofts-pg .lp-lugar-m .lg-aq { order: 1; justify-self: end; align-self: start; width: 100%; max-width: 210px; margin: 62px -18px 0 0; }
+  html body .lofts-pg .lp-lugar-m .lg-txt { padding-top: 104px; }
+  html body .lofts-pg .lp-lugar-m .lg-txt svg.vine { margin-top: 12px !important; }
+  html body .lofts-pg .lp-lugar-m::before { left: -14px; top: -10px; width: 160px; height: 118px; }
+}
+@media (max-width: 760px) {
+  /* TESTE: frase e raminho na altura da parede, ao lado da aquarela; pétalas centralizadas acima da frase */
+  html body .lofts-pg .lp-lugar-m::before { display: none; }
+  html body .lofts-pg .lp-lugar-m .lg-txt { padding-top: 0; }
+  html body .lofts-pg .lp-lugar-m .lg-txt::before { content: ""; width: 150px; height: 96px; margin: 0 auto 4px; background: url("lofts-petalas-esq.webp?v=1") center / contain no-repeat; pointer-events: none; }
+  html body .lofts-pg .lp-lugar-m .lg-aq { margin-top: clamp(24px, calc(170px - 33vw), 48px); }
+}
+@media (max-width: 760px) {
+  /* TESTE: sem o raminho; pétalas em diagonal, em cima de "lugar" e embaixo de "natureza" */
+  html body .lofts-pg .lp-lugar-m .lg-txt svg.vine { display: none !important; }
+  html body .lofts-pg .lp-lugar-m .lg-txt::before, html body .lofts-pg .lp-lugar-m .lg-txt::after { content: ""; width: 112px; height: 94px; align-self: flex-start; background: url("lofts-petalas-esq.webp?v=1") center / contain no-repeat; pointer-events: none; }
+  html body .lofts-pg .lp-lugar-m .lg-txt::before { margin: 0 0 4px 10%; }
+  html body .lofts-pg .lp-lugar-m .lg-txt::after { margin: 4px 0 0 40%; }
+}
+@media (max-width: 760px) {
+  /* TESTE: frase, pétalas e aquarela um pouco mais próximas, em direção ao centro (mesmos tamanhos) */
+  html body .lofts-pg .lp-lugar-m .lg-txt { translate: clamp(4px, calc(5.7vw - 15px), 18px) 0; position: relative; z-index: 1; }
+  html body .lofts-pg .lp-lugar-m .lg-aq { translate: clamp(-28px, calc(20px - 8.5vw), -10px) 0; }
+}
+@media (max-width: 760px) {
+  /* TESTE: mais respiro entre as pétalas e a frase */
+  html body .lofts-pg .lp-lugar-m .lg-txt::before { translate: 0 -14px; }
+  html body .lofts-pg .lp-lugar-m .lg-txt::after { translate: 0 18px; }
+  html body .lofts-pg .lp-pergunta .lp-lugar-m { margin-top: 28px; margin-bottom: 34px; }
+}
+@media (max-width: 760px) {
+  /* TESTE: "Consulte a disponibilidade" abaixo do formulário, verde e sem negrito */
+  html body .lofts-pg #calendario > .wrap > p { order: 2 !important; margin: -7px auto 36px !important; padding-top: 0 !important; line-height: 1.5 !important; color: rgb(106,116,68) !important; font-weight: 400 !important; text-wrap: balance; }
+  html body .lofts-pg .lp-pergunta .lp-lugar-m { margin-bottom: 24px; }
+}
+@media (max-width: 760px) {
+  /* TESTE: texto, cartões dos lofts e formulário na mesma largura (30px de cada lado a 375px) */
+  html body .lofts-pg .lp-open .lp-intro .lp-texto { width: 84vw !important; max-width: none !important; }
+  html body .lofts-pg .cards-area, html body .lofts-pg #calendario .consulta { width: 84vw !important; max-width: none !important; margin-left: auto !important; margin-right: auto !important; align-self: center !important; padding-left: 0 !important; padding-right: 0 !important; }
+  html body .lofts-pg .cards-area .cards { width: 100% !important; max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
+}
+@media (max-width: 760px) {
+  /* TESTE: formulário mais estreito sem cortar o ano das datas */
+  html body .lofts-pg #bar3 { padding-left: 8px !important; padding-right: 8px !important; column-gap: 6px !important; }
+  html body .lofts-pg #bar3 .f { gap: 5px !important; padding-left: 2px !important; padding-right: 0 !important; min-width: 0; }
+  html body .lofts-pg #bar3 .f > svg { width: 17px !important; height: 17px !important; flex: none; }
+  html body .lofts-pg #bar3 input, html body .lofts-pg #bar3 select { font-size: 14px !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }
+}
+/* Os Lofts-Spa no celular: o mesmo fundo manchado das outras páginas, por baixo das manchas que já existem */
+@media (max-width: 760px) {
+  html:has(.lofts-pg) { background-color: #f3f0e0 !important; }
+  html body:has(.lofts-pg) { background-color: #f3f0e0 !important; background-image: linear-gradient(#f3f0e0 0, rgba(243,240,224,0) 140px, rgba(243,240,224,0) calc(100% - 140px), #f3f0e0 100%), url("lofts-fundo-d.webp?v=2") !important; background-size: 220vw calc(220vw * 1.7469), 220vw calc(220vw * 1.7469) !important; background-repeat: repeat-y, repeat-y !important; background-position: center top !important; }
+  html body:has(.lofts-pg) main, html body:has(.lofts-pg) .lp, html body:has(.lofts-pg) section.lofts-pg, html body:has(.lofts-pg) section.cta-band { background: transparent !important; }
+}
+@media (max-width: 760px) {
+  /* "Consulte a disponibilidade" dentro dos limites do formulário */
+  html body .lofts-pg #calendario > .wrap > p { width: 84vw !important; max-width: none !important; margin-left: auto !important; margin-right: auto !important; text-align: center; text-wrap: balance; }
+}
+@media (max-width: 760px) {
+  /* "Consulte a disponibilidade" numa linha só, dentro da largura do formulário */
+  html body .lofts-pg #calendario > .wrap > p { white-space: nowrap !important; text-wrap: nowrap; font-size: min(15px, 2.88vw) !important; letter-spacing: 0 !important; }
+}
