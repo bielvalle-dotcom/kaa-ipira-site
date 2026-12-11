@@ -1834,9 +1834,10 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 </style>
 <style>
 .dk { display: none; }
-@media (min-width: 701px) {
+@media (min-width: 701px) { .hero .stack > .kx-selo-top, .hero .stack > .kx-txt-top.kx-d-only { display: none !important; } }
+@media (min-width: 0px) {
  #historia, #selfspa, #matoterapia, main .mato2, #detalhes { display: none !important; }
- .hero .stack > .kx-selo-top, .hero .stack > .kx-txt-top.kx-d-only { display: none !important; }
+
  .dk { display: block; position: relative; overflow-x: clip; background: #F4EFDF; }
  .dk-sec { position: relative; padding: 36px 0; }
  .dk-estilo { background: radial-gradient(ellipse 45% 40% at 0 52%, rgba(189,224,210,.75), transparent), radial-gradient(ellipse 40% 38% at 100% 50%, rgba(230,214,160,.6), transparent); }
@@ -1863,6 +1864,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
  .dk-selowrap { display: flex; align-items: center; justify-content: center; gap: 4px; }
  .dk .dk-selo { width: 196px; height: 196px; margin: 0; flex: none; }
  .dk-cena { height: 250px; }
+ .dk-bb { display: none; }
  .dk-cena .camom { position: absolute; left: 20px; bottom: -6px; width: 215px; }
  .dk-sentada { position: absolute; right: 20px; bottom: -42px; width: 350px; z-index: 2; mix-blend-mode: multiply; }
  .dk-borb { position: absolute; height: auto; pointer-events: none; z-index: 3; }
@@ -1891,7 +1893,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 }
 </style>
 <style>
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  .dk .dk-vine { margin: 0 !important; }
  .dk .dk-vinewrap .dk-vine { margin: 0 130px 0 0 !important; }
  .dk { background: linear-gradient(to bottom, rgba(244,239,223,0) 0, #F4EFDF 380px, #F4EFDF 100%); }
@@ -1902,7 +1904,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 }
 </style>
 <style>
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  .dk-fim { height: 400px; margin-bottom: -120px; z-index: 2; pointer-events: none; }
  .dk-moca { position: absolute; left: 0; bottom: 0; width: 320px; height: 370px; overflow: hidden; -webkit-mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 72%, transparent 100%); mask-image: radial-gradient(ellipse 52% 52% at 50% 52%, #000 72%, transparent 100%); }
  .dk-moca .in { position: relative; width: 100%; transform: translateY(-24.5%); }
@@ -1911,24 +1913,24 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 }
 </style>
 <style>
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  .dk .dk-sentada { mix-blend-mode: normal; }
  .dk .dk-camomilas { position: relative; top: 48px; }
  .dk .dk-card h3 strong { color: inherit; font-weight: 700; }
 }
 </style>
 <style>
-@media (min-width: 701px) { .dk .dk-orn { mix-blend-mode: normal; -webkit-mask-image: none; mask-image: none; } }
+@media (min-width: 0px) { .dk .dk-orn { mix-blend-mode: normal; -webkit-mask-image: none; mask-image: none; } }
 </style>
 <style>
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  .dk-grupo-cam { position: absolute; left: 20px; bottom: -4px; width: 860px; max-width: 86%; height: auto; pointer-events: none; }
  .dk-grupo-borb { position: absolute; left: 50%; top: 20px; transform: translateX(calc(-50% - 34px)); width: 880px; max-width: 92%; height: auto; pointer-events: none; z-index: 1; }
 }
 </style>
 <style>
 /* manchas verdes atrás da moça sentada, invadindo o formulário */
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  .dk .dk-fim { z-index: auto; }
  .dk-mancha { position: absolute; z-index: 1; pointer-events: none; mix-blend-mode: multiply; filter: blur(24px); }
  .dk-mancha.m1 { left: -150px; top: 30px; width: 520px; height: 460px; border-radius: 54% 46% 48% 52% / 46% 52% 48% 54%; background: radial-gradient(closest-side, rgba(190,216,180,.8), rgba(196,220,190,.5) 55%, rgba(200,224,205,0)); }
@@ -1941,12 +1943,12 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 </style>
 <style>
 /* formulário bege; as manchas passam só por trás dele */
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  main #reservar form.card2 { background: #F7F1DE !important; z-index: 2; }
 }
 </style>
 <style>
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  /* moça sentada: bordas dissolvidas nas manchas verdes */
  .dk .dk-moca.base { mix-blend-mode: multiply; -webkit-mask-image: radial-gradient(ellipse 52% 52% at 50% 54%, #000 38%, rgba(0,0,0,.6) 70%, transparent 100%); mask-image: radial-gradient(ellipse 52% 52% at 50% 54%, #000 38%, rgba(0,0,0,.6) 70%, transparent 100%); }
  .dk .dk-moca.topo { -webkit-mask-image: none; mask-image: none; z-index: 2; }
@@ -1958,7 +1960,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 </style>
 <style>:where(.dk img) { height: auto; }</style>
 <style>
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  .dk-matotopo { position: relative; margin-top: 34px; padding: 20px 0 6px; }
  .dk-matotopo .dk-duas { grid-template-columns: 1fr 1fr; }
  .dk-matotopo .dk-grupo-borb.cima { top: 0; }
@@ -1967,7 +1969,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 }
 </style>
 <style>
-@media (min-width: 701px) {
+@media (min-width: 0px) {
  /* mais respiro entre as quatro fotos e a Matoterapia */
  .dk .dk-matotopo { margin-top: 90px; }
  /* mancha verde grande por trás das cinco fotos */
@@ -1991,6 +1993,97 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   html body main#topo { background: transparent !important; }
   html body main#topo .hero.section, html body main#topo .dk, html body main#topo .dk-estilo, html body main#topo .dk-equip { background: transparent !important; }
   html body main#topo .hero.section > .wash, html body main#topo .hero.section::before { display: none !important; }
+}
+</style>
+<style>
+/* início no celular: mesmo desenho do computador, adaptado à largura da tela */
+@media (max-width: 700px) {
+  html body main#topo .dk, html body main#topo .dk-estilo, html body main#topo .dk-equip, html body main#topo .dk-self, html body main#topo .dk-mato { background: transparent !important; }
+  .dk-w, .dk-vinewrap { width: calc(100% - 40px); }
+  .dk .dk-vinewrap { display: none; }
+  html body main#topo > .hero.section { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 60px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 60px), transparent); padding-bottom: 64px !important; overflow: clip !important; }
+  .dk { margin-top: 24px; }
+  html body:has(main#topo .dk) { background-color: #f3f0e0 !important; background-image: linear-gradient(#f3f0e0 0, rgba(243,240,224,0) 140px, rgba(243,240,224,0) calc(100% - 140px), #f3f0e0 100%), url("assets/lofts-fundo-d.webp?v=2") !important; background-size: 220vw calc(220vw * 1.7469), 220vw calc(220vw * 1.7469) !important; background-repeat: repeat-y, repeat-y !important; background-position: center top !important; }
+  html body main#topo, html body main#topo .reservar, html body main#topo .reservar.section { background: transparent !important; }
+  .dk .dk-vinewrap .dk-vine { margin: 0 !important; }
+  .dk .dk-vine { width: 130px; }
+  .dk-sec { padding: 22px 0; }
+  .dk-duas, .dk-mato .dk-duas, .dk-matotopo .dk-duas { grid-template-columns: 1fr !important; gap: 18px; }
+  .dk-txt { gap: 12px; }
+  .dk-orn.moita { width: 120px; } .dk-orn.buque { width: 92px; }
+  .dk-alta { height: auto; } .dk-alta img { height: auto; aspect-ratio: 1000 / 1253; }
+  .dk-mos { gap: 8px; margin-top: 20px; }
+  .dk-m1 { grid-template-rows: 27.5vw 30vw; } .dk-m2 { grid-template-rows: 37vw 37vw; } .dk-m3 { grid-template-rows: 25vw 25vw; }
+  .dk .dk-selo { width: 150px; height: 150px; }
+  .dk .dk-selowrap .dk-vine { width: 56px; }
+  .dk-cena { height: 32vw; }
+  .dk-sentada { width: 42vw; right: 0; bottom: -8vw; z-index: 4; }
+  .dk-cena { margin-bottom: 0; }
+  .dk-card { position: relative; z-index: 3; }
+  .dk-grupo-cam { left: -2vw; width: 74vw; max-width: none; bottom: -1.2vw; z-index: 5; }
+  .dk-card { padding: 49px 6px 24px; margin-top: -19px; }
+  .dk-card h3 { font-size: .98rem; padding-left: 0; text-align: center; margin-bottom: 10px; }
+  .dk-card ul { grid-template-columns: 1fr 14px 1fr 14px 1fr; }
+  .dk-card li { font-size: .62rem; gap: 8px; } .dk-card li > img { height: 78px; } .dk-card li.sep img { height: 52px; }
+  .dk-ofuro { width: 72%; justify-self: center; }
+  .dk-chips.ext { grid-template-columns: repeat(3, 1fr); gap: 6px; justify-self: stretch; }
+  .dk .dk-chips .chip { font-size: .66rem; padding: 9px 4px; border-radius: 14px; }
+  .dk-chips.xp { flex-wrap: wrap; margin-top: 18px; gap: 6px; } .dk-chips.xp .chip { flex: 1 1 auto; font-size: .62rem; }
+  .dk-par { gap: 8px; margin-top: 18px; } .dk-par .ph { height: 40vw; }
+  .dk-quatro { gap: 8px; margin-top: 14px; } .dk-quatro .ph { height: 32vw; }
+  .dk-mulher { width: 46%; } .dk-camomilas { width: 58%; top: 0 !important; }
+  .dk .dk-matotopo { margin-top: 30px; }
+  .dk-poema .dk-txt p { font-size: .95rem; }
+  .dk-fim { height: 300px; margin-top: 0; margin-bottom: 0; }
+  html body main#topo .dk-mato { padding-bottom: 58px; }
+  .dk-fim .dk-moca { bottom: -6px; }
+  .dk-fim .dk-borb:nth-of-type(n) { }
+  .dk-fim > .dk-borb:nth-of-type(1) { left: 1% !important; top: 14px !important; width: 30px !important; }
+  .dk-fim > .dk-borb:nth-of-type(2) { left: 46% !important; top: 212px !important; width: 40px !important; }
+  .dk-fim > .dk-borb:nth-of-type(3) { left: 55% !important; top: -72px !important; width: 38px !important; }
+  html body main#topo #reservaja { width: 138px; margin: 20px auto 0 !important; padding: 9px 10px; font-size: .6rem; letter-spacing: .06em; line-height: 1.35; text-align: center; white-space: normal; }
+  .dk-grupo-borb.baixo { display: none; }
+  html body main#topo .dk-self { position: relative; z-index: 2; }
+  .dk-grupo-cam { content: url("assets/dk-grupo-camomila-2.webp"); }
+  .dk-cena .dk-bb { display: block; position: absolute; height: auto; pointer-events: none; z-index: 5; }
+  .dk-cena .dk-bb1 { left: 20.7vw; top: 8.9vw; width: 5.5vw; }
+  .dk-cena .dk-bb2 { left: 33.5vw; top: 17.7vw; width: 5.9vw; }
+  .dk-cena .dk-bb3 { left: 66.5vw; top: -3vw; width: 5.3vw; filter: saturate(2.8) brightness(.97) hue-rotate(-6deg); }
+  html body main#topo .dk-mato { z-index: 3; }
+  html body main#topo .dk-matotopo .dk-cta, html body main#topo .dk-matotopo .dk-cta .btn { position: relative; z-index: 5; }
+  html body main#topo .dk-m3 { margin-top: -40px; }
+  html body main#topo .reservar .wash { display: none !important; }
+  html body main#topo #reservaja { top: -91px !important; z-index: 6; }
+  /* capa: o raminho e o título vêm antes da ilustração; o texto vem depois dela, acima dos 6 itens */
+  html body main#topo .hero .stack > .top { display: contents; }
+  html body main#topo .hero .stack { grid-template-columns: minmax(0, 1fr) !important; }
+  html body main#topo .hero .stack .tagline { justify-self: center; max-width: 100%; left: 0 !important; transform: none !important; }
+  html body main#topo .hero .stack .vine-top { order: 1; }
+  html body main#topo .hero .stack .tagline { order: 2; }
+  html body main#topo .hero .stack > .art { order: 3; }
+  html body main#topo .hero .stack .lead-top { order: 4; left: 0 !important; transform: none !important; margin: 12px auto 0 !important; width: auto !important; font-size: clamp(13px, 3.7vw, 16.5px) !important; line-height: 1.6 !important; }
+  html body main#topo .hero .stack > .pills { top: 0 !important; margin-top: 12px !important; }
+  html body main#topo .hero .stack > .pills { order: 5; }
+  /* "Estilo e bem-estar": fundo bege até o fim da foto grande, sem a mancha verde */
+  html body main#topo .dk-estilo { isolation: isolate; }
+  html body main#topo .dk-estilo .dk-duas::before { content: ""; position: absolute; z-index: -1; left: -20px; right: -20px; top: -22px; bottom: -80px; background: linear-gradient(to bottom, #f4efdf 0, #f4efdf calc(100% - 150px), rgba(244,239,223,0)); }
+  html body main#topo .dk-estilo .dk-orn { -webkit-mask-image: none; mask-image: none; mix-blend-mode: normal; }
+  /* mancha rosa clara no canto superior direito da capa, subindo por trás do texto */
+  html body main#topo .hero .art { position: relative; }
+  html body main#topo .hero .art::before { content: ""; position: absolute; z-index: 3; pointer-events: none; right: -14%; top: -34%; width: 78%; height: 78%; border-radius: 50%; background: radial-gradient(closest-side, rgba(242,196,206,.62), rgba(244,206,214,.34) 55%, rgba(244,206,214,0) 100%); filter: blur(10px); mix-blend-mode: multiply; }
+
+  html body main#topo .dk-self { padding-top: 70px; background: linear-gradient(to bottom, #f4efdf 0, #f4efdf calc(100% - 420px), rgba(237,230,208,0) 100%) !important; }
+  html body main#topo .dk-equip { background: linear-gradient(to bottom, rgba(232,227,182,0) 0, #e8e3b6 220px, #e8e3b6 calc(100% - 330px), #f4efdf calc(100% - 150px)) !important; }
+  html body main#topo .dk-mato { padding-top: 70px; background: linear-gradient(to bottom, rgba(237,230,208,0) 0, rgba(237,230,208,.55) 130px, #ede6d0 340px) !important; }
+  html body main#topo .reservar.section { background: transparent !important; }
+  html body main#topo .dk-fim { background: linear-gradient(to bottom, #ede6d0 0, #ede6d0 calc(100% - 110px), rgba(237,230,208,0) 100%) !important; box-shadow: -20px 0 0 #ede6d0, 20px 0 0 #ede6d0; }
+  .dk-mato { position: relative; }
+  .dk-mato::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+    background: url("assets/borb-amarela-b.webp") 50% 0% / 44px no-repeat, url("assets/borb-amarela-a.webp") 90% 10% / 34px no-repeat, url("assets/borb-amarela-b.webp") 7% 21% / 36px no-repeat, url("assets/borb-amarela-a.webp") 86% 42% / 30px no-repeat, url("assets/borb-amarela-b.webp") 8% 66% / 38px no-repeat, url("assets/borb-amarela-a.webp") 90% 78% / 38px no-repeat; }
+
+  .dk-cta { margin: 20px 0 30px; }
+  .dk-poema { padding-bottom: 0; }
+  .dk-moca { width: 190px; height: 223px; left: -14px; }
 }
 </style>
 </head>
@@ -2105,6 +2198,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
         </div><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg></div>
   <div class="dk-w dk-cena">
    <img class="dk-grupo-cam" src="assets/dk-grupo-camomila.webp" alt="" loading="lazy" width="1938" height="766">
+   <img class="dk-bb dk-bb1" src="assets/dk-borb-branca-1.webp" alt="" loading="lazy" width="145" height="130"><img class="dk-bb dk-bb2" src="assets/dk-borb-branca-2.webp" alt="" loading="lazy" width="155" height="130"><img class="dk-bb dk-bb3" src="assets/dk-borb-amarela-cabeca.webp" alt="" loading="lazy" width="138" height="140">
    <img class="dk-sentada" src="assets/aq-mulher-sentada.webp" alt="Aquarela de uma mulher de vestido branco sentada entre flores" loading="lazy" width="662" height="562">
   </div>
   <div class="dk-w dk-card">
