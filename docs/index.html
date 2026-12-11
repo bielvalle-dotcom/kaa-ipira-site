@@ -19,7 +19,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LodgingBusiness", "name": "Kaá Ipira Vila Spa", "legalName": "Kaá Ipira Matoterapia LTDA.", "description": "Mini vila spa na Serra da Mantiqueira, em Gonçalves (MG): 3 lofts-spa com banheira Air Massage e ofurô privativo, Matoterapia no meio da mata e reservas diretas.", "url": "https://bielvalle-dotcom.github.io/kaa-ipira-site/", "image": "https://bielvalle-dotcom.github.io/kaa-ipira-site/assets/og-home.jpg", "logo": "https://bielvalle-dotcom.github.io/kaa-ipira-site/assets/logo-verde.png", "email": "reservas@kaaipira.com.br", "address": {"@type": "PostalAddress", "streetAddress": "Estrada do Sertão do Cantagalo, KM 7", "addressLocality": "Gonçalves", "addressRegion": "MG", "addressCountry": "BR"}, "hasMap": "https://maps.app.goo.gl/HRFMrvM5sQMQQi3Z7", "containsPlace": [{"@type": "HotelRoom", "name": "Loft-Spa Kaápim", "url": "https://bielvalle-dotcom.github.io/kaa-ipira-site/loft-spa-kaapim.html"}, {"@type": "HotelRoom", "name": "Loft-Spa Kaámomila", "url": "https://bielvalle-dotcom.github.io/kaa-ipira-site/loft-spa-kaamomila.html"}, {"@type": "HotelRoom", "name": "Loft-Spa Kaápuchinha", "url": "https://bielvalle-dotcom.github.io/kaa-ipira-site/loft-spa-kaapuchinha.html"}], "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Banheira com air massagem (200 microfuros) em cada loft", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Ofurô para escalda-pés em cada loft", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kits de cosméticos vegetais", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Ofurô terapêutico", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Sauna a vapor", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Piscina natural", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Matoterapia (banho de bosque)", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Jardins, riachos e trilhas", "value": true}]}</script>
 <link rel="icon" href="assets/logo-verde.png">
 <link rel="stylesheet" href="assets/menu.css?v=2">
-<link rel="preload" as="image" href="assets/capa-aquarela.webp?v=2" fetchpriority="high">
+<link rel="preload" as="image" href="assets/capa-aquarela.webp?v=5" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Kaushan+Script&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
@@ -1128,7 +1128,7 @@ header#nav .navbtns #wa-m:hover, header#nav .navbtns #wa-m:focus-visible { backg
   header#nav .navbtns #wa-m svg { width: 16px; height: 16px; }
 }
 /* Cabeçalho igual ao das páginas internas */
-header#nav { background: rgba(251,248,238,.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); box-shadow: none; }
+header#nav { background: rgba(244,239,223,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); box-shadow: none; }
 header#nav .wrap { max-width: 1100px; padding-block: 12px; }
 header#nav { line-height: 1.8; }
 #form { scroll-margin-top: 96px; }
@@ -1991,7 +1991,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 @media (min-width: 701px) {
   html body { background: #f5f0df url("assets/lofts-fundo-d.webp?v=2") center top / 100% auto no-repeat !important; }
   html body main#topo { background: transparent !important; }
-  html body main#topo .hero.section, html body main#topo .dk, html body main#topo .dk-estilo, html body main#topo .dk-equip { background: transparent !important; }
+  html body main#topo .hero.section { background: transparent !important; }
   html body main#topo .hero.section > .wash, html body main#topo .hero.section::before { display: none !important; }
 }
 </style>
@@ -2053,7 +2053,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   html body main#topo .dk-matotopo .dk-cta, html body main#topo .dk-matotopo .dk-cta .btn { position: relative; z-index: 5; }
   html body main#topo .dk-m3 { margin-top: -40px; }
   html body main#topo .reservar .wash { display: none !important; }
-  html body main#topo #reservaja { top: -91px !important; z-index: 6; }
+  html body main#topo #reservaja { top: -115px !important; z-index: 6; }
   /* capa: o raminho e o título vêm antes da ilustração; o texto vem depois dela, acima dos 6 itens */
   html body main#topo .hero .stack > .top { display: contents; }
   html body main#topo .hero .stack { grid-template-columns: minmax(0, 1fr) !important; }
@@ -2066,14 +2066,19 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   html body main#topo .hero .stack > .pills { order: 5; }
   /* "Estilo e bem-estar": fundo bege até o fim da foto grande, sem a mancha verde */
   html body main#topo .dk-estilo { isolation: isolate; }
-  html body main#topo .dk-estilo .dk-duas::before { content: ""; position: absolute; z-index: -1; left: -20px; right: -20px; top: -22px; bottom: -80px; background: linear-gradient(to bottom, #f4efdf 0, #f4efdf calc(100% - 150px), rgba(244,239,223,0)); }
+  html body main#topo .dk-estilo .dk-duas::before { content: ""; position: absolute; z-index: -1; left: -20px; right: -20px; top: -22px; bottom: -80px; background: linear-gradient(to bottom, rgba(244,239,223,0) 0, rgba(244,239,223,.55) 60px, #f4efdf 150px, #f4efdf calc(100% - 150px), rgba(244,239,223,0)); }
   html body main#topo .dk-estilo .dk-orn { -webkit-mask-image: none; mask-image: none; mix-blend-mode: normal; }
   /* mancha rosa clara no canto superior direito da capa, subindo por trás do texto */
   html body main#topo .hero .art { position: relative; }
   html body main#topo .hero .art::before { content: ""; position: absolute; z-index: 3; pointer-events: none; right: -14%; top: -34%; width: 78%; height: 78%; border-radius: 50%; background: radial-gradient(closest-side, rgba(242,196,206,.62), rgba(244,206,214,.34) 55%, rgba(244,206,214,0) 100%); filter: blur(10px); mix-blend-mode: multiply; }
 
   html body main#topo .dk-self { padding-top: 70px; background: linear-gradient(to bottom, #f4efdf 0, #f4efdf calc(100% - 420px), rgba(237,230,208,0) 100%) !important; }
-  html body main#topo .dk-equip { background: linear-gradient(to bottom, rgba(232,227,182,0) 0, #e8e3b6 220px, #e8e3b6 calc(100% - 330px), #f4efdf calc(100% - 150px)) !important; }
+  html body main#topo .dk-equip { background:
+    linear-gradient(to bottom, rgba(244,239,223,0) calc(100% - 220px), #f4efdf 100%),
+    radial-gradient(ellipse 78% 17% at 50% 17%, rgba(190,218,180,.9), rgba(190,218,180,.5) 60%, transparent),
+    radial-gradient(ellipse 65% 26% at 0 52%, rgba(238,226,160,.6), transparent),
+    radial-gradient(ellipse 65% 24% at 100% 38%, rgba(189,224,210,.6), transparent),
+    linear-gradient(to bottom, rgba(241,237,216,0) 0, #f1edd8 140px, #f1edd8 100%) !important; }
   html body main#topo .dk-mato { padding-top: 70px; background: linear-gradient(to bottom, rgba(237,230,208,0) 0, rgba(237,230,208,.55) 130px, #ede6d0 340px) !important; }
   html body main#topo .reservar.section { background: transparent !important; }
   html body main#topo .dk-fim { background: linear-gradient(to bottom, #ede6d0 0, #ede6d0 calc(100% - 110px), rgba(237,230,208,0) 100%) !important; box-shadow: -20px 0 0 #ede6d0, 20px 0 0 #ede6d0; }
@@ -2085,6 +2090,56 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
   .dk-poema { padding-bottom: 0; }
   .dk-moca { width: 190px; height: 223px; left: -14px; }
 }
+</style>
+<style>
+/* Capa nova (desenho do Canva): papel aquarelado de fundo, aquarela por cima, respingos verdes e borboleta com pincel no canto superior direito. */
+html body main#topo .hero .art::before, html body main#topo .hero .art::after { content: none !important; }
+html body main#topo .hero .kx-quadro { position: relative; aspect-ratio: 1256 / 1512; background: url(assets/capa-papel.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 10px 18px rgba(70,80,40,.18)); }
+html body main#topo .hero .kx-quadro .capa { position: absolute; left: 8%; top: 15%; width: 87%; height: auto; z-index: 1; }
+html body main#topo .hero .kx-quadro { width: min(100%, 470px); }
+html body main#topo .hero .kx-quadro::after { content: ""; position: absolute; z-index: 3; pointer-events: none; background: url(assets/capa-respingos.webp) center / 100% 100% no-repeat; aspect-ratio: 1872 / 875; width: 133%; left: 25%; top: -9%; }
+@media (min-width: 701px) {
+  html body main#topo .hero .kx-quadro .capa { left: -0.4%; top: 18.3%; width: 101%; height: auto; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%); mask-image: linear-gradient(to bottom, transparent 0, #000 22%); }
+}
+@media (max-width: 700px) {
+  html body main#topo .hero .kx-quadro { width: 76% !important; margin-left: 12.1%; margin-top: 14%; }
+  html body main#topo .hero .kx-quadro .capa { left: -0.4%; top: 18.3%; width: 101%; height: auto; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%); mask-image: linear-gradient(to bottom, transparent 0, #000 22%); }
+  html body main#topo .hero .kx-quadro::after { background-image: url(assets/capa-respingos-pincel.webp); aspect-ratio: 657 / 875; width: 29.5%; left: 77.5%; top: -16.5%; }
+  html body main#topo .hero .kx-quadro::before { content: ""; position: absolute; z-index: 3; pointer-events: none; background: url(assets/capa-respingos-manchas.webp) center / 100% 100% no-repeat; aspect-ratio: 1215 / 875; width: 78%; left: 10%; top: -12%; transform: rotate(-16deg); }
+  html body main#topo .hero .stack .lead-top { font-size: 15px !important; line-height: 1.75 !important; margin-top: 18px !important; }
+  html body main#topo .hero .stack > .pills { margin-top: 34px !important; }
+}
+/* botao de disponibilidade (computador): desce para a borda de cima do formulario */
+@media (min-width: 701px) { html body main .reservar .txt { position: relative; z-index: 7; } html body main .reservar .txt #reservaja { top: 21px !important; z-index: 8; } }
+@media (min-width: 701px) { html body main#topo .hero.section { padding-top: 150px !important; } }
+@media (max-width: 700px) {
+  html body main#topo .dk-cta .btn { padding: 10px 20px; font-size: 12px; letter-spacing: .06em; height: auto; }
+  html body main#topo #reservaja { margin: 20px 0 0 calc(48% + 36px) !important; }
+}
+/* buque de lavanda com pincelada verde atras (secao Self-spa por todo o lugar) */
+.dk .dk-orn.buque { width: 415px; max-width: none; height: auto; display: block; margin: -62px auto -58px; position: relative; left: 0; pointer-events: none; }
+@media (max-width: 700px) { .dk .dk-orn.buque { width: 300px; margin: -44px auto -42px; } }
+@media (max-width: 700px) { html body main#topo .dk-grupo-cam { left: -1vw; width: 108vw; bottom: -1.5vw; } }
+.dk-mbr { display: none; }
+@media (max-width: 700px) { .dk-mbr { display: inline; } html body main#topo .dk-cena .dk-bb1 { left: 28.7vw; top: -2.3vw; } html body main#topo .dk-cena .dk-bb2 { left: 41.5vw; top: 10.5vw; } html body main#topo .dk-cena .dk-bb3 { left: 38vw; top: -10.3vw; width: 10vw; } }
+.dk-q3 { display: none; }
+.dk-mob-only { display: none; }
+@media (max-width: 700px) { .dk-q3 { display: inline; } .dk-mob-only { display: inline; } .dk-desk-only { display: none; } .dk-dx { display: none; } html body main#topo .dk-equip ul li img[src*="aq-kit"] { height: 74px; width: auto; margin: 4px auto 0; display: block; } }
+@media (max-width: 700px) { html body main#topo .dk-equip .dk-cena { margin-top: 13.6vw !important; } html body main#topo .dk-cena .dk-sentada { width: 50vw; right: -7vw; bottom: -7vw; } }
+html body main#topo .dk .dk-orn.buque { transform: translateY(-24px); }
+@media (max-width: 700px) { html body main#topo .dk .dk-orn.buque { transform: translateY(-18px); } }
+@media (max-width: 700px) { html body main#topo .dk-estilo { margin-top: -40px; } }
+@media (max-width: 700px) { html body main#topo .dk-estilo .dk-duas .dk-alta { order: -1; } }
+@media (max-width: 700px) { html body main#topo .hero .stack .lead-top { order: 3; margin: 14px auto 0 !important; } html body main#topo .hero .stack .art { order: 4; } }
+@media (max-width: 700px) { html body main#topo .dk-cena .dk-grupo-cam { clip-path: inset(0 45% 0 0); } html body main#topo .dk-cena::after { content: ''; position: absolute; left: calc(86.7vw - 20px); top: 1.4vw; width: 8.5vw; aspect-ratio: 155/130; background: url('assets/dk-borb-branca-2.webp') center/contain no-repeat; pointer-events: none; z-index: 5; } }
+@media (max-width: 700px) { html body main#topo .dk-equip ul li img[src*="aq-kit"] { transform: translateY(1px); } }
+@media (max-width: 700px) { html body main#topo .dk-fim .dk-moca { width: 214px; height: 251px; left: -20px; bottom: -12px; } }
+@media (min-width: 701px) { html body main#topo .dk-fim .dk-moca { width: 352px; height: 407px; left: -14px; bottom: -46px; } }
+@media (min-width: 701px) { html body main#topo .dk .dk-fim .dk-moca.base { z-index: 3; } html body main#topo .dk .dk-fim .dk-moca.topo { z-index: 4; } }
+html body main #wa2.btn { background: #dcb3b6 !important; border-color: #dcb3b6 !important; color: #fffdf6 !important; padding: 12px 26px !important; font-size: 13.6px !important; }
+html body main #wa2.btn:hover { background: #cf9da1 !important; border-color: #cf9da1 !important; color: #fffdf6 !important; }
+@media (max-width: 700px) { html body main .reservar .txt { position: relative; z-index: 7; } html body main#topo .dk-fim img.dk-borb[src*="borb-amarela-b"]:nth-of-type(2) { left: 246px !important; top: 188px !important; right: auto !important; bottom: auto !important; } }
+@media (min-width: 701px) { html body main .reservar .txt #reservaja { transform: translateX(100px); } }
 </style>
 </head>
 <body>
@@ -2131,7 +2186,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
         </div>
         <div class="art rv">
           <div class="kx-quadro">
-            <img class="capa" src="assets/capa-aquarela.webp?v=2" fetchpriority="high" alt="Aquarela da Kaá Ipira: lofts de madeira e pedra sobre a encosta florida, com um casal caminhando pelo jardim" width="704" height="700">
+            <img class="capa" src="assets/capa-aquarela.webp?v=5" fetchpriority="high" alt="Aquarela da Kaá Ipira: lofts de madeira e pedra sobre a encosta florida, com um casal caminhando pelo jardim" width="704" height="700">
             </div>
         </div>
         <div class="pills rv">
@@ -2202,13 +2257,13 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
    <img class="dk-sentada" src="assets/aq-mulher-sentada.webp" alt="Aquarela de uma mulher de vestido branco sentada entre flores" loading="lazy" width="662" height="562">
   </div>
   <div class="dk-w dk-card">
-   <h3>Dentro de cada loft-Spa do <strong>Kaá Ipira</strong>, você vai encontrar:</h3>
+   <h3>Dentro de cada loft-Spa do <strong>Kaá Ipira</strong>, <br class="dk-mbr">você vai encontrar:</h3>
    <ul>
-    <li><img src="assets/aq-banheira-limpa.webp" alt="Aquarela de uma banheira branca junto a uma parede de pedra" loading="lazy" width="915" height="1025"><span>Banheira com 200<br>microfuros de air massagem</span></li>
+    <li><img src="assets/aq-banheira-limpa.webp" alt="Aquarela de uma banheira branca junto a uma parede de pedra" loading="lazy" width="915" height="1025"><span><span class="dk-desk-only">Banheira com 200<br>microfuros de air massagem</span><span class="dk-mob-only">Banheira com 200<br>microfuros de air<br>massagem</span></span></li>
     <li class="sep" aria-hidden="true"><img class="dk-orn ramo" src="assets/dk-lavanda-ramo.webp?v=2" alt="" loading="lazy" width="34" height="95"></li>
-    <li><img src="assets/aq-poltrona-suave.webp?v=2" alt="Aquarela de uma poltrona ao lado de um ofurô para escalda-pés" loading="lazy" width="690" height="440"><span>Ofurô especial para<br>escalda-pés relaxantes</span></li>
+    <li><img src="assets/aq-poltrona-suave.webp?v=2" alt="Aquarela de uma poltrona ao lado de um ofurô para escalda-pés" loading="lazy" width="690" height="440"><span><span class="dk-desk-only">Ofurô especial para<br>escalda-pés relaxantes</span><span class="dk-mob-only">Ofurô especial<br>para escalda-pés<br>relaxantes</span></span></li>
     <li class="sep" aria-hidden="true"><img class="dk-orn ramo" src="assets/dk-lavanda-ramo.webp?v=2" alt="" loading="lazy" width="34" height="95"></li>
-    <li><img src="assets/aq-kit.webp" alt="Aquarela de uma bandeja com cosméticos vegetais" loading="lazy" width="310" height="350"><span>Cosméticos vegetais e<br>artesanais premium</span></li>
+    <li><img src="assets/aq-kit.webp" alt="Aquarela de uma bandeja com cosméticos vegetais" loading="lazy" width="310" height="350"><span>Cosméticos <span class="dk-q3"><br></span>vegetais <span class="dk-dx">e<br>artesanais </span><span class="dk-q3"><br></span>premium</span></li>
    </ul>
   </div>
   <div class="dk-w dk-mos dk-m2 dk-gal">
@@ -2219,7 +2274,7 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
  </section>
  <section class="dk-sec dk-self">
   <div class="dk-w dk-duas">
-   <div class="dk-txt"><img class="dk-orn buque" src="assets/dk-lavanda-buque.webp?v=2" alt="" loading="lazy" width="91" height="103"><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg>
+   <div class="dk-txt"><img class="dk-orn buque" src="assets/dk-lavanda-pincelada.webp?v=1" alt="" loading="lazy" width="925" height="541"><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg>
     <h2 class="torn">Self-spa por todo o lugar</h2>
     <p class="lede">De trilhas margeando os riachos aos equipamentos de spa dos lofts. O Kaá Ipira tem itens de spa por todo lugar.</p>
     <div class="dk-chips ext">
