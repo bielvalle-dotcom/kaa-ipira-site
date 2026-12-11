@@ -1293,3 +1293,10 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
   /* texto e taipa um pouco mais para baixo, com o mesmo respiro em cima e embaixo */
   html body .lofts-pg .lp-texto { margin-top: 34px !important; }
 }
+
+/* ===== Matoterapia, Gonçalves e Perguntas · desktop · mesmo fundo manchado dos Lofts-spa ===== */
+@media (min-width: 761px) {
+  html body:has(main .hero-p) { background-color: #f3f0e0 !important; background-image: linear-gradient(#f3f0e0 0, rgba(243,240,224,0) 220px, rgba(243,240,224,0) calc(100% - 220px), #f3f0e0 100%), url("lofts-fundo-d.webp?v=2") !important; background-size: 100% calc(100vw * 1.7469) !important; background-position: center top !important; background-repeat: repeat-y !important; }
+  html body:has(main .hero-p) main, html body:has(main .hero-p) main section, html body:has(main .hero-p) main .mato-pg { background: transparent !important; }
+  html body:has(main .hero-p) main .mancha { display: none !important; }
+}

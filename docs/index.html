@@ -1983,6 +1983,15 @@ html body main #detalhes .poema-ilus.rv { transform: none !important; opacity: 1
 #f-disp ul { gap: 10px; }
 .reservar .grid > .duvidas-fora { grid-column: 1 / -1; justify-self: center; position: relative; z-index: 3; margin: 24px auto 0; padding-top: 0; border-top: 0; }
 </style>
+<style>
+/* início da página no computador: mesmo fundo manchado da página dos Lofts-spa */
+@media (min-width: 701px) {
+  html body { background: #f5f0df url("assets/lofts-fundo-d.webp?v=2") center top / 100% auto no-repeat !important; }
+  html body main#topo { background: transparent !important; }
+  html body main#topo .hero.section, html body main#topo .dk, html body main#topo .dk-estilo, html body main#topo .dk-equip { background: transparent !important; }
+  html body main#topo .hero.section > .wash, html body main#topo .hero.section::before { display: none !important; }
+}
+</style>
 </head>
 <body>
 
