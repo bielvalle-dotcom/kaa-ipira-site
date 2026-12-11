@@ -117,6 +117,11 @@ footer { background: var(--moss); color: #F1F3E6; text-align: center; padding: 3
 h1, h2, h3, .card h2, .sum-in h3 { font-size: var(--tt); }
 @media (max-width: 700px) { :root { --tt: calc(3.3vw + 3px); } }
 </style>
+<style>
+/* mesmo fundo manchado dos Lofts-spa, no computador e no celular */
+html body { background-color: #f3f0e0; background-image: linear-gradient(#f3f0e0 0, rgba(243,240,224,0) 220px, rgba(243,240,224,0) calc(100% - 220px), #f3f0e0 100%), url("assets/lofts-fundo-d.webp?v=2"); background-size: 100% calc(100vw * 1.7469); background-position: center top; background-repeat: repeat-y; }
+@media (max-width: 760px) { html body { background-size: 220vw calc(220vw * 1.7469); } }
+</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">

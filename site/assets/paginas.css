@@ -1300,3 +1300,10 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
   html body:has(main .hero-p) main, html body:has(main .hero-p) main section, html body:has(main .hero-p) main .mato-pg { background: transparent !important; }
   html body:has(main .hero-p) main .mancha { display: none !important; }
 }
+
+/* ===== mesmo fundo manchado também no celular (Matoterapia, Gonçalves e Perguntas) ===== */
+@media (max-width: 760px) {
+  html body:has(main .hero-p) { background-color: #f3f0e0 !important; background-image: linear-gradient(#f3f0e0 0, rgba(243,240,224,0) 140px, rgba(243,240,224,0) calc(100% - 140px), #f3f0e0 100%), url("lofts-fundo-d.webp?v=2") !important; background-size: 220vw calc(220vw * 1.7469) !important; background-position: center top !important; background-repeat: repeat-y !important; }
+  html body:has(main .hero-p) main, html body:has(main .hero-p) main section, html body:has(main .hero-p) main .mato-pg { background: transparent !important; }
+  html body:has(main .hero-p) main .mancha { display: none !important; }
+}
