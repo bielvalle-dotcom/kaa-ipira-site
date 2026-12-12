@@ -149,6 +149,7 @@ BASE_HTML = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="assets/tablet.js?v=2"></script>
+<script src="assets/lightbox.js?v=1" defer></script>
 <title>{TITLE}</title>
 {SEO}
 <link rel="icon" href="assets/logo-verde.png">
