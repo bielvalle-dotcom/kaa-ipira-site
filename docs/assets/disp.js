@@ -11,8 +11,8 @@ window.KAA = {
     "2": { nome: "Loft-Spa Kaámomila", slug: "loft-spa-kaamomila", titulo: "Verde sálvia", max: 2,
       texto: "Um painel verde na cabeceira, almofadas em tons de mata e lâmpadas de filamento sob o forro de madeira. Um loft para desacelerar, com tudo o que o self-spa oferece por perto.",
       fotos: [["det-cama-verde.webp","Cama com almofadas verde-sálvia"],["loft-noite.webp","Banheira iluminada à noite"],["det-cadeiras.webp","Poltronas de madeira com flores secas"],["ofuro-madeira.webp","Ofurô de madeira com vista para a mata"]] },
-    "3": { nome: "Loft-Spa Kaápuchinha", slug: "loft-spa-kaapuchinha", titulo: "Tudo à mão", max: 4,
-      texto: "Cama, bancada e poltronas num só ambiente, com tapete de crochê e janelas para o verde. Pensado para ficar à vontade, a dois ou em grupo pequeno.",
+    "3": { nome: "Loft-Spa Kaápuchinha", slug: "loft-spa-kaapuchinha", titulo: "Tudo à mão", max: 2,
+      texto: "Cama, bancada e poltronas num só ambiente, com tapete de crochê e janelas para o verde. Pensado para ficar à vontade, a dois.",
       fotos: [["det-loft-sala.webp","Loft com cama, bancada e poltronas"],["cadeira-pedra.webp","Poltrona e ofurô de escalda-pés diante da pedra"],["sauna-vidro.webp","Sauna de vidro entre pedra e deck"],["det-balanco.webp","Balanço verde na varanda envidraçada"]] }
   },
   BOOKED: {

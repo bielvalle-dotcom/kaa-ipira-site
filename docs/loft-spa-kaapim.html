@@ -43,6 +43,7 @@ img { max-width: 100%; height: auto; display: block; } p { margin: 0; } a { colo
 .nav .btn { padding: 11px 22px; font-size: .8rem; }
 .head { padding: 56px 0 36px; display: grid; justify-items: center; text-align: center; gap: 16px; }
 .eyebrow { font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--olive); }
+@media (min-width: 801px) { html body .eyebrow.eyebrow.eyebrow { font-family: var(--serif); font-size: 1rem; font-weight: 700; letter-spacing: .02em; color: #4d5a26; } }
 h1 { margin: 0; font-family: var(--script); font-weight: 400; color: var(--olive); font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.15; }
 .lede { max-width: 56ch; }
 .lede.ficha { margin-top: 10px; font-weight: 600; color: var(--olive, #6b7a45); }
@@ -175,7 +176,7 @@ html, body { overflow-x: clip; }</style>
 </main>
 <!--RODAPE--><footer><span class="lg">Kaá Ipira Vila Spa · Gonçalves, Minas Gerais</span><nav class="rodape-nav" aria-label="Rodapé"><a href="index.html">Início</a><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a href="lofts.html#calendario">Reservar</a></nav><small class="rodape-leg"><span>Estrada do Sertão do Cantagalo, KM 7 · Gonçalves – MG</span><span>E-mail: <a href="mailto:reservas@kaaipira.com.br">reservas@kaaipira.com.br</a></span></small></footer><!--/RODAPE-->
 
-<script src="assets/disp.js?v=3"></script>
+<script src="assets/disp.js?v=4"></script>
 <script src="assets/menu.js?v=2" defer></script>
 <script>
 (function () {
@@ -211,7 +212,7 @@ html, body { overflow-x: clip; }</style>
     if (r.erro) { box.className = "res err"; box.innerHTML = "<p>" + r.erro + "</p>"; return; }
     var base = info.nome + " de " + K.fmt(A) + " a " + K.fmt(B) + " (" + plural(r.noites, "noite", "noites") + ")";
     if (G > info.max) {
-      box.className = "res no"; box.innerHTML = "<strong>Hóspedes demais para este loft</strong><p>O " + info.nome + " recebe até " + info.max + " hóspedes. Veja o Loft-Spa Kaápuchinha, que recebe até 4.</p>"; return;
+      box.className = "res no"; box.innerHTML = "<strong>Hóspedes demais para este loft</strong><p>O " + info.nome + " recebe até " + info.max + " hóspedes.</p>"; return;
     }
     if (r.ok) {
       msg = "Olá! Gostaria de reservar o " + base + ", para " + plural(G, "hóspede", "hóspedes") + ".";

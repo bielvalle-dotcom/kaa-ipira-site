@@ -25,8 +25,8 @@ SEO = {
           "Loft-spa de paredes de pedra e de terra (taipa de pilão) para 2 hóspedes, com banheira Air Massage e ofurô privativo, na Serra da Mantiqueira, em Gonçalves (MG)."),
     "2": ("Loft-Spa Kaámomila · verde sálvia em Gonçalves, MG | Kaá Ipira",
           "Loft-spa para 2 hóspedes com painel verde na cabeceira e forro de madeira, banheira Air Massage e ofurô privativo, na Serra da Mantiqueira, em Gonçalves (MG)."),
-    "3": ("Loft-Spa Kaápuchinha · para até 4 hóspedes em Gonçalves, MG | Kaá Ipira",
-          "Loft-spa para até 4 hóspedes, com cama, bancada e poltronas num só ambiente, banheira Air Massage e ofurô privativo, na Serra da Mantiqueira, em Gonçalves (MG)."),
+    "3": ("Loft-Spa Kaápuchinha · para 2 hóspedes em Gonçalves, MG | Kaá Ipira",
+          "Loft-spa para 2 hóspedes, com cama, bancada e poltronas num só ambiente, banheira Air Massage e ofurô privativo, na Serra da Mantiqueira, em Gonçalves (MG)."),
 }
 OG = {"1": "og-kaapim.jpg", "2": "og-kaamomila.jpg", "3": "og-kaapuchinha.jpg"}
 
@@ -156,7 +156,7 @@ BASE_HTML = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
-<link rel="stylesheet" href="assets/paginas.css?v=359">
+<link rel="stylesheet" href="assets/paginas.css?v=392">
 <link rel="stylesheet" href="assets/menu.css?v=2">
 </head>
 <body>

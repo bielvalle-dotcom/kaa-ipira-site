@@ -1500,3 +1500,157 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
   /* "Consulte a disponibilidade" numa linha só, dentro da largura do formulário */
   html body .lofts-pg #calendario > .wrap > p { white-space: nowrap !important; text-wrap: nowrap; font-size: min(15px, 2.88vw) !important; letter-spacing: 0 !important; }
 }
+
+/* Matoterapia com o design system da home: coluna de 1020px, texto entre ramos, fotos de borda organica, mosaico, cartao bege, selo e ilustracoes */
+.mato-pg { overflow-x: clip; }
+.mato-pg .k-sec { position: relative; padding: 36px 0; text-align: center; }
+.mato-pg .k-abre { padding-top: 34px; }
+.mato-pg .k-w { width: min(1020px, calc(100% - 40px)); margin: 0 auto; position: relative; }
+.mato-pg .k-duas { display: grid; grid-template-columns: minmax(0, 1fr) 494px; gap: 32px; align-items: center; }
+.mato-pg .k-duas.inv { grid-template-columns: 494px minmax(0, 1fr); }
+.mato-pg .k-txt { display: grid; justify-items: center; align-content: center; gap: 16px; text-align: center; }
+.mato-pg .k-txt h1, .mato-pg .k-txt h2 { margin: 0; text-wrap: balance; }
+.mato-pg .k-txt p { margin: 0; max-width: 46ch; line-height: 1.8; }
+.mato-pg .ph { margin: 0; min-width: 0; min-height: 0; }
+.mato-pg .ph img { display: block; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+.mato-pg .k-alta { height: 640px; }
+.mato-pg .k-card { position: relative; z-index: 2; background: rgba(247,240,218,.94); padding: 20px 22px 24px; text-align: center; }
+.mato-pg .k-card h3 { margin: 0 0 8px; }
+.mato-pg .k-card p { margin: 0; line-height: 1.7; }
+.mato-pg .k-grade { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 34px 22px; align-items: start; }
+.mato-pg .k-rito { display: flex; flex-direction: column; grid-column: span 6; }
+.mato-pg .k-rito:nth-child(2), .mato-pg .k-rito:nth-child(3) { grid-column: span 4; }
+.mato-pg .k-rito .ph { height: 420px; }
+.mato-pg .k-rito .k-card { margin: -34px 22px 0; }
+.mato-pg .k-cena { height: 300px; margin-top: 30px; }
+.mato-pg .k-cam { position: absolute; left: 0; bottom: 0; width: 760px; max-width: 76%; height: auto; pointer-events: none; }
+.mato-pg .k-sentada { position: absolute; right: 0; bottom: -20px; width: 330px; max-width: 46%; height: auto; z-index: 2; }
+.mato-pg .k-bb { position: absolute; height: auto; pointer-events: none; z-index: 3; width: 46px; }
+.mato-pg .k-bb1 { left: 34%; top: 40px; } .mato-pg .k-bb2 { left: 60%; top: 4px; }
+@media (max-width: 700px) {
+  .mato-pg .k-sec { padding: 22px 0; }
+  .mato-pg .k-duas, .mato-pg .k-duas.inv { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .mato-pg .k-txt { gap: 12px; }
+  .mato-pg .k-alta { height: auto; aspect-ratio: 4 / 5; }
+  .mato-pg .k-fecho .k-alta { order: 2; }
+  .mato-pg .k-grade { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .mato-pg .k-rito, .mato-pg .k-rito:nth-child(2), .mato-pg .k-rito:nth-child(3) { grid-column: auto; }
+  .mato-pg .k-rito .ph { height: 74vw; }
+  .mato-pg .k-rito .k-card { margin: -28px 12px 0; padding: 16px 14px 20px; }
+  .mato-pg .k-cena { height: 44vw; margin-top: 22px; }
+  .mato-pg .k-cam { left: -20px; width: 82%; max-width: none; }
+  .mato-pg .k-sentada { right: -14px; width: 48%; max-width: none; bottom: -8px; }
+  .mato-pg .k-bb { width: 24px; } .mato-pg .k-bb1 { top: 4px; left: 30%; } .mato-pg .k-bb2 { top: -10px; }
+}
+/* Abertura: titulo centralizado em cima; texto numa metade e jardim na outra, tambem no celular */
+.mato-pg .k-metades { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px 32px; align-items: center; }
+.mato-pg .k-metades h1 { grid-column: 1 / -1; margin: 0; text-align: center; }
+.mato-pg .k-ritos { padding-top: 36px; }
+@media (max-width: 700px) {
+  .mato-pg .k-ritos { padding-top: 22px; }
+}
+/* Chamada no estilo "Localizacao" de Goncalves e frase no tamanho dos titulos, de ponta a ponta */
+.mato-pg .k-metades h1.eyebrow { grid-column: 1 / -1; font-family: var(--serif); font-size: .72rem; line-height: 1.8; letter-spacing: .24em; text-transform: uppercase; color: var(--olive); }
+.mato-pg .k-metades .k-frase { grid-column: 1 / -1; margin: -12px 0 0; text-align: center; text-wrap: balance; }
+@media (max-width: 700px) {
+  .mato-pg .k-metades .k-frase { margin-top: -10px; }
+}
+/* Os dois textos juntos numa metade, aquarela do casal na outra; no celular, textos em cima e aquarela embaixo */
+.mato-pg .k-metades .k-txt h2.k-segundo { margin: 22px 0 0; }
+@media (max-width: 700px) {
+  .mato-pg .k-metades { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+}
+/* Casal com mancha clara atras; no computador a aquarela comeca e termina junto com os textos */
+.mato-pg .k-casal { position: relative; isolation: isolate; margin: 0; align-self: stretch; min-height: 0; }
+.mato-pg .k-casal::before { content: ""; position: absolute; z-index: -1; pointer-events: none; inset: -7% -6%; border-radius: 48% 52% 46% 54% / 52% 46% 54% 48%; background: radial-gradient(closest-side, rgba(255,254,249,.98) 0, rgba(255,253,245,.92) 55%, rgba(255,252,242,.5) 80%, rgba(255,252,242,0) 100%); }
+.mato-pg .k-aq { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 4%); mask-image: linear-gradient(to bottom, transparent 0, #000 4%); }
+@media (max-width: 700px) {
+  .mato-pg .k-casal { width: 74%; max-width: 280px; justify-self: center; }
+  .mato-pg .k-casal .k-aq { position: relative; height: auto; }
+}
+
+/* Perguntas frequentes: chamada e WhatsApp abaixo da lista */
+.faq-fim { display: grid; justify-items: center; gap: 16px; margin-top: 40px; text-align: center; }
+
+/* Matoterapia no computador: os textos mais perto da aquarela do casal */
+@media (min-width: 1000px) {
+  .mato-pg .k-metades .k-txt { position: relative; z-index: 1; left: 18%; }
+}
+
+/* ===== Gonçalves - MG: texto ao lado da ilustração com o mapa, e seis experiências em formato de revista ===== */
+.gv-abre .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto; grid-template-areas: "tit lado" "corpo lado"; gap: 18px 44px; align-items: start; justify-items: stretch; text-align: center; max-width: 1100px; }
+.gv-txt { grid-area: tit; display: grid; gap: 12px; }
+.gv-txt h1 { text-wrap: balance; }
+.gv-corpo { grid-area: corpo; display: grid; gap: 14px; align-content: start; max-width: 52ch; justify-self: center; }
+.gv-lado { grid-area: lado; align-self: stretch; display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.gv-ilus { display: block; width: min(100%, 280px); height: auto; margin: 0 auto; }
+.gv-lado .mapa-w { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; min-height: 0; }
+.gv-lado .mapa { flex: 1; }
+.gv-mapa-btn { flex: none; font-size: .7rem; padding: 8px 18px; }
+.gv-lado .mapa { display: flex; flex-direction: column; width: min(100%, 440px); min-height: 250px; padding: 10px; }
+.gv-lado .mapa-in { flex: 1; aspect-ratio: auto; min-height: 0; }
+.gv-lado .mapa .mapa-in iframe { position: absolute; height: calc(var(--h, 396px) + 190px); }
+@media (min-width: 801px) {
+  /* a coluna da direita acompanha a altura do texto, sem esticar as linhas do texto */
+  .gv-lado { contain: size; }
+  /* texto um pouco maior e alinhado nas duas bordas, na largura do titulo */
+  .gv-abre .gv-corpo p { font-size: 1.08rem; line-height: 2.15; text-align: justify; text-align-last: center; hyphens: manual; }
+  .gv-corpo { max-width: 100%; }
+}
+.gv-intro { display: grid; justify-items: center; gap: 14px; max-width: 62ch; margin: 0 auto 72px; text-align: center; }
+.gv-intro h2 { margin: 0; text-wrap: balance; }
+.gv-grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+.gv-card { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; text-align: left; scroll-margin-top: 110px; container-type: inline-size; background: rgba(253,251,244,.9); border-radius: 4px; padding: 30px 28px; box-shadow: 0 14px 30px rgba(60,70,40,.11); }
+.gv-foto { width: 100%; margin: 0 0 8px; }
+.gv-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.gv-f-gastronomia img { object-position: 50% 70%; }
+.gv-f-sabores img { object-position: 90% 50%; }
+.gv-card > .eyebrow { font-size: .92rem; letter-spacing: .18em; }
+@media (max-width: 800px) { .gv-card > .eyebrow { letter-spacing: .1em; } }
+.gv-card h3 { align-self: stretch; margin: 0; text-align: center; font-size: min(1.6rem, 4.85cqi); white-space: nowrap; }
+@media (min-width: 1000px) {
+  /* computador: tres experiencias por linha; titulo e frase podem quebrar em duas linhas */
+  .gv-fazer .gv-grade, .gv-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .gv-grade .gv-card { padding: 22px 20px 26px; }
+  .gv-grade .gv-card > .eyebrow { letter-spacing: .02em; }
+  .gv-grade .gv-card h3 { display: grid; align-content: center; min-height: 2.5em; font-size: 1.35rem; line-height: 1.25; white-space: normal; text-wrap: balance; }
+  .gv-grade .gv-card .gv-fim { font-size: 1.35rem; }
+}
+.gv-card p { margin: 0; font-size: .98rem; line-height: 1.85; }
+.gv-card .gv-fim { align-self: stretch; margin-top: auto; padding-top: 6px; text-align: center; text-wrap: balance; font-family: var(--script); font-style: normal; color: var(--olive); font-size: min(1.6rem, 4.85cqi); line-height: 1.45; }
+@media (max-width: 800px) {
+  .gv-abre .wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tit" "lado" "corpo"; grid-template-rows: none; }
+  .gv-ilus { max-width: 420px; }
+  .gv-lado .mapa { min-height: 300px; height: 300px; }
+  .gv-grade { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .gv-card { padding: 22px 16px; }
+}
+
+/* Gonçalves: fundo bege claro na abertura, sumindo suave para o fundo manchado */
+html body:has(main .hero-p) main section.hero-p.gv-abre { background: linear-gradient(to bottom, #F3F0E0 0, #F3F0E0 calc(100% - 90px), rgba(243,240,224,0) 100%) !important; padding-bottom: 56px; }
+
+/* Gonçalves no computador: a abertura fica toda bege e o verde começa, suave, no título "O que fazer em Gonçalves" */
+@media (min-width: 801px) {
+  html body:has(main .hero-p) main section.hero-p.gv-abre { background: #F3F0E0 !important; }
+  html body:has(main .hero-p) main section.sec.gv-fazer { background: radial-gradient(60% 260px at 14% 250px, rgba(206,213,170,.75), rgba(206,213,170,0) 100%), radial-gradient(55% 240px at 86% 330px, rgba(232,224,170,.75), rgba(232,224,170,0) 100%), linear-gradient(to bottom, #F3F0E0 0, #E7E8CA 90px, #DCE0B9 220px, rgba(222,225,188,.55) 520px, rgba(243,240,224,0) 860px) !important; }
+}
+/* Gonçalves no computador: a segunda sessão começa mais alto e os boxes ficam perto do texto */
+@media (min-width: 801px) {
+  html body:has(main .hero-p) main section.hero-p.gv-abre { padding-bottom: 16px !important; }
+  html body:has(main .hero-p) main section.sec.gv-fazer { padding-top: 14px !important; }
+  .gv-fazer .gv-intro { margin-bottom: 32px; }
+}
+/* Gonçalves no computador: eyebrows com mais destaque */
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main .gv-txt .eyebrow, html body:has(main .gv-abre) main .gv-intro .eyebrow { font-size: 1rem !important; font-weight: 700 !important; color: #4d5a26 !important; }
+  html body:has(main .gv-abre) main .gv-card > .eyebrow { font-size: 1rem !important; font-weight: 700 !important; color: #4d5a26 !important; white-space: nowrap; }
+}
+/* Computador, todas as páginas: eyebrows com a mesma fonte dos que abrem os boxes de Gonçalves */
+@media (min-width: 801px) {
+  html body .eyebrow.eyebrow.eyebrow, html body .mato-pg .k-metades h1.eyebrow.eyebrow { font-family: var(--serif) !important; font-size: 1rem !important; font-weight: 700 !important; letter-spacing: .02em !important; text-transform: uppercase !important; color: #4d5a26 !important; }
+}
+/* Matoterapia no computador: abertura toda bege, verde suave a partir do fim do texto (como em Gonçalves) */
+@media (min-width: 801px) {
+  html body:has(main .mato-pg) main .mato-pg section.hero-p.k-abre { background: #F3F0E0 !important; }
+  html body:has(main .mato-pg) main .mato-pg section.k-sec.k-ritos { background: radial-gradient(60% 260px at 14% 250px, rgba(206,213,170,.75), rgba(206,213,170,0) 100%), radial-gradient(55% 240px at 86% 330px, rgba(232,224,170,.75), rgba(232,224,170,0) 100%), linear-gradient(to bottom, #F3F0E0 0, #E7E8CA 90px, #DCE0B9 220px, rgba(222,225,188,.55) 520px, rgba(243,240,224,0) 860px) !important; }
+}
