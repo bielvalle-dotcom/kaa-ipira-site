@@ -1586,7 +1586,6 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
 .gv-ilus { display: block; width: min(100%, 280px); height: auto; margin: 0 auto; }
 .gv-lado .mapa-w { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; min-height: 0; }
 .gv-lado .mapa { flex: 1; }
-.gv-mapa-btn { flex: none; font-size: .7rem; padding: 8px 18px; }
 .gv-lado .mapa { display: flex; flex-direction: column; width: min(100%, 440px); min-height: 250px; padding: 10px; }
 .gv-lado .mapa-in { flex: 1; aspect-ratio: auto; min-height: 0; }
 .gv-lado .mapa .mapa-in iframe { position: absolute; height: calc(var(--h, 396px) + 190px); }
@@ -1594,7 +1593,7 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
   /* a coluna da direita acompanha a altura do texto, sem esticar as linhas do texto */
   .gv-lado { contain: size; }
   /* texto um pouco maior e alinhado nas duas bordas, na largura do titulo */
-  .gv-abre .gv-corpo p { font-size: 1.08rem; line-height: 2.15; text-align: justify; text-align-last: center; hyphens: manual; }
+  .gv-abre .gv-corpo p { font-size: 1.22rem; line-height: 2.5; text-align: justify; text-align-last: center; hyphens: manual; }
   .gv-corpo { max-width: 100%; }
 }
 .gv-intro { display: grid; justify-items: center; gap: 14px; max-width: 62ch; margin: 0 auto 72px; text-align: center; }
@@ -1654,3 +1653,273 @@ html body:has(main .hero-p) main section.hero-p.gv-abre { background: linear-gra
   html body:has(main .mato-pg) main .mato-pg section.hero-p.k-abre { background: #F3F0E0 !important; }
   html body:has(main .mato-pg) main .mato-pg section.k-sec.k-ritos { background: radial-gradient(60% 260px at 14% 250px, rgba(206,213,170,.75), rgba(206,213,170,0) 100%), radial-gradient(55% 240px at 86% 330px, rgba(232,224,170,.75), rgba(232,224,170,0) 100%), linear-gradient(to bottom, #F3F0E0 0, #E7E8CA 90px, #DCE0B9 220px, rgba(222,225,188,.55) 520px, rgba(243,240,224,0) 860px) !important; }
 }
+/* Gonçalves no celular: logo acima do texto, mapa depois dele */
+@media (max-width: 800px) {
+  .gv-abre .wrap { grid-template-areas: "tit" "logo" "frase" "corpo" "mapa"; }
+  .gv-abre .gv-lado { display: contents; }
+  .gv-abre .gv-ilus { grid-area: logo; justify-self: center; }
+  .gv-abre .gv-txt { display: contents; }
+  .gv-abre .gv-txt > .eyebrow { grid-area: tit; }
+  .gv-abre .gv-frase { grid-area: frase; margin: 0; text-align: center; }
+  .gv-abre .gv-frase > span { display: block; white-space: nowrap; }
+  .gv-abre .gv-so-pc { display: none; }
+  .gv-abre .mapa-w { grid-area: mapa; }
+}
+/* Gonçalves: texto de abertura alinhado nas duas bordas e legenda abaixo do mapa */
+.gv-abre .gv-corpo p { text-align: justify; text-align-last: center; }
+.gv-legenda { flex: none; margin: 0; max-width: 100%; font-size: min(.8rem, 3.15vw); line-height: 1.5; letter-spacing: 0; text-align: center; white-space: nowrap; }
+/* Gonçalves: textos alinhados nas duas bordas (introdução na largura dos boxes) */
+.gv-fazer .gv-intro { max-width: none; justify-items: stretch; }
+.gv-fazer .gv-intro p, .gv-fazer .gv-card p { width: 100%; max-width: none; text-align: justify; text-align-last: center; hyphens: manual; }
+@media (max-width: 800px) { .gv-fazer .gv-grade .gv-card h3 { font-size: 1.35rem; line-height: 1.25; white-space: normal; text-wrap: balance; } }
+/* Gonçalves, boxes: texto corrido sem buracos (palavras compridas se dividem no fim da linha) */
+.gv-fazer .gv-grade .gv-card p { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 5 2 3; letter-spacing: 0; word-spacing: -.02em; text-wrap: pretty; }
+@media (min-width: 1000px) { .gv-fazer .gv-grade .gv-card { padding-left: 18px; padding-right: 18px; } .gv-fazer .gv-grade .gv-card p { font-size: .95rem; } }
+/* Gonçalves: ramo acima de "O que fazer", mesmo respiro nas duas versões e boxes perto do texto */
+.gv-vine { display: block; justify-self: center; color: var(--olive); }
+html body:has(main .hero-p) main section.hero-p.gv-abre { padding-bottom: 40px !important; }
+html body:has(main .hero-p) main section.sec.gv-fazer { padding-top: 12px !important; }
+.gv-fazer .gv-intro { margin-bottom: 32px; }
+
+/* Gonçalves: design do Canva, primeira sessão */
+.gv-frase > .gv-vine { margin: 14px auto 0; }
+.gv-abre .gv-corpo { position: relative; }
+.gv-borboleta { position: absolute; top: calc(100% + 14px); left: 50%; width: 70px; height: auto; transform: translateX(-50%); }
+.gv-abre .gv-lado .mapa { padding: 14px 16px; background: #B5DCBB; border-radius: 2px; }
+.gv-ilus { width: min(100%, 300px); }
+.gv-fazer .gv-intro { justify-items: center; gap: 4px; }
+.gv-fazer .gv-intro p { max-width: 570px; text-align: center; text-align-last: auto; }
+html body:has(main .gv-abre) main .gv-txt .eyebrow.eyebrow.eyebrow { font-weight: 400 !important; font-size: .95rem !important; }
+html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { background: radial-gradient(45% 260px at 24% 40px, rgba(226,232,180,.55), rgba(226,232,180,0) 100%), linear-gradient(to bottom, #F6EFBF 0, #FAF1C6 120px, #FEF4E2 70%, #FEF6EA 100%) !important; padding-bottom: 110px !important; }
+html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { background: radial-gradient(38% 420px at 0% 560px, rgba(216,226,170,.6), rgba(216,226,170,0) 100%), radial-gradient(38% 420px at 100% 700px, rgba(248,236,168,.55), rgba(248,236,168,0) 100%), linear-gradient(to bottom, #FEF6EA 0, #FEF6EA 100%) !important; }
+@media (max-width: 800px) {
+  .gv-ilus { width: min(100%, 420px); }
+  .gv-frase > .gv-vine { width: 190px; }
+}
+@media (max-width: 800px) {
+  .gv-abre .gv-corpo { margin-bottom: 76px; }
+  .gv-borboleta { top: calc(100% + 8px); width: 60px; }
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { padding-bottom: 36px !important; }
+}
+
+/* Gonçalves, segunda sessão: título e texto soltos no fundo; papel com flores e quadro (artes do Canva) embaixo */
+html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { overflow: hidden; padding: 0 !important; background: #FEF4E8 url(gv-fundo.jpg) no-repeat center top !important; }
+.gv-mold { container-type: inline-size; position: relative; width: min(1440px, 100%); margin: 0 auto; }
+.gv-mold > * { --u: calc(100cqi / 956); }
+.gv-bf { position: absolute; z-index: 2; height: auto; }
+.gv-papel img { display: block; height: auto; }
+.gv-mold .gv-intro .gv-vine { order: -1; }
+.gv-mold .gv-intro { display: flex; flex-direction: column; align-items: center; gap: 0; margin: 0; text-align: center; }
+.gv-mold .gv-intro h2 { color: #525c2a; line-height: 1.25; }
+.gv-mold .gv-intro p { width: 100%; max-width: none; margin: 0; color: #33231a; text-align: center; text-align-last: auto; }
+.gv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.gv-quadro { position: relative; z-index: 1; }
+.gv-quadro-arte { display: none; }
+.gv-box-arte { display: block; width: 100%; height: auto; }
+.gv-linhas > span { display: block; white-space: nowrap; }
+.gv-mold .gv-grade { margin: 0; }
+.gv-mold .gv-grade .gv-card, .gv-mold .gv-grade .gv-card:nth-child(n) { padding: 0; gap: 0; background: none; border-radius: 0; box-shadow: none; }
+@media (min-width: 801px) {
+  .gv-mold { aspect-ratio: 956 / 1095; }
+  .gv-bf.b1 { left: calc(156 * var(--u)); top: calc(160 * var(--u)); width: calc(47 * var(--u)); }
+  .gv-bf.b2 { left: calc(683 * var(--u)); top: calc(172 * var(--u)); width: calc(44 * var(--u)); }
+  .gv-bf.b3 { left: calc(734 * var(--u)); top: calc(218 * var(--u)); width: calc(61 * var(--u)); }
+  .gv-mold .gv-intro { position: absolute; z-index: 2; left: 50%; top: calc(22 * var(--u)); width: calc(520 * var(--u)); transform: translateX(-50%); }
+  .gv-mold .gv-intro h2 { margin: 0 0 calc(17 * var(--u)); font-size: calc(22.3 * var(--u)) !important; }
+  .gv-mold .gv-intro .gv-vine { width: calc(136 * var(--u)); height: calc(20 * var(--u)); margin: 0 0 calc(7 * var(--u)); }
+  .gv-mold .gv-intro p { font-size: calc(13.2 * var(--u)) !important; line-height: 1.56; letter-spacing: 0; }
+  .gv-papel { display: none; }
+  .gv-quadro { position: absolute; left: calc(194 * var(--u)); top: calc(287 * var(--u)); width: calc(630 * var(--u)); }
+  .gv-quadro-arte { display: block; width: 100%; height: auto; }
+  .gv-mold .gv-grade { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); padding: 0; }
+  .gv-box-arte { display: none; }
+  html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { background-size: 100% auto !important; background-position: center top min(512px, 35.6vw) !important; }
+}
+@media (max-width: 800px) {
+  html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { background-size: 100% 1500px !important; background-position: center 0 !important; }
+  .gv-bf { width: 32px; }
+  .gv-bf.b1 { left: 3%; top: 2px; }
+  .gv-bf.b2 { right: 3%; top: 8px; }
+  .gv-bf.b3 { display: none; }
+  .gv-mold .gv-intro { padding: 30px 20px 0; }
+  .gv-mold .gv-intro .gv-vine { width: 190px; margin: 0 0 4px; }
+  .gv-mold .gv-intro p { font-size: 1rem; line-height: 1.55; }
+  .gv-papel { height: 158px; margin-top: 8px; overflow: hidden; }
+  .gv-papel img { width: 140%; max-width: none; margin-left: 0; }
+  .gv-quadro { margin: -14px 6px 24px; background: #f5c2a5; background-clip: padding-box; border-style: solid; border-color: transparent; border-width: 16px 14px 18px 22px; border-image: url(gv-moldura-cel.webp) 88 72 86 190 / 16px 14px 18px 22px round; }
+  .gv-mold .gv-grade { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 6px 2px; }
+}
+@media (max-width: 800px) { .gv-mold .gv-intro h2 { margin-bottom: 14px; } .gv-mold .gv-papel { margin-top: 16px; } }
+
+/* Gonçalves no celular: a mulher da aquarela ao lado do texto inicial; o mapa desce para depois da abertura das atrações */
+.gv-mulher { display: none; }
+@media (max-width: 800px) {
+  .gv-foto-pc { display: none; }
+  .gv-abre .gv-corpo { display: flow-root; }
+  .gv-abre .gv-corpo p { margin-bottom: 14px; hyphens: auto; -webkit-hyphens: auto; word-spacing: -.04em; }
+  .gv-mulher { display: block; float: right; width: 46%; height: auto; margin: 2px -8px 6px 10px; mix-blend-mode: multiply; shape-outside: margin-box; }
+  .gv-mold .gv-mapa-cel { display: flex; padding: 0 20px 28px; margin-top: 4px; }
+  .gv-mapa-cel .mapa { padding: 14px 16px; background: #B5DCBB; border-radius: 2px; }
+}
+/* computador: a mulher ocupa o lugar do mapa; o mapa fica no fim da página, depois do quadro */
+@media (min-width: 801px) {
+  .gv-foto-pc { flex: 1; height: 0; min-height: 0; width: min(100%, 400px); align-self: center; object-fit: cover; border-radius: 4px; box-shadow: 0 14px 30px rgba(60, 70, 40, .16); }
+  .gv-mold { aspect-ratio: 956 / 1375; }
+  .gv-mold .gv-mapa-cel { position: absolute; z-index: 2; display: flex; left: 50%; top: calc(1055 * var(--u)); width: calc(350 * var(--u)); height: calc(275 * var(--u)); transform: translateX(-50%); contain: none; }
+  .gv-mapa-cel .mapa { width: 100% !important; min-height: 0; }
+  .gv-mapa-cel .gv-legenda { font-size: calc(9.2 * var(--u)) !important; }
+  }
+/* computador: quadro junto do texto e borboletas invadindo a sessão de cima */
+@media (min-width: 801px) {
+  html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { overflow: visible !important; position: relative; z-index: 2; }
+  .gv-mold { aspect-ratio: 956 / 1280; }
+  .gv-mold .gv-quadro { top: calc(192 * var(--u)); }
+  .gv-mold .gv-mapa-cel { top: calc(960 * var(--u)); }
+  .gv-mold .gv-bf { z-index: 3; }
+  .gv-mold .gv-bf.b1 { top: calc(-38 * var(--u)); }
+  .gv-mold .gv-bf.b2 { top: calc(-50 * var(--u)); }
+  .gv-mold .gv-bf.b3 { top: calc(-10 * var(--u)); }
+}
+/* computador: a mulher da aquarela sentada no ramo de "O que fazer em Gonçalves" */
+.gv-senta { display: none; }
+@media (min-width: 801px) {
+  .gv-mold .gv-intro .gv-senta { display: block; position: absolute; left: 50%; bottom: calc(100% - 9 * var(--u)); width: calc(128 * var(--u)); height: auto; transform: translateX(-50%); mix-blend-mode: multiply; pointer-events: none; }
+}
+/* computador: sem o título de cima; logo alinhado sobre o texto e foto grande de Gonçalves ao lado */
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main .gv-abre .wrap { grid-template-columns: minmax(0, 440px) minmax(0, 1fr); grid-template-rows: auto auto; grid-template-areas: "logo foto" "corpo foto"; gap: 22px 52px; }
+  .gv-abre .gv-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .gv-abre .gv-lado { display: contents; }
+  .gv-abre .gv-lado .gv-ilus { grid-area: logo; width: 100%; max-width: none; justify-self: stretch; }
+  .gv-abre .gv-corpo { grid-area: corpo; width: 100%; max-width: none; justify-self: stretch; }
+  .gv-abre .gv-lado .gv-foto-pc { grid-area: foto; display: block; align-self: stretch; justify-self: stretch; width: 100%; height: 0; min-height: 100%; max-width: none; object-fit: cover; object-position: 68% 50%; }
+}
+@media (min-width: 801px) { html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { padding-bottom: 170px !important; } }
+
+/* computador, design novo do Canva (2026-12-15): fundo aquarelado de montanhas, foto menor, texto de Gonçalves à esquerda, mulher ao lado, mapa com a frase em cima */
+.gv-bf.b4 { display: none; }
+@media (min-width: 801px) {
+  html body:has(main .hero-p) main { --k0: calc(min(100vw, 1440px) / 1440); background: #F3F0E0 url(gv-fundo-aquarela6.jpg) no-repeat !important; background-size: min(100%, 1440px) auto !important; background-position: center calc(-90 * var(--k0)) !important; }
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { background: none !important; box-sizing: border-box; height: calc(690 * var(--k0)); padding: calc(50 * var(--k0)) 0 0 !important; }
+  html body:has(main .gv-abre) main .gv-abre .wrap { max-width: none; width: calc(922 * var(--k0)); margin: 0 0 0 calc(50% - 510 * var(--k0)); padding: 0; grid-template-columns: calc(440 * var(--k0)) calc(430 * var(--k0)); gap: calc(43 * var(--k0)) calc(52 * var(--k0)); }
+  .gv-abre .gv-lado .gv-foto-pc { align-self: start; height: calc(627 * var(--k0)); min-height: 0; object-position: 55% 50%; box-shadow: none; }
+  .gv-abre .gv-borboleta { display: none; }
+  html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { background: none !important; }
+  .gv-mold { aspect-ratio: 1440 / 2440; }
+  .gv-mold > * { --k: calc(100cqi / 1440); }
+  .gv-mold .gv-intro { display: contents; }
+  .gv-mold .gv-intro h2 { position: absolute; z-index: 2; left: calc(227 * var(--k)); top: calc(119 * var(--k)); margin: 0; font-size: calc(33.6 * var(--k)) !important; white-space: nowrap; }
+  .gv-mold .gv-intro .gv-vine { position: absolute; z-index: 2; left: calc(304 * var(--k)); top: calc(77 * var(--k)); width: calc(214 * var(--k)); height: calc(34 * var(--k)); margin: 0; }
+  .gv-mold .gv-intro p { position: absolute; z-index: 2; left: calc(227 * var(--k)); top: calc(173 * var(--k)); width: calc(446 * var(--k)); font-size: calc(21.4 * var(--k)) !important; line-height: 1.56; text-align: left; text-align-last: auto; }
+  .gv-mold .gv-intro .gv-senta { left: calc(761 * var(--k)); top: calc(173 * var(--k)); bottom: auto; width: calc(399 * var(--k)); transform: none; z-index: 2; }
+  .gv-mold .gv-quadro { left: calc(172 * var(--k)); top: calc(537 * var(--k)); width: calc(1124 * var(--k)); }
+  .gv-mold .gv-bf.b1 { left: calc(926 * var(--k)); top: calc(14 * var(--k)); width: calc(70 * var(--k)); }
+  .gv-mold .gv-bf.b2 { left: calc(637 * var(--k)); top: calc(77 * var(--k)); width: calc(71 * var(--k)); }
+  .gv-mold .gv-bf.b3 { left: calc(1120 * var(--k)); top: calc(253 * var(--k)); width: calc(66 * var(--k)); }
+  .gv-bf.b4 { display: block; left: calc(747 * var(--k)); top: calc(402 * var(--k)); width: calc(91 * var(--k)); }
+  .gv-mold .gv-mapa-cel { left: calc(507 * var(--k)); top: calc(1905 * var(--k)); width: calc(480 * var(--k)); height: calc(505 * var(--k)); transform: none; }
+  .gv-mapa-cel .mapa-w { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: calc(14 * var(--k)); width: 100%; height: 100%; }
+  .gv-mapa-cel .mapa { flex: 1; min-height: 0; }
+  .gv-mapa-cel .gv-legenda { font-size: calc(31 * var(--k)) !important; line-height: 1.3; margin: 0; text-align: center; }
+}
+@media (min-width: 801px) { html body:has(main .gv-abre) main .gv-abre .gv-corpo p { font-size: calc(20.12 * var(--k0)); line-height: 1.74; text-align: justify; text-align-last: auto; } }
+@media (min-width: 801px) { .gv-mapa-cel .gv-legenda { white-space: normal !important; width: 100%; max-width: 100%; text-wrap: balance; } .gv-mapa-cel .mapa-w { min-width: 0; } }
+
+/* computador, design atualizado (2026-12-15): novas posições, fundo com artes do rodapé */
+.gv-pc-so, .gv-guia { display: none; }
+@media (min-width: 801px) {
+  .gv-pc-so { display: inline; }
+  .gv-mold .gv-intro .gv-vine { left: calc(304 * var(--k)); top: calc(47 * var(--k)); width: calc(214 * var(--k)); height: calc(35 * var(--k)); }
+  .gv-mold .gv-intro h2 { left: calc(227 * var(--k)); top: calc(89 * var(--k)); }
+  .gv-mold .gv-intro p { left: calc(210 * var(--k)); top: calc(143 * var(--k)); width: calc(480 * var(--k)); text-align: justify; text-align-last: auto; }
+  .gv-mold .gv-intro .gv-senta { left: calc(700 * var(--k)); top: calc(101 * var(--k)); width: calc(429 * var(--k)); transform: rotate(2deg); }
+  .gv-mold .gv-quadro { left: calc(137 * var(--k)); top: calc(500 * var(--k)); width: calc(1168 * var(--k)); }
+  .gv-mold .gv-bf.b1 { left: calc(490 * var(--k)); top: calc(-15 * var(--k)); width: calc(70 * var(--k)); }
+  .gv-mold .gv-bf.b2 { left: calc(560 * var(--k)); top: calc(318 * var(--k)); width: calc(71 * var(--k)); }
+  .gv-mold .gv-bf.b3 { left: calc(1152 * var(--k)); top: calc(420 * var(--k)); width: calc(99 * var(--k)); }
+  .gv-bf.b4 { left: calc(241 * var(--k)); top: calc(397 * var(--k)); width: calc(91 * var(--k)); }
+  .gv-mold .gv-mapa-cel { left: calc(149 * var(--k)); top: calc(1968 * var(--k)); width: calc(421 * var(--k)); height: calc(377 * var(--k)); }
+  .gv-mapa-cel .mapa-w { gap: calc(16 * var(--k)); }
+  .gv-mapa-cel .gv-legenda { font-size: calc(21 * var(--k)) !important; line-height: 1.4; }
+  .gv-mold .gv-guia { display: block; position: absolute; z-index: 2; left: calc(761 * var(--k)); top: calc(1968 * var(--k)); width: calc(415 * var(--k)); margin: 0; text-align: center; font-family: "Playfair Display", serif; font-style: italic; font-size: calc(21 * var(--k)); line-height: 1.4; color: #232b1e; text-wrap: balance; }
+}
+/* celular: abertura de Gonçalves mais baixa */
+@media (max-width: 800px) {
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { padding-top: 40px !important; padding-bottom: 22px !important; }
+  html body:has(main .gv-abre) main .gv-abre .gv-corpo { margin-bottom: 40px; }
+  .gv-abre .gv-borboleta { top: calc(100% + 2px); width: 50px; }
+}
+/* abertura de Gonçalves: fundo manchado (o mesmo dos Lofts), esmaecendo embaixo */
+html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { position: relative; isolation: isolate; background: none !important; }
+html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: url("lofts-fundo-d.webp?v=2") center top / 100% auto no-repeat; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 140px), transparent 100%); mask-image: linear-gradient(to bottom, #000 calc(100% - 140px), transparent 100%); }
+@media (max-width: 800px) {
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { background: linear-gradient(to bottom, #F3F0E0 0, #FEF6EA 100%) !important; }
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre::before { background-size: 250% auto; }
+}
+/* computador: abertura de Gonçalves menor, texto junto do logo e tudo centralizado */
+@media (min-width: 801px) {
+  html body:has(main .hero-p) main { background-position: center calc(-220 * var(--k0)) !important; }
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { height: calc(560 * var(--k0)); padding-top: calc(34 * var(--k0)) !important; }
+  html body:has(main .gv-abre) main .gv-abre .wrap { width: calc(736 * var(--k0)); margin: 0 auto; grid-template-columns: calc(380 * var(--k0)) calc(320 * var(--k0)); gap: calc(8 * var(--k0)) calc(36 * var(--k0)); }
+  .gv-abre .gv-lado .gv-foto-pc { height: calc(500 * var(--k0)); }
+  html body:has(main .gv-abre) main .gv-abre .gv-corpo p { font-size: calc(16.6 * var(--k0)); line-height: 1.72; }
+}
+@media (min-width: 801px) { .gv-mold .gv-bf.b1 { left: calc(560 * var(--k)); top: calc(30 * var(--k)); } }
+/* computador: título, vinha e texto de "O que fazer" num bloco só, centralizados e o texto justificado */
+@media (min-width: 801px) {
+  .gv-mold .gv-intro h2 { left: calc(210 * var(--k)); width: calc(480 * var(--k)); text-align: center; }
+  .gv-mold .gv-intro .gv-vine { left: calc(343 * var(--k)); }
+  .gv-mold .gv-intro p.gv-linhas { text-align: justify; text-align-last: left; }
+  .gv-mold .gv-intro p.gv-linhas > span { display: inline; white-space: normal; }
+  .gv-mold .gv-intro p.gv-linhas > span + span::before { content: " "; }
+}
+@media (min-width: 801px) {
+  .gv-mold .gv-intro h2 { left: calc(351 * var(--k)); width: calc(400 * var(--k)); }
+  .gv-mold .gv-intro .gv-vine { left: calc(444 * var(--k)); }
+  .gv-mold .gv-intro p.gv-linhas { left: calc(351 * var(--k)); width: calc(400 * var(--k)); font-size: calc(19 * var(--k)) !important; }
+}
+@media (min-width: 801px) { .gv-mold .gv-bf.b1 { left: calc(690 * var(--k)); top: calc(20 * var(--k)); } }
+/* mobile: sem a moldura de baixo nem a arte solta */
+.gv-arte-mapa { display: none; }
+/* computador: moldura de pergaminho atrás do mapa, do texto e das artes, alinhada com a moldura grande de cima */
+@media (min-width: 801px) {
+  .gv-mold::before { content: ""; position: absolute; z-index: 0; left: calc(137 * 100cqi / 1440); width: calc(1168 * 100cqi / 1440); top: calc(1905 * 100cqi / 1440); height: calc(475 * 100cqi / 1440); background: url("gv-moldura-base2.webp") center / 100% 100% no-repeat; pointer-events: none; }
+  .gv-mold .gv-arte-mapa { display: block; position: absolute; z-index: 2; left: calc(540 * var(--k)); top: calc(2000 * var(--k)); width: calc(680 * var(--k)); height: auto; pointer-events: none; }
+  .gv-mold .gv-mapa-cel .gv-legenda, .gv-mold .gv-guia { font-style: italic; }
+}
+/* computador: mapa, textos e artes da última sessão centralizados na moldura */
+@media (min-width: 801px) {
+  .gv-mold .gv-mapa-cel { left: calc(207 * var(--k)); }
+  .gv-mold .gv-guia { left: calc(819 * var(--k)); }
+  .gv-mold .gv-arte-mapa { left: calc(598 * var(--k)); }
+}
+@media (min-width: 801px) { .gv-mold .gv-mapa-cel { left: calc(232 * var(--k)); top: calc(1985 * var(--k)); width: calc(370 * var(--k)); height: calc(330 * var(--k)); } }
+/* computador: textos e artes da última sessão um pouco mais para cima, longe da borda de baixo */
+@media (min-width: 801px) {
+  .gv-mold .gv-mapa-cel { top: calc(1960 * var(--k)); }
+  .gv-mold .gv-guia { top: calc(1946 * var(--k)); }
+  .gv-mold .gv-arte-mapa { top: calc(1978 * var(--k)); }
+}
+@media (min-width: 801px) {
+  .gv-mold .gv-mapa-cel { top: calc(1938 * var(--k)); }
+  .gv-mold .gv-guia { top: calc(1926 * var(--k)); }
+  .gv-mold .gv-arte-mapa { top: calc(1958 * var(--k)); }
+}
+@media (min-width: 801px) {
+  .gv-mold .gv-mapa-cel { top: calc(1950 * var(--k)); }
+  .gv-mold .gv-guia { top: calc(1938 * var(--k)); }
+  .gv-mold .gv-arte-mapa { top: calc(1970 * var(--k)); }
+}
+/* computador: flor separada (um pouco mais alta) e tudo centralizado na moldura */
+@media (min-width: 801px) {
+  .gv-mold .gv-mapa-cel { left: calc(221 * var(--k)); }
+  .gv-mold .gv-guia { left: calc(808 * var(--k)); }
+  .gv-mold .gv-arte-flor { left: calc(587 * var(--k)); top: calc(1943 * var(--k)); width: calc(210 * var(--k)); }
+  .gv-mold .gv-arte-cartas { left: calc(797 * var(--k)); top: calc(1970 * var(--k)); width: calc(470 * var(--k)); }
+}
+/* Perguntas frequentes: mesmo fundo manchado da abertura de Gonçalves, esmaecendo para baixo */
+main:has(.faq) { position: relative; isolation: isolate; }
+main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 760px; z-index: -1; pointer-events: none; background: url("lofts-fundo-d.webp?v=2") center top / 100% auto no-repeat; -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 260px), transparent 100%); mask-image: linear-gradient(to bottom, #000 calc(100% - 260px), transparent 100%); }
+@media (max-width: 800px) { main:has(.faq)::before { background-size: 250% auto; height: 700px; } }
+/* Perguntas frequentes (computador): a mancha amarela das montanhas começa na primeira pergunta */
+@media (min-width: 801px) { html body:has(main .faq) main { background-position: center -690px !important; } }
