@@ -2006,3 +2006,152 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 .faq .ans a { color: var(--rose-d, #BE7A82); text-underline-offset: 3px; }
 .faq-fim p { font-family: var(--script); font-size: 1.3rem; color: var(--olive); }
 .faq ~ .faq-fim, main:has(.faq) .hero-p .lede { text-wrap: balance; }
+
+/* Lofts, computador: a caixa "Um lugar na natureza..." vira a abertura da página, e o jardim com as borboletas vem logo abaixo */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { order: 0; margin: 30px auto 0 !important; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap > .lp-jardim { margin-top: 26px !important; }
+}
+
+/* Lofts, computador: sem caixa; texto em bloco da largura do título; aquarela da casa maior, encostada no jardim; raminho sob "Três Lofts-spa..." */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { background: none !important; width: min(863px, 100% - 32px) !important; min-height: 0; padding: 6px 305px 0 0 !important; z-index: 2; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit { margin-left: 0; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .vine { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 { text-align: justify; text-align-last: left; hyphens: manual; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-taipa-m { right: 0 !important; top: -6px !important; width: 300px !important; z-index: 3; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-taipa-m > img { width: 300px !important; }
+  html body .lofts-pg .lp-pergunta svg.vine.lp-vine-m { display: block !important; justify-self: center; width: 156px; height: 19px; margin: 12px auto 0 !important; opacity: 1; }
+}
+
+/* Lofts, computador: casa mais próxima do jardim, misturada às flores (jardim por cima); borboleta amarela ao lado do telhado */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { z-index: 0; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap > .lp-jardim { z-index: 1; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-taipa-m { top: 68px !important; }
+  html body .lofts-pg .lp-jardim .j-b2 { left: 63.1%; top: -119.8%; }
+}
+
+/* Lofts, computador: o resto do texto da abertura fica abaixo de "Há lugares para passar o tempo…", acima dos cards */
+.lp-resto { display: none; }
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-mv, html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte2 { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit .lp-resto { display: block; width: min(640px, 100%); margin: 16px auto 0; text-align: justify; text-align-last: center; font-size: 15.5px; line-height: 1.85; color: var(--ink, #232b1e); hyphens: manual; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { min-height: 217px !important; box-sizing: border-box; }
+}
+
+/* Lofts, computador: textos justificados até as pontas, na largura exata dos títulos (a largura vem do script da página) */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit p { font-size: 19.5px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 { text-align: justify; text-align-last: justify; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { padding-right: 270px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio.lp-meio-topo { font-size: min(26px, calc((100vw - 60px) / 34)) !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit .lp-resto { max-width: none; text-align-last: justify; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1, html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit .lp-resto { text-wrap: balance; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 p { display: inline; }
+}
+
+/* Lofts, computador: títulos trocados (o das "Há lugares…" sobe, o do "Um lugar na natureza…" desce), ambos um pouco menores */
+.lp-d-tit1, .lp-d-tit2 { display: none; }
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit > p, html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit h2.lp-meio.lp-meio-topo { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .lp-d-tit1 { display: block; margin: 0; font-family: var(--script); font-weight: 400; font-size: 18.5px; line-height: 1.4; white-space: nowrap; color: var(--olive); }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit .lp-d-tit2 { display: block; margin: 14px auto 0; width: max-content; max-width: 100%; font: 600 17px/1.4 "Playfair Display", Georgia, serif; letter-spacing: .01em; white-space: nowrap; text-align: center; color: var(--olive); }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit .lp-resto { margin-top: 8px; }
+  html body .lofts-pg .lp-jardim .j-b2 { left: 68%; top: -112%; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .lp-d-tit1 { font-size: 25px; line-height: 1.3; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit { margin-bottom: 8px; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { padding-top: 0 !important; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit { margin-top: 0 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-tit .lp-resto { margin-top: 4px; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap > .cards-area { margin-top: 24px !important; }
+}
+
+/* Lofts, computador: folha de papel antigo atrás do título e do texto da abertura, como uma página arrancada do livro */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { display: block !important; content: ""; position: absolute; z-index: -1; left: -38px; top: -30px; width: calc(var(--tw, 382px) + 76px); height: calc(100% + 50px); background: url("gv-papel-folha2.webp") center / 100% 100% no-repeat; transform: rotate(-1.6deg); filter: drop-shadow(0 8px 14px rgba(90, 70, 30, .16)); pointer-events: none; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { top: -20px; height: calc(100% + 40px); opacity: .92; }
+}
+
+/* Lofts, computador: folha com título e texto mais embaixo, junto do livro */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit, html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 { position: relative; top: 56px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { top: 36px; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit, html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 { position: static; top: auto; margin-left: 56px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit { margin-top: 85px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { left: 92px; top: 36px; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { margin-bottom: -86px !important; }
+}
+
+/* Lofts, computador: folha menor (margens mais justas ao redor do texto) e duas borboletas do jardim removidas */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { left: 30px; top: 60px; width: calc(var(--tw, 382px) + 52px); height: 254px; }
+  html body .lofts-pg .lp-jardim .j-b3, html body .lofts-pg .lp-jardim .j-c3 { display: none !important; }
+}
+
+/* Lofts, computador: design novo do Canva (fundo creme com três manchas de aquarela; rodapé na ordem do Canva) */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) { background: #f5f0e1 url("lofts-fundo-canva.webp?v=3") center top / 1440px 1704px no-repeat !important; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap::before, html body:has(.lofts-pg) section.lofts-pg > .wrap::after { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-pergunta .lp-vine-m { order: -1 !important; margin: 96px auto -4px !important; width: 156px !important; height: 19px !important; opacity: 1 !important; color: var(--olive); }
+  html body:has(.lofts-pg) section.lofts-pg .lp-pergunta { margin-bottom: 0; }
+  html body:has(.lofts-pg) .cta-band#calendario .wrap > .consulta + p { order: 5 !important; margin: 0 !important; width: auto !important; max-width: none !important; text-align: center !important; align-self: center !important; justify-self: center !important; translate: none !important; margin-left: auto !important; margin-right: auto !important; }
+  html body:has(.lofts-pg) section#calendario.cta-band { margin-top: -11px; }
+  html body:has(.lofts-pg) .cta-band#calendario .wrap > .consulta { order: 4 !important; }
+}
+
+/* Lofts, computador: design do Canva não tem livro nem borboletas */
+@media (min-width: 761px) {
+  html body .lofts-pg .lp-jardim .j-livro, html body .lofts-pg .lp-jardim [class*="j-b"], html body .lofts-pg .lp-jardim .j-c { display: none !important; }
+}
+
+/* Lofts, computador: jardim já vem no fundo do Canva; esconde as flores soltas */
+@media (min-width: 761px) {
+  html body .lofts-pg .lp-jardim > img, html body .lofts-pg .lp-jardim > svg { display: none !important; }
+}
+
+/* Lofts, computador: tamanho do título e do texto do cartão como no Canva */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-d-tit1 { font-size: 23.8px; line-height: 30.5px; letter-spacing: .48px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-parte1, html body:has(.lofts-pg) section.lofts-pg .lp-parte1 p { font-size: 14.46px; line-height: 27px; }
+}
+
+/* Lofts, computador: cards de baixo como no Canva (sombra leve no card, sombra suave na foto) */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) .cards-area .card { background: #FBF9F3 !important; box-shadow: 0 2px 10px rgba(60,70,40,.07) !important; }
+  html body:has(.lofts-pg) .cards-area .card img { box-shadow: 0 8px 14px rgba(60,40,20,.28); }
+}
+
+/* Lofts, computador: cards bege da cor do fundo; texto acima dos cards em verde acinzentado */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) .cards-area .card { background: #F5F0E1 !important; box-shadow: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-resto { color: #6B7560 !important; }
+}
+
+/* Lofts, computador: casa atrás do jardim (camada de flores por cima da base da casa) */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-jardim { position: relative; z-index: 5; opacity: 1 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-jardim::after {
+    content: ""; position: absolute; z-index: 5; pointer-events: none;
+    left: var(--ox, 6px); top: var(--oy, 21px); width: 940px; height: 220px;
+    background: url("lofts-jardim-2x.png?v=1") 0 0 / 940px 220px no-repeat;
+  }
+}
