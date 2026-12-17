@@ -1799,7 +1799,7 @@ html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { overflow: hidde
 /* computador, design novo do Canva (2026-12-15): fundo aquarelado de montanhas, foto menor, texto de Gonçalves à esquerda, mulher ao lado, mapa com a frase em cima */
 .gv-bf.b4 { display: none; }
 @media (min-width: 801px) {
-  html body:has(main .hero-p) main { --k0: calc(min(100vw, 1440px) / 1440); background: #F3F0E0 url(gv-fundo-aquarela6.jpg) no-repeat !important; background-size: min(100%, 1440px) auto !important; background-position: center calc(-90 * var(--k0)) !important; }
+  html body:has(main .hero-p) main { --k0: calc(min(100vw, 1440px) / 1440); background: #F3F0E0 url(gv-fundo-aquarela7.jpg) no-repeat !important; background-size: min(100%, 1440px) auto !important; background-position: center calc(-90 * var(--k0)) !important; }
   html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { background: none !important; box-sizing: border-box; height: calc(690 * var(--k0)); padding: calc(50 * var(--k0)) 0 0 !important; }
   html body:has(main .gv-abre) main .gv-abre .wrap { max-width: none; width: calc(922 * var(--k0)); margin: 0 0 0 calc(50% - 510 * var(--k0)); padding: 0; grid-template-columns: calc(440 * var(--k0)) calc(430 * var(--k0)); gap: calc(43 * var(--k0)) calc(52 * var(--k0)); }
   .gv-abre .gv-lado .gv-foto-pc { align-self: start; height: calc(627 * var(--k0)); min-height: 0; object-position: 55% 50%; box-shadow: none; }
@@ -1832,7 +1832,7 @@ html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { overflow: hidde
   .gv-mold .gv-intro .gv-vine { left: calc(304 * var(--k)); top: calc(47 * var(--k)); width: calc(214 * var(--k)); height: calc(35 * var(--k)); }
   .gv-mold .gv-intro h2 { left: calc(227 * var(--k)); top: calc(89 * var(--k)); }
   .gv-mold .gv-intro p { left: calc(210 * var(--k)); top: calc(143 * var(--k)); width: calc(480 * var(--k)); text-align: justify; text-align-last: auto; }
-  .gv-mold .gv-intro .gv-senta { left: calc(700 * var(--k)); top: calc(101 * var(--k)); width: calc(429 * var(--k)); transform: rotate(2deg); }
+  .gv-mold .gv-intro .gv-senta { left: calc(718 * var(--k)); top: calc(137 * var(--k)); width: calc(394 * var(--k)); transform: rotate(2deg); }
   .gv-mold .gv-quadro { left: calc(137 * var(--k)); top: calc(500 * var(--k)); width: calc(1168 * var(--k)); }
   .gv-mold .gv-bf.b1 { left: calc(490 * var(--k)); top: calc(-15 * var(--k)); width: calc(70 * var(--k)); }
   .gv-mold .gv-bf.b2 { left: calc(560 * var(--k)); top: calc(318 * var(--k)); width: calc(71 * var(--k)); }
@@ -1923,3 +1923,86 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 @media (max-width: 800px) { main:has(.faq)::before { background-size: 250% auto; height: 700px; } }
 /* Perguntas frequentes (computador): a mancha amarela das montanhas começa na primeira pergunta */
 @media (min-width: 801px) { html body:has(main .faq) main { background-position: center -690px !important; } }
+/* Gonçalves (computador): a abertura vai para o final, sem o fundo amarelo; o conteúdo e o fundo do Canva sobem */
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main { display: flex; flex-direction: column; background-position: center calc(-780 * var(--k0)) !important; }
+  html body:has(main .gv-abre) main > section.hero-p.gv-abre.gv-abre { order: 2; height: calc(590 * var(--k0)); padding-top: calc(36 * var(--k0)) !important; }
+  html body:has(main .gv-abre) main > section.hero-p.gv-abre.gv-abre::before { display: none; }
+}
+/* Gonçalves (computador): começo sem fundo; as montanhas entram na altura do meio do texto inicial */
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main {
+    background-image: linear-gradient(to bottom, #F3F0E0 0, #F3F0E0 calc(170 * var(--k0)), rgba(243,240,224,0) calc(300 * var(--k0))), url("gv-fundo-aquarela7.jpg") !important;
+    background-size: 100% 100%, min(100%, 1440px) auto !important;
+    background-position: 0 0, center calc(-740 * var(--k0)) !important;
+    background-repeat: no-repeat, no-repeat !important;
+  }
+}
+/* Gonçalves (computador): abertura final alinhada às bordas da moldura, com 3 espaços para fotos menores */
+.gv-minis { display: none; }
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main section.gv-abre.gv-abre > .wrap { width: calc(1152 * var(--k0)); max-width: none; margin: 0 0 0 calc(50% - 583 * var(--k0)); padding: 0; grid-template-columns: calc(380 * var(--k0)) calc(488 * var(--k0)) calc(230 * var(--k0)); grid-template-areas: "logo foto minis" "corpo foto minis"; column-gap: calc(27 * var(--k0)); justify-content: start; }
+  html body:has(main .gv-abre) main .gv-abre .gv-lado .gv-foto-pc { grid-area: foto; width: 100%; height: calc(512 * var(--k0)); }
+  html body:has(main .gv-abre) main .gv-abre .gv-minis { grid-area: minis; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: calc(16 * var(--k0)); height: calc(512 * var(--k0)); align-self: start; }
+  .gv-minis span { display: grid; place-items: center; border: 1.5px dashed rgba(77, 90, 38, .45); border-radius: 4px; background: rgba(143, 176, 138, .14); color: #4d5a26; font-size: calc(14 * var(--k0)); letter-spacing: .08em; }
+}
+/* Gonçalves (computador): montanhas descem até o fim do quadro do mapa e somem suave no bege; a abertura fica no bege */
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main {
+    background-image: linear-gradient(to bottom, #F3F0E0 0, #F3F0E0 calc(170 * var(--k0)), rgba(243,240,224,0) calc(300 * var(--k0)), rgba(243,240,224,0) calc(2230 * var(--k0)), #F3F0E0 calc(2437 * var(--k0))), url("gv-fundo-aquarela7.jpg") !important;
+    background-size: 100% 100%, calc(1440 * var(--k0)) calc(4026 * var(--k0)) !important;
+    background-position: 0 0, center calc(-929 * var(--k0)) !important;
+  }
+}
+/* Matoterapia no computador: sem o fundo de montanhas; mesmo fundo da página Os Lofts-Spa */
+@media (min-width: 801px) {
+  html body:has(main .mato-pg) { background: #f5f0df url("lofts-fundo-d.webp?v=2") center top / 100% 100% no-repeat !important; }
+  html body:has(main .mato-pg) main { background: transparent !important; }
+  html body:has(main .mato-pg) main .mato-pg section.hero-p.k-abre,
+  html body:has(main .mato-pg) main .mato-pg section.k-sec.k-ritos { background: transparent !important; }
+}
+/* Gonçalves no computador: mancha de jardim atrás da parte de baixo da mulher */
+.gv-jardim { display: none; }
+@media (min-width: 801px) {
+  .gv-mold .gv-intro img.gv-jardim { display: block; position: absolute; left: calc(560 * var(--k)); top: calc(290 * var(--k)); width: calc(710 * var(--k)); max-width: none; height: auto; z-index: 1; pointer-events: none; }
+}
+/* mulher opaca na frente do jardim (sem "multiply", que deixava o capim aparecer por cima dela) */
+@media (min-width: 801px) {
+  .gv-mold .gv-intro img.gv-senta { mix-blend-mode: normal; z-index: 2; }
+}
+
+/* Gonçalves, computador: fundo de montanhas um pouco para a direita (pico alinhado ao botão Reservar) e textura de papel nos boxes */
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main {
+    background-size: 100% 100%, calc(1555 * var(--k0)) calc(4348 * var(--k0)) !important;
+    background-position: 0 0, calc(50% + 36 * var(--k0)) calc(-1029 * var(--k0)) !important;
+  }
+  .gv-mold .gv-quadro::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url("gv-papel-textura.webp") 0 0 / calc(300 * var(--k)) auto repeat; mix-blend-mode: multiply; opacity: .38; -webkit-mask: url("gv-quadro-claro2.webp") center / 100% 100% no-repeat; mask: url("gv-quadro-claro2.webp") center / 100% 100% no-repeat; }
+  .gv-mold .gv-quadro > .gv-grade { position: relative; z-index: 1; }
+}
+
+/* Gonçalves, computador: fundo da última sessão (texto, foto e fotinhos) em bege mais claro */
+@media (min-width: 801px) {
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { background: #FAF8EF !important; }
+  html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre::before { opacity: .3; }
+}
+
+/* Gonçalves, computador: última sessão com dois boxes de papel do mesmo tamanho (mapa e guia), um de cada lado da flor */
+@media (min-width: 801px) {
+  .gv-mold::before, .gv-mold::after { content: ""; position: absolute; z-index: 0; top: calc(1905 * 100cqi / 1440); width: calc(520 * 100cqi / 1440); height: calc(475 * 100cqi / 1440); background: url("gv-moldura-papel.webp") center / 100% 100% no-repeat; pointer-events: none; }
+  .gv-mold::before { left: calc(146 * 100cqi / 1440); }
+  .gv-mold::after { left: calc(772 * 100cqi / 1440); }
+}
+
+/* Matoterapia: segundo texto na largura do título, sem palavra sozinha na última linha */
+.mato-pg .k-metades .k-txt h2.k-segundo + p { max-width: 28.5em; text-wrap: balance; }
+
+/* DELICADO: perguntas frequentes na linguagem da home e da Matoterapia (letra de mão nas perguntas, cartões de papel suaves) */
+.faq { gap: 16px; }
+.faq details { background: rgba(253,251,244,.8); border: 1px solid rgba(106,116,68,.16); border-radius: 22px; box-shadow: 0 6px 18px rgba(106,116,68,.07); transition: box-shadow .3s, background .3s; }
+.faq details[open] { background: rgba(253,251,244,.94); box-shadow: 0 10px 26px rgba(106,116,68,.12); }
+.faq summary { font-family: var(--script); font-size: 1.18rem; line-height: 1.45; color: var(--olive); padding: 20px 58px 20px 26px; }
+.faq .ans { padding: 0 26px 24px; color: var(--ink); line-height: 1.85; letter-spacing: .02em; }
+.faq .ans a { color: var(--rose-d, #BE7A82); text-underline-offset: 3px; }
+.faq-fim p { font-family: var(--script); font-size: 1.3rem; color: var(--olive); }
+.faq ~ .faq-fim, main:has(.faq) .hero-p .lede { text-wrap: balance; }

@@ -2144,6 +2144,35 @@ html body main #wa2.btn:hover { background: #D6A9AC !important; border-color: #D
 @media (max-width: 700px) { html body main .reservar .txt { position: relative; z-index: 7; } html body main#topo .dk-fim img.dk-borb[src*="borb-amarela-b"]:nth-of-type(2) { left: 246px !important; top: 188px !important; right: auto !important; bottom: auto !important; } }
 @media (min-width: 701px) { html body main .reservar .txt #reservaja { transform: translateX(100px); } }
 </style>
+<style>
+/* celular: botão de disponibilidade e borboleta centralizados, mais perto da ilustração */
+@media (max-width: 700px) {
+  html body main#topo #reservaja { margin: 20px auto 0 !important; }
+  html body main#topo .dk-fim { height: 90px; }
+  html body main#topo .dk-fim img.dk-borb[src*="borb-amarela-b"]:nth-of-type(2) { left: calc(50% - 20px) !important; top: -24px !important; }
+}
+/* computador: o mesmo, centralizado e mais perto da ilustração */
+@media (min-width: 701px) {
+  html body main#topo .reservar .txt #reservaja { transform: none; }
+  html body main#topo #reservar #reservaja::before { left: calc(50% - 41px); top: -84px; }
+  html body main#topo .dk-fim { height: 130px; }
+  html body main#topo .dk-fim img.dk-borb:last-child { left: 68% !important; }
+}
+/* borboletas sempre na frente do formulário (sem atrapalhar o toque) */
+html body main#topo .dk-fim { z-index: auto; }
+html body main#topo .dk-fim > img.dk-borb { z-index: 9 !important; pointer-events: none; }
+</style>
+<style>
+/* computador: pincelada rosa claro atrás da moita de lavanda e do título */
+@media (min-width: 701px) {
+  html body main#topo .dk .dk-txt:has(> .dk-orn.moita) { position: relative; isolation: isolate; }
+  html body main#topo .dk .dk-txt:has(> .dk-orn.moita)::before { content: ""; position: absolute; z-index: -1; pointer-events: none; left: 50%; top: 42px; width: min(460px, 100%); aspect-ratio: 925 / 600; transform: translateX(-50%) scaleY(-1); background: url(assets/dk-pincelada-rosa.webp?v=4) center / 100% 100% no-repeat; }
+}
+/* mancha bege amarelada atrás da pincelada, começando no canto esquerdo da tela */
+@media (min-width: 701px) {
+  html body main#topo .dk .dk-txt:has(> .dk-orn.moita)::after { content: ""; position: absolute; z-index: -2; pointer-events: none; left: calc((min(1020px, 100vw - 40px) - 100vw) / 2 - 24px); top: -240px; width: 940px; height: 920px; background: radial-gradient(ellipse 526px 360px at 44% 450px, rgba(232,212,150,.9) 0, rgba(235,218,164,.7) 45%, rgba(240,228,188,0) 100%), radial-gradient(ellipse 526px 360px at 44% 430px, rgba(186,164,222,.62) 0, rgba(194,176,226,.44) 45%, rgba(204,190,232,0) 100%); }
+}
+</style>
 </head>
 <body>
 
@@ -2216,8 +2245,8 @@ html body main #wa2.btn:hover { background: #D6A9AC !important; border-color: #D
         </div>
         <div class="kx-txt-t kx-txt-top kx-d-only">
           <svg class="vine vine-top" aria-hidden="true"><use href="#vine"/></svg>
-          <h2 class="torn">Estilo e bem-estar no meio do mato</h2>
-          <p class="lede">A arquitetura do <strong>Kaá Ipira</strong> tem um desenho contemporâneo mas com uma materialidade ancestral. Projetado para relaxar e despertar os sentidos de um casal.</p>
+          <h2 class="torn">Onde o amor encontra o tempo do mato</h2>
+          <p class="lede">Criar vínculo leva tempo. É preciso desacelerar para marcar o tempo de um vínculo criado. No meio do mato, <strong>Kaá Ipira</strong> é um lugar para você se sentir o tempo da natureza e se conectar com a natureza de quem faz a vida florescer ao seu lado.</p>
         </div>
       </div>
     </div>
@@ -2229,8 +2258,8 @@ html body main #wa2.btn:hover { background: #D6A9AC !important; border-color: #D
  <section class="dk-sec dk-estilo">
   <div class="dk-w dk-duas">
    <div class="dk-txt"><img class="dk-orn moita" src="assets/dk-lavanda-moita.webp?v=2" alt="" loading="lazy" width="121" height="95"><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg>
-    <h2 class="torn">Estilo e bem-estar no meio do mato</h2>
-    <p class="lede">A arquitetura do <strong>Kaá Ipira</strong> tem um desenho contemporâneo mas com uma materialidade ancestral. Projetado para relaxar e despertar os sentidos de um casal.</p><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg></div>
+    <h2 class="torn">Onde o amor encontra o tempo do mato</h2>
+    <p class="lede">Criar vínculo leva tempo. É preciso desacelerar para marcar o tempo de um vínculo criado. No meio do mato, <strong>Kaá Ipira</strong> é um lugar para você se sentir o tempo da natureza e se conectar com a natureza de quem faz a vida florescer ao seu lado.</p><svg class="vine dk-vine" aria-hidden="true"><use href="#vine"/></svg></div>
    <figure class="ph dk-alta"><img src="assets/escada-lavanda.webp" alt="Escada de madeira cercada de lavanda e sálvia, diante dos lofts" loading="lazy" width="1000" height="1253"></figure>
   </div>
   <div class="dk-w dk-mos dk-m1 dk-gal">
@@ -2266,7 +2295,7 @@ html body main #wa2.btn:hover { background: #D6A9AC !important; border-color: #D
     <li class="sep" aria-hidden="true"><img class="dk-orn ramo" src="assets/dk-lavanda-ramo.webp?v=2" alt="" loading="lazy" width="34" height="95"></li>
     <li><img src="assets/aq-poltrona-suave.webp?v=2" alt="Aquarela de uma poltrona ao lado de um ofurô para escalda-pés" loading="lazy" width="690" height="440"><span><span class="dk-desk-only">Ofurô especial para<br>escalda-pés relaxantes</span><span class="dk-mob-only">Ofurô especial<br>para escalda-pés<br>relaxantes</span></span></li>
     <li class="sep" aria-hidden="true"><img class="dk-orn ramo" src="assets/dk-lavanda-ramo.webp?v=2" alt="" loading="lazy" width="34" height="95"></li>
-    <li><img src="assets/aq-kit.webp" alt="Aquarela de uma bandeja com cosméticos vegetais" loading="lazy" width="310" height="350"><span>Cosméticos <span class="dk-q3"><br></span>vegetais <span class="dk-dx">e<br>artesanais </span><span class="dk-q3"><br></span>premium</span></li>
+    <li><img src="assets/aq-kit.webp" alt="Aquarela de uma bandeja com cosméticos vegetais" loading="lazy" width="310" height="350"><span>Cosméticos artesanais<br>“feito com mato”</span></li>
    </ul>
   </div>
   <div class="dk-w dk-mos dk-m2 dk-gal">
@@ -2353,8 +2382,8 @@ html body main #wa2.btn:hover { background: #D6A9AC !important; border-color: #D
         <div class="kx-esq">
         <div class="kx-txt-t">
           <svg class="vine vine-top" aria-hidden="true"><use href="#vine"/></svg>
-          <h2 class="torn">Estilo e bem-estar no meio do mato</h2>
-          <p class="lede">A arquitetura do <strong>Kaá Ipira</strong> tem um desenho contemporâneo mas com uma materialidade ancestral. Projetado para relaxar e despertar os sentidos de um casal.</p>
+          <h2 class="torn">Onde o amor encontra o tempo do mato</h2>
+          <p class="lede">Criar vínculo leva tempo. É preciso desacelerar para marcar o tempo de um vínculo criado. No meio do mato, <strong>Kaá Ipira</strong> é um lugar para você se sentir o tempo da natureza e se conectar com a natureza de quem faz a vida florescer ao seu lado.</p>
         </div>
         <div class="kx-faixa">
         <div class="kx-selo" role="img" aria-label="Self-spa com o luxo da cosmetologia vegetal. Kaá é mato, Aipira é pele, palavras de origem tupi.">
@@ -2879,15 +2908,46 @@ if (location.hash === "#calendario") location.replace("lofts.html#calendario");
   if (!p || !top) return;
   function fit() {
     p.style.setProperty("--fit", 1);
+    var spans = [].slice.call(p.querySelectorAll("span"));
+    spans.forEach(function (s) { s.style.width = ""; s.style.textAlignLast = ""; });
     var w = top.getBoundingClientRect().width, maior = 0, capa = document.querySelector(".hero .capa");
     if (window.innerWidth <= 700 && capa && capa.getBoundingClientRect().width) { w = capa.getBoundingClientRect().width * 0.8565; p.style.setProperty("--leadw", w + "px"); } else { p.style.removeProperty("--leadw"); }
     [].slice.call(p.querySelectorAll("span")).forEach(function (s) { maior = Math.max(maior, s.getBoundingClientRect().width); });
+    var t = top.querySelector(".tagline"), tw = 0;
+    if (window.innerWidth > 700 && t) { var r = document.createRange(); r.selectNodeContents(t); tw = r.getBoundingClientRect().width; if (tw) w = Math.min(w, tw); }
     if (w && maior) p.style.setProperty("--fit", Math.min(window.innerWidth <= 700 ? 1 : 1.4, Math.max(.6, w / maior)).toFixed(4));
+    if (tw) spans.forEach(function (s) { if (s.classList.contains("d")) { s.style.width = w + "px"; s.style.textAlignLast = "justify"; } });
   }
   fit(); window.addEventListener("load", fit); window.addEventListener("resize", fit);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   if (window.ResizeObserver) new ResizeObserver(fit).observe(top);
 })();
 </script>
+<script>
+/* "Onde o amor encontra o tempo do mato": no computador, o texto fica alinhado aos limites do título */
+(function () {
+  var h = document.querySelector(".dk .dk-txt > .dk-orn.moita ~ h2.torn");
+  if (!h) return;
+  var l = h.parentNode.querySelector(".lede");
+  function fit() {
+    l.style.width = l.style.maxWidth = l.style.justifySelf = l.style.textAlign = "";
+    if (window.innerWidth <= 700) return;
+    var r = document.createRange(); r.selectNodeContents(h);
+    var w = r.getBoundingClientRect().width;
+    if (!w) return;
+    l.style.width = l.style.maxWidth = Math.min(w, h.parentNode.clientWidth) + "px";
+    l.style.justifySelf = "center"; l.style.textAlign = "justify";
+  }
+  fit(); window.addEventListener("load", fit); window.addEventListener("resize", fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(h.parentNode);
+})();
+</script>
+<style>
+@media (min-width: 701px) {
+  html body main#topo .dk .dk-txt > .dk-orn.moita ~ h2.torn { font-size: calc(var(--t-size, 27px) - 3px) !important; }
+  html body main#topo .dk .dk-txt > .dk-orn.moita ~ .lede { text-align-last: center; }
+}
+</style>
 </body>
 </html>
