@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
-<link rel="stylesheet" href="assets/paginas.css?v=532">
+<link rel="stylesheet" href="assets/paginas.css?v=556">
 <link rel="stylesheet" href="assets/menu.css?v=2">
 </head>
 <body>
@@ -150,9 +150,9 @@
         h=document.querySelector('.lp-jardim'),rs=document.querySelector('.lp-resto');
     if(!p1||!t||!h||!rs)return;
     if(innerWidth<761){p1.style.width='';rs.style.width='';return;}
-    p1.style.width=Math.round(w(t))+'px';
+    var tw=Math.max(Math.round(w(t)),376);p1.style.width=tw+'px';
     rs.style.width=Math.round(h.getBoundingClientRect().width*.893)+'px';
-    var tx=document.querySelector('.lp-texto');if(tx)tx.style.setProperty('--tw',Math.round(w(t))+'px');
+    var tx=document.querySelector('.lp-texto');if(tx)tx.style.setProperty('--tw',Math.max(Math.round(w(t)),376)+'px');
     /* alinha no pixel a camada de flores com o fundo (evita imagem dobrada) */
     var r=h.getBoundingClientRect(),bg=Math.round((document.documentElement.clientWidth-1440)/2),L=bg+240,T=380;
     h.style.setProperty('--ox',(L-(r.left+scrollX))+'px');

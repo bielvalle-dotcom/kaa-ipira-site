@@ -2151,7 +2151,57 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
   html body:has(.lofts-pg) section.lofts-pg .lp-jardim { position: relative; z-index: 5; opacity: 1 !important; }
   html body:has(.lofts-pg) section.lofts-pg .lp-jardim::after {
     content: ""; position: absolute; z-index: 5; pointer-events: none;
-    left: var(--ox, 6px); top: var(--oy, 21px); width: 940px; height: 220px;
-    background: url("lofts-jardim-2x.png?v=1") 0 0 / 940px 220px no-repeat;
+    left: var(--ox, 6px); top: var(--oy, 21px); width: 992px; height: 220px;
+    background: url("lofts-jardim-2x.png?v=2") 0 0 / 992px 220px no-repeat;
   }
 }
+
+/* Gonçalves, computador: última sessão = UM card grande de papel com 2 boxes dentro (mapa e guia), flor dividindo no meio */
+.gv-bx { display: none; }
+@media (min-width: 801px) {
+  .gv-mold::before { left: calc(262 * 100cqi / 1440) !important; width: calc(916 * 100cqi / 1440) !important; height: calc(420 * 100cqi / 1440) !important; }
+  .gv-mold::after { display: none !important; }
+  .gv-mold .gv-bx { display: block; position: absolute; z-index: 1; top: calc(1950 * var(--k)); width: calc(330 * var(--k)); height: calc(345 * var(--k)); background: #F4EEE0; border-radius: 3px; pointer-events: none; }
+  .gv-mold .gv-bx::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: url("gv-papel-textura.webp") 0 0 / calc(300 * var(--k)) auto repeat; mix-blend-mode: multiply; opacity: .38; }
+  .gv-mold .gv-bx1 { left: calc(302 * var(--k)); }
+  .gv-mold .gv-bx2 { left: calc(808 * var(--k)); }
+  .gv-mold .gv-mapa-cel { left: calc(322 * var(--k)) !important; top: calc(1964 * var(--k)) !important; width: calc(290 * var(--k)) !important; height: calc(318 * var(--k)) !important; }
+  .gv-mold .gv-mapa-cel .gv-legenda { font-size: calc(15.4 * var(--k)) !important; }
+  .gv-mold .gv-guia { left: calc(828 * var(--k)) !important; top: calc(1964 * var(--k)) !important; width: calc(290 * var(--k)) !important; font-size: calc(15.4 * var(--k)) !important; }
+  .gv-mold .gv-arte-flor { left: calc(610 * var(--k)) !important; top: calc(1970 * var(--k)) !important; width: calc(168 * var(--k)) !important; }
+  .gv-mold .gv-arte-cartas { left: calc(820 * var(--k)) !important; top: calc(2032 * var(--k)) !important; width: calc(300 * var(--k)) !important; }
+}
+
+/* Gonçalves (computador): textos dos 6 cards na mesma fonte itálica do guia */
+
+/* Gonçalves (computador), design do Canva de 2026-12-17: o fundo de aquarela só cobre a faixa dos cards (passa um pouco do fim) e o resto da página fica no bege */
+@media (min-width: 801px) {
+  html body:has(main .gv-abre) main {
+    background-color: #F3F0E0 !important;
+    background-image: url("gv-fundo-canva2.webp") !important;
+    background-size: calc(1440 * var(--k0)) auto !important;
+    background-position: center calc(190 * var(--k0)) !important;
+    background-repeat: no-repeat !important;
+  }
+}
+
+
+/* Lofts, computador: título do cartão menor; texto abaixo sem espaços exagerados entre as palavras */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .lp-d-tit1 { font-size: 20.5px; line-height: 28px; letter-spacing: .3px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 { text-align: justify; text-align-last: left; text-wrap: pretty; word-spacing: 0; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 7 3 3; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 > .lp-p1a { display: block !important; text-align: justify; text-align-last: left; }
+}
+
+/* Gonçalves (computador): só a primeira borboleta, a de cima do título, é amarela; as outras ficam rosas */
+@media (min-width: 801px) { .gv-mold .gv-bf.b1 { content: url("borb-amarela-a.webp"); object-fit: contain; } }
+
+/* Gonçalves (computador): botão pequeno e discreto "Abrir no Google Maps" embaixo do mapa */
+.gv-mapa-btn { display: none; }
+@media (min-width: 801px) {
+  .gv-mapa-cel .gv-mapa-btn { display: block; order: -1; align-self: center; margin-top: calc(-4 * var(--k)); padding: calc(5 * var(--k)) calc(16 * var(--k)); font-size: calc(13 * var(--k)); line-height: 1.2; letter-spacing: .02em; color: #3f5a3a; background: #CFE6CC; border-radius: 999px; text-decoration: none; transition: background .25s; }
+  .gv-mapa-cel .gv-mapa-btn:hover, .gv-mapa-cel .gv-mapa-btn:focus-visible { background: #BFDDBB; }
+}
+
+/* Gonçalves (computador): três fotos provisórias no lugar dos quadros "Foto 1/2/3" */
+.gv-minis img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 4px; }

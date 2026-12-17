@@ -115,9 +115,9 @@
         h=document.querySelector('.lp-jardim'),rs=document.querySelector('.lp-resto');
     if(!p1||!t||!h||!rs)return;
     if(innerWidth<761){p1.style.width='';rs.style.width='';return;}
-    p1.style.width=Math.round(w(t))+'px';
+    var tw=Math.max(Math.round(w(t)),376);p1.style.width=tw+'px';
     rs.style.width=Math.round(h.getBoundingClientRect().width*.893)+'px';
-    var tx=document.querySelector('.lp-texto');if(tx)tx.style.setProperty('--tw',Math.round(w(t))+'px');
+    var tx=document.querySelector('.lp-texto');if(tx)tx.style.setProperty('--tw',Math.max(Math.round(w(t)),376)+'px');
     /* alinha no pixel a camada de flores com o fundo (evita imagem dobrada) */
     var r=h.getBoundingClientRect(),bg=Math.round((document.documentElement.clientWidth-1440)/2),L=bg+240,T=380;
     h.style.setProperty('--ox',(L-(r.left+scrollX))+'px');
