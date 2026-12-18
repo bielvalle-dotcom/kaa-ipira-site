@@ -2549,3 +2549,12 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   html body main .gv-mold .gv-bf.b3 { left: auto; right: 5%; top: 128px; width: 46px; }
   html body main .gv-mold .gv-bf.b4 { left: 6%; top: 150px; right: auto; width: 42px; }
 }
+
+/* Lofts no celular: sem o jardim sob a casa; casa menor e colada na folha; folha mais baixa, com as montanhas azuladas atrás; texto de baixo sobe */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-jardim { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { margin: -26px -18px 0; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 48%; margin: 0 8% 0 auto; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-top: 74px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit { margin-top: -14px !important; }
+}
