@@ -2867,6 +2867,22 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
 
 /* Os Lofts no celular: título um pouco menor e o box mais baixo, para o chalé não cobrir o texto */
 @media (max-width: 760px) {
-  html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-top: 84px !important; }
-  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit { font-size: 20px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-top: 17px !important; margin-bottom: 130px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit { font-size: 18px !important; }
 }
+
+/* Os Lofts no celular: a ilustração do chalé desce para dentro do box, perto do título sem encostar */
+@media (max-width: 760px) {
+  html body .lofts-pg .lp-hero-m { z-index: 6 !important; pointer-events: none; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m img.hm-casa { width: 162px !important; height: auto !important; translate: 24px 31px !important; }
+}
+
+/* Os Lofts no celular: letras um pouco mais juntas, para "ancestral." caber na primeira linha */
+@media (max-width: 760px) { html body:has(.lofts-pg) section.lofts-pg .lp-texto p.lp-m-txt { letter-spacing: -.012em !important; } }
+
+/* Os Lofts no celular: fundo de montanhas um pouco menor, para o azul terminar logo depois do último ramo */
+@media (max-width: 760px) { html body:has(.lofts-pg) { background-size: 742px auto !important; background-position: calc(50vw - 351.5px) 76px !important; } }
+
+/* Os Lofts no celular: eyebrow no alto da página */
+.lofts-pg p.lp-eyebrow-m { display: none; }
+@media (max-width: 760px) { html body:has(.lofts-pg) section.lofts-pg p.lp-eyebrow-m { display: block; position: absolute; left: 0; right: 0; top: 14px; z-index: 6; margin: 0; text-align: center; white-space: nowrap; font-family: var(--serif); font-size: 11.52px; font-weight: 400; letter-spacing: .24em; text-transform: uppercase; color: rgb(125, 138, 87); } }
