@@ -2558,3 +2558,49 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-top: 74px !important; }
   html body:has(.lofts-pg) section.lofts-pg .lp-tit { margin-top: -14px !important; }
 }
+
+.lp-m-only { display: none; }
+/* Lofts no celular: casa abre a página; box com título e texto novos; frase "Há lugares…" sob a casa */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-m-only { display: block !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .lp-d-tit1, html body:has(.lofts-pg) section.lofts-pg .lp-parte1 p.lp-p1a { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit h2.lp-m-tit { margin: 0; text-align: center; font-family: var(--script); font-weight: 400; font-size: 21px; line-height: 1.35; color: var(--olive); }
+  html body:has(.lofts-pg) section.lofts-pg .lp-parte1 p.lp-m-txt { margin: 0; text-align: center; text-align-last: center; font-size: 14.5px; line-height: 1.85; color: #3f4631; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { order: 0 !important; margin: 0 -18px 0 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 52%; margin: 0 8% 0 auto; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-top: -18px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit { margin-top: 18px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit p.lp-resto { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit h2.lp-meio-topo { display: block !important; margin: 0; text-align: center; font-family: Courgette, "Segoe Script", cursive !important; font-weight: 400 !important; font-size: 21px !important; line-height: 1.4 !important; letter-spacing: 0 !important; color: var(--olive) !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio.lp-meio-topo { display: block !important; font-family: Courgette, "Segoe Script", cursive !important; font-weight: 400 !important; font-size: 21px !important; line-height: 1.4 !important; letter-spacing: 0 !important; color: var(--olive) !important; text-align: center; }
+}
+
+/* Lofts no celular: casa menor, à direita, invadindo o canto de cima do box; título do box à esquerda */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { margin: 0 -18px -92px 0 !important; position: relative; z-index: 5 !important; pointer-events: none; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 42%; margin: 0 0 0 auto !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-top: 0 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit h2.lp-m-tit { text-align: left; width: 66%; margin-right: auto; font-size: 19px; }
+}
+
+/* Lofts no celular: h1 visível no box; frase "Há lugares…" (h2) dentro do box, abaixo do texto */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit h1.lp-m-tit { font-size: 22px; line-height: 1.3; font-weight: 400; margin: 0 auto 0 0; width: 68%; text-align: left; font-family: Courgette, "Segoe Script", cursive; color: var(--olive); }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-tit h2.lp-meio.lp-meio-topo { display: none !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-parte1 h2.lp-m-h2 { margin: 18px 0 0; text-align: center; font-family: Courgette, "Segoe Script", cursive; font-weight: 400; font-size: 19px; line-height: 1.4; letter-spacing: 0; color: var(--olive); }
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit { margin-top: 0 !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit h1.lp-m-tit { font-size: 20px; width: 72%; hyphens: none; text-align-last: left; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-parte1 h2.lp-m-h2 { font-size: 17px; white-space: nowrap; text-align: center !important; text-align-last: center !important; text-indent: 0; padding: 0; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { margin-bottom: -128px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 49%; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { margin-bottom: -108px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 45%; }
+}
