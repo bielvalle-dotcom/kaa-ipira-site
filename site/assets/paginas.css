@@ -2755,3 +2755,47 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   .mato-pg .k-casalfim .k-txt h2 { margin: 0 0 10px !important; text-align: left; text-wrap: pretty; }
   .mato-pg .k-casalfim .k-txt p { max-width: none; text-align: left; font-size: .95rem; line-height: 1.7; }
 }
+
+/* Computador: os textos que são só do celular ficam escondidos (a regra ".lp-intro .lp-texto p" os fazia aparecer) */
+@media (min-width: 761px) { html body .lofts-pg .lp-m-only { display: none !important; } }
+
+/* Computador: "Assim como o mato…" na mesma cor do texto do box */
+@media (min-width: 761px) { html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-tit p.lp-resto { color: #232b1e !important; opacity: 1 !important; } }
+
+/* Computador: Matoterapia com o casal e os textos no topo e, abaixo, uma linha por ritual (aquarela + carrossel de fotos, alternando os lados) */
+.md-linhas, .md-fim { display: none; }
+@media (min-width: 761px) {
+  .mato-pg .mt-mold { aspect-ratio: 1440 / 530; }
+  .mato-pg .mt-mold :is(.mt-moldura, .mt-foto, .mt-card, .mt-cam, .mt-bb, .mt-sentada) { display: none !important; }
+  .mato-pg .md-linhas { display: flex; flex-direction: column; gap: 110px; position: relative; z-index: 0; max-width: 1440px; margin: 0 auto; padding: 190px 0 320px; }
+  /* duas folhas iguais: a de cima na frente; a de baixo, por trás, desce até a mulher sentada */
+  .mato-pg .md-linhas::before, .mato-pg .md-linhas::after { content: ""; position: absolute; width: 84.5%; height: 60%; background: url(mato-folha.webp) center / 100% 100% no-repeat; }
+  .mato-pg .md-linhas::before { z-index: -1; top: 0; left: 7%; }
+  .mato-pg .md-linhas::after { z-index: -2; bottom: calc(-1 * min(14vw, 190px)); left: 8.6%; }
+  .mato-pg .md-fim { display: block; position: relative; z-index: 1; container-type: inline-size; max-width: 1440px; aspect-ratio: 1440 / 480; margin: calc(-1 * min(17vw, 218px)) auto 0; pointer-events: none; }
+  .md-fim > * { position: absolute; margin: 0; height: auto; }
+  .md-fim .mt-cam { left: 39.8cqi; top: -1.2cqi; width: 49.8cqi; transform: rotate(-8.6deg); }
+  .md-fim .mt-bb { width: 3.2cqi; z-index: 3; }
+  .md-fim .mt-bb.b1 { left: 45.8cqi; top: .2cqi; }
+  .md-fim .mt-bb.b2 { left: 27.9cqi; top: -2.7cqi; }
+  .md-fim .mt-sentada { left: 15.8cqi; top: 0; width: 37cqi; z-index: 2; }
+  .md-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: 3%; align-items: start; width: min(688px, 64%); margin: 0 auto; }
+  .md-row:nth-child(even) { grid-template-columns: minmax(0,2fr) minmax(0,1fr); }
+  .md-row:nth-child(even) .md-aq { order: 2; }
+  /* forma orgânica: as linhas vão alternando para a esquerda e para a direita */
+  .md-row { position: relative; }
+  .md-row:nth-child(odd) { left: calc(-1 * min(6vw, 12vw - 76px)); }
+  .md-row:nth-child(even) { left: min(6vw, 12vw - 76px); }
+  .md-capa { display: flex; flex-direction: column; align-items: center; height: clamp(200px, 23vw, 290px); box-sizing: border-box; padding: 14px 12px 16px; background: #F3EEDC; clip-path: var(--wob-a); }
+  .md-capa img { flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain; }
+  .md-capa h3 { flex: none; margin: 8px 0 0; font: 400 1.05rem/1.3 var(--script); color: #6a7444; text-align: center; }
+  .md-car { position: relative; min-width: 0; }
+  .md-car > p { margin: 14px 8px 0; font: 400 .9rem/1.7 var(--serif); color: #232b1e; text-align: center; }
+  .md-track { display: flex; gap: 12px; height: clamp(200px, 23vw, 290px); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .md-track::-webkit-scrollbar { display: none; }
+  .md-track img { flex: 0 0 86%; width: 86%; height: 100%; object-fit: cover; scroll-snap-align: start; clip-path: var(--wob-a); }
+  .md-track img:last-child { scroll-snap-align: end; }
+  .md-seta { position: absolute; top: calc(clamp(200px, 23vw, 290px) / 2 - 18px); width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(251,248,238,.94); color: #6a7444; font: 400 23px/1 var(--serif); cursor: pointer; box-shadow: 0 3px 10px rgba(50,60,35,.25); }
+  .md-seta.ant { left: 10px; }
+  .md-seta.prox { right: 10px; }
+}

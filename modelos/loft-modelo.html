@@ -38,7 +38,7 @@ h1 { margin: 0; font-family: var(--script); font-weight: 400; color: var(--olive
 .gal figure::after { display: none !important; }
 .head #l-texto { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .head .lede.ficha { position: relative; isolation: isolate; max-width: 520px; width: 100%; margin: 4px auto 18px; padding: 38px 34px 40px; font-size: 1.05rem; line-height: 1.8; }
-.head .lede.ficha::before { content: ""; position: absolute; z-index: -1; inset: 0; background: url(assets/gv-papel-bege.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 8px 14px rgba(60,70,35,.16)); }
+.head .lede.ficha::before { content: ""; position: absolute; z-index: -1; inset: 0; background: url(assets/gv-papel-abertura.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 8px 14px rgba(60,70,35,.16)); }
 .gal { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 8px; }
 .gal figure { margin: 0; filter: drop-shadow(0 12px 18px rgba(50,60,35,.2)); position: relative; }
 .gal figure:first-child { grid-column: 1 / -1; }
@@ -146,6 +146,116 @@ html body .others a { background: rgba(253,251,244,.7); }
 html body .disp .others { margin-top: 0; margin-bottom: 44px; }
 html body .others a[aria-current] { background: #8FB08A; border-color: #8FB08A; }
 </style>
+<style>/* Layout ajustado no Canva: regras comuns, depois celular e computador */
+html body .gal figure.rep { display: none; }
+.head .lede.ficha b { display: block; font-weight: 700; }
+.head .lede.ficha span { display: block; font-size: .85em; }
+.completo .cw, .completo-t { display: none; }
+.completo { margin-top: 26px; }
+html body .facts { display: block !important; margin: 0 !important; padding: 0 16px !important; }
+html body .facts ul { display: block; }
+html body .facts li { display: block !important; padding: 0 !important; margin: 0 0 9px; font-size: 13.7px !important; line-height: 1.5 !important; color: var(--olive) !important; }
+html body .facts li svg { display: none; }
+html body .facts li::before { display: inline !important; content: "• " !important; position: static; width: auto; height: auto; background: none; }
+.mob { display: block; color: var(--olive); margin-top: 34px; }
+.gal2 { display: none !important; }
+html body #l-prat, html body .disp .sub { display: none !important; }
+html body .disp > .wrap { display: flex; flex-direction: column; }
+html body .disp .fim { order: 1; margin: 0; }
+html body .disp .duvidas { order: 2; margin-top: 40px; }
+html body .disp .others a:not([aria-current]) { background: transparent !important; border: 1px solid #8FB08A !important; color: #6A7444 !important; }
+.info { position: relative; isolation: isolate; text-align: center; margin: 0 -8px; padding: 48px 32px 56px; font-weight: 700; font-style: italic; font-size: 15px; line-height: 1.55; }
+.info::before { content: ""; position: absolute; z-index: -1; inset: 0; background: url(assets/gv-papel-info.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 8px 12px rgba(90,70,35,.18)); }
+.info small { display: block; font-weight: 400; font-size: 11px; line-height: 1.45; }
+.info .info-t { font-style: normal; font-size: 12.3px; letter-spacing: .27em; text-transform: uppercase; margin-bottom: 12px; }
+.info-h { display: grid; grid-template-columns: auto 100px; gap: 12px; justify-content: center; align-items: center; text-align: left; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid var(--olive); }
+.info .info-fl { position: absolute; width: 112px; top: -4px; left: -2px; pointer-events: none; }
+.info .info-t { padding-left: 46px; }
+.extras-t { margin: 26px 16px 4px; font-size: 13.7px; line-height: 1.7; }
+.extras { margin: 0 16px; padding-left: 20px; font-size: 13.7px; font-weight: 700; line-height: 1.7; }
+.extras span { font-weight: 400; }
+.preco { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 18px 12px 8px; }
+.preco p { margin-right: 4px; }
+.preco img { width: 140px; min-width: 0; transform: scaleX(-1); }
+.preco p { font-size: 13.7px; line-height: 1.7; white-space: nowrap; }
+.preco b { display: block; font-weight: 400; font-size: 21.7px; }
+html body #mob-form form.bar { background: #F7F1DE !important; margin: 0; }
+html body #mob-form form.bar .f { background: #FBF8EE !important; border: 1px solid rgba(106,116,68,.25) !important; border-radius: 12px !important; padding: 6px 10px; }
+html body #mob-form form.bar button.btn { background: #FBF8EE !important; }
+html body #mob-form form.bar button.btn:active { background: #D6A9AC !important; }
+#mob-form .res { margin-top: 16px; }
+html body .gal { grid-template-columns: 1fr 1fr !important; gap: 16px 12px !important; margin: 0 2px; }
+html body .gal figure { filter: none; }
+html body .gal figure img { clip-path: none !important; width: 100%; }
+html body .gal figure.rep { display: block; }
+html body .gal figure:nth-child(1), html body .gal figure:nth-child(4), html body .gal figure:nth-child(9) { grid-column: 1 / -1; }
+html body .gal figure:nth-child(1) img, html body .gal figure:nth-child(4) img, html body .gal figure:nth-child(9) img { aspect-ratio: 35 / 24; object-fit: cover; }
+html body .gal figure:not(:nth-child(1)):not(:nth-child(4)):not(:nth-child(9)) img { aspect-ratio: 169 / 210; object-fit: cover; }
+@media (max-width: 700px) {
+  .head { padding: 58px 0 0 !important; gap: 0 !important; }
+  html body .head h1 { font-size: 34px !important; margin: 6px 0 24px !important; }
+  .head .l-aq { margin: 0 -3px; width: calc(100% + 6px); }
+  .head .lede.ficha { position: relative; z-index: 2; margin: -44px auto 26px !important; max-width: 342px; padding: 48px 24px 28px !important; font-size: 15px !important; line-height: 1.85 !important; }
+  .head .lede.ficha span { font-size: 12.7px; }
+  html body .disp { padding-top: 14px; margin-top: 0 !important; }
+  html body .disp .others { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin-bottom: 2px; }
+  html body .disp .others a { display: flex; align-items: center; justify-content: center; text-align: center; padding: 7px 8px; font-size: 11.5px; line-height: 1.35; border-radius: 14px; }
+}
+@media (min-width: 701px) {
+  .head { max-width: 480px; margin-left: auto; margin-right: auto; padding-bottom: 0 !important; }
+  .head .l-aq { max-width: 100%; margin: 18px 0 0; }
+  .head .lede.ficha { margin: -56px auto 34px !important; max-width: 454px; padding: 62px 32px 30px !important; font-size: 1.1rem !important; z-index: 2; }
+  .head .lede.ficha span { font-size: .9rem; margin-top: 4px; }
+  html body .gal { max-width: 700px; margin: 0 auto !important; gap: 18px !important; }
+  .completo { display: block !important; margin-top: 52px !important; }
+  html body .facts { column-count: 3; column-gap: 34px; }
+  html body .facts ul { display: contents; }
+  html body .facts li { break-inside: avoid; font-size: 1.02rem !important; }
+  .mob { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 56px; align-items: center; margin-top: 56px; }
+  .info { grid-column: 1; grid-row: 1 / span 2; margin: 0; padding: 74px 50px 82px; font-size: 18px; }
+  .info small { font-size: 13px; }
+  .info .info-t { font-size: 14px; }
+  .info-h { grid-template-columns: auto 130px; gap: 18px; }
+  .info .info-fl { width: 140px; top: 4px; left: 6px; }
+  .extras-t { grid-column: 2; grid-row: 1; align-self: end; margin: 0 0 8px; font-size: 1.15rem; }
+  .extras { grid-column: 2; grid-row: 2; align-self: start; margin: 0; font-size: 1.05rem; line-height: 2; }
+  .preco { grid-column: 1 / -1; justify-content: flex-end; gap: 26px; margin: -34px 40px 10px 0; }
+  .preco img { width: 190px; }
+  .preco p { font-size: 1.05rem; }
+  .preco b { font-size: 2rem; }
+  #mob-form { grid-column: 1 / -1; }
+  html body #mob-form form.bar { border-radius: 26px; padding: 16px; column-gap: 10px; }
+  html body .disp { padding-top: 34px; margin-top: 0 !important; }
+  html body .disp .others { margin: 0 0 6px; }
+  html body .disp .duvidas { margin-top: 36px; }
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+  html body .facts { column-count: 2; }
+  .info { grid-column: 1 / -1; grid-row: auto; justify-self: center; width: 100%; max-width: 500px; }
+  .extras-t, .extras { grid-column: 1 / -1; grid-row: auto; justify-self: center; width: 100%; max-width: 460px; }
+  .extras-t { margin-top: 30px; }
+  .extras { padding-left: 22px; }
+  .preco { margin-top: 10px; }
+}
+/* Computador largo: capa à esquerda, primeira foto ao lado; as outras em linhas (1 grande + 2 menores, alternando) */
+@media (min-width: 1001px) {
+  main > section.wrap:first-child { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); grid-template-rows: auto repeat(4, 220px) 320px; column-gap: 18px; row-gap: 18px; }
+  main > section.wrap:first-child > * { grid-column: 1 / -1; min-width: 0; }
+  main > section.wrap:first-child > .head { grid-column: 1 / 4; grid-row: 1; justify-self: start; width: 100%; margin: 0 !important; }
+  html body #l-gal { display: contents; }
+  html body #l-gal figure { display: block; position: relative; min-height: 0; margin: 0; }
+  html body #l-gal figure img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+  html body #l-gal figure:nth-child(1) { grid-column: 4 / 7; grid-row: 1; margin: 176px 0 40px; }
+  html body #l-gal figure:nth-child(2) { grid-column: 5 / 7; grid-row: 2; }
+  html body #l-gal figure:nth-child(3) { grid-column: 1 / 5; grid-row: 2 / 4; }
+  html body #l-gal figure:nth-child(4) { grid-column: 5 / 7; grid-row: 3; }
+  html body #l-gal figure:nth-child(5) { grid-column: 1 / 3; grid-row: 4; }
+  html body #l-gal figure:nth-child(6) { grid-column: 1 / 3; grid-row: 5; }
+  html body #l-gal figure:nth-child(7) { grid-column: 1 / 4; grid-row: 6; }
+  html body #l-gal figure:nth-child(8) { grid-column: 4 / 7; grid-row: 6; }
+  html body #l-gal figure:nth-child(9) { grid-column: 3 / 7; grid-row: 4 / 6; }
+}
+</style>
 </head>
 <body{{BODYATTR}}>
 <header class="nav"><div class="wrap">
@@ -164,7 +274,21 @@ html body .others a[aria-current] { background: #8FB08A; border-color: #8FB08A; 
     </div>
     <div class="gal" id="l-gal"></div>
     <div class="completo"><div class="cw b1"></div><div class="cw g1"></div><div class="cw g2"></div><div class="completo-t"><h2 class="facts-t">Dias de Spa num Loft-Spa</h2><p class="facts-p">Nossos lofts são bem equipados. Eles têm tudo o que você precisa para um final de semana com conforto no mato</p></div>
-    <div class="facts"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2z"/><path d="M6 12V6a2 2 0 0 1 4 0"/><path d="M8 19l-1 2M16 19l1 2"/><circle cx="14" cy="7" r=".8"/><circle cx="17" cy="9" r=".8"/><circle cx="12.5" cy="9.5" r=".8"/></svg>Banheira interna Air Massage</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="11" rx="8" ry="2.5"/><path d="M4 11v5c0 1.7 3.6 3 8 3s8-1.3 8-3v-5"/><path d="M9 7c-1-1 1-2 0-3M13 7c-1-1 1-2 0-3M17 7c-1-1 1-2 0-3" /></svg>Ofurô externo privativo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13h16l-1.5 6h-13z"/><path d="M8 13V7a2 2 0 0 1 2-2M13 13V9"/><path d="M6 16c1.5-1 3 1 4.5 0s3 1 4.5 0 2-.5 3-.5"/></svg>Ofurô para escalda-pés</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="9" width="10" height="11" rx="2"/><path d="M8.5 9V6.5h7V9"/><path d="M12 17c-2 0-3-1.5-3-3 2 0 3 1 3 3zM12 17c2 0 3-1.5 3-3-2 0-3 1-3 3z"/></svg>Cosméticos artesanais</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20c0-9 5-15 15-16 0 9-5 15-14 15"/><path d="M5 20c3-5 6-8 10-10"/></svg>Matoterapia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="1"/><path d="M7 20v-7a5 5 0 0 1 10 0v7"/><path d="M12 18c-2 0-3-1.2-3-2.6 0-1.8 2-2.4 2-4.4 2 1 4 2.600 4 4.800 0 1.200-1 2.200-3 2.200z"/></svg>Lareira interna</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15c-2.500 0-4-1.500-4-3.500 0-2.500 2.500-3.500 2.500-6.500 3 1.500 5.500 3.500 5.500 6.500 0 2-1.500 3.500-4 3.500z"/><path d="M4 19l16-3M4 16l16 3"/></svg>Fogo de chão externo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12V6M12 9c-2 0-3-1-3-3 2 0 3 1 3 3zM12 11c2 0 3-1 3-3-2 0-3 1-3 3z"/><path d="M3 16c2-1.500 3.500 1.500 6 0s3.500 1.500 6 0 3.500 1.500 6 0M3 20c2-1.500 3.500 1.500 6 0s3.500 1.500 6 0 3.500 1.500 6 0"/></svg>Jardim com riacho</li></ul><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V8a3 3 0 0 1 3-3h2"/><path d="M20 20V8a3 3 0 0 0-3-3h-2"/><path d="M7 11h4l-1 2H8zM13 11h4l-1 2h-2z"/><path d="M9 16v1.500M7.500 16v1M10.500 16v1M15 16v1.500M13.500 16v1M16.500 16v1"/></svg>Chuveiro duplo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9.500h18M3 14.500h18M9 4v5.500M15 9.500v5M8 14.500V20M16 14.500V20"/></svg>Parede de pedras</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9c3-2 5 2 9 0s6 2 9 0M3 14c3-2 5 2 9 0s6 2 9 0"/></svg>Parede de terra</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h13v5a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/><path d="M17 12h2a2 2 0 0 1 0 4h-2"/><path d="M8 4c-1 1 1 2 0 3M12 4c-1 1 1 2 0 3"/></svg>Cozinha equipada</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8.500 20h7"/><path d="M8.300 7h7.400"/></svg>Área gourmet</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16a8 8 0 0 1-16 0z"/><path d="M8 17l-2 4M16 17l2 4"/><path d="M8 7c-1-1 1-2 0-3M12 7c-1-1 1-2 0-3M16 7c-1-1 1-2 0-3"/></svg>Churrasqueira</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>TV</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="4" height="16" rx=".8"/><rect x="9.500" y="6" width="4" height="14" rx=".8"/><path d="M15.500 7.500l3.500-1 2 12.500-3.500 1z"/></svg>BioBlioteca</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.500a14 14 0 0 1 18 0M6 13a9.500 9.500 0 0 1 12 0M9 16.500a5 5 0 0 1 6 0"/><circle cx="12" cy="20" r=".9"/></svg>Wi-fi (alta velocidade)</li></ul></div></div>
+    <div class="facts"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2z"/><path d="M6 12V6a2 2 0 0 1 4 0"/><path d="M8 19l-1 2M16 19l1 2"/><circle cx="14" cy="7" r=".8"/><circle cx="17" cy="9" r=".8"/><circle cx="12.5" cy="9.5" r=".8"/></svg>Banheira interna com air massage</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="11" rx="8" ry="2.5"/><path d="M4 11v5c0 1.7 3.6 3 8 3s8-1.3 8-3v-5"/><path d="M9 7c-1-1 1-2 0-3M13 7c-1-1 1-2 0-3M17 7c-1-1 1-2 0-3" /></svg>Ofurô externo aquecido e privativo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V8a3 3 0 0 1 3-3h2"/><path d="M20 20V8a3 3 0 0 0-3-3h-2"/><path d="M7 11h4l-1 2H8zM13 11h4l-1 2h-2z"/><path d="M9 16v1.500M7.500 16v1M10.500 16v1M15 16v1.500M13.500 16v1M16.500 16v1"/></svg>Chuveiro duplo &amp; jardim no banheiro</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13h16l-1.5 6h-13z"/><path d="M8 13V7a2 2 0 0 1 2-2M13 13V9"/><path d="M6 16c1.5-1 3 1 4.5 0s3 1 4.5 0 2-.5 3-.5"/></svg>Ofurô para escalda-pés</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="9" width="10" height="11" rx="2"/><path d="M8.5 9V6.5h7V9"/><path d="M12 17c-2 0-3-1.5-3-3 2 0 3 1 3 3zM12 17c2 0 3-1.5 3-3-2 0-3 1-3 3z"/></svg>Cosméticos artesanais premium</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="8" rx="2"/><path d="M6 10h12M8 16c0 2-1 2-1 4M12 16v4M16 16c0 2 1 2 1 4"/></svg>Ar condicionado &amp; Aquecedor</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="1"/><path d="M7 20v-7a5 5 0 0 1 10 0v7"/><path d="M12 18c-2 0-3-1.2-3-2.6 0-1.8 2-2.4 2-4.4 2 1 4 2.600 4 4.800 0 1.200-1 2.200-3 2.200z"/></svg>Lareira interna</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15c-2.500 0-4-1.500-4-3.500 0-2.500 2.500-3.500 2.500-6.500 3 1.500 5.500 3.500 5.500 6.500 0 2-1.500 3.500-4 3.500z"/><path d="M4 19l16-3M4 16l16 3"/></svg>Fogo de chão externo</li></ul><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h13v5a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/><path d="M17 12h2a2 2 0 0 1 0 4h-2"/><path d="M8 4c-1 1 1 2 0 3M12 4c-1 1 1 2 0 3"/></svg>Cozinha interna equipada</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8.500 20h7"/><path d="M8.300 7h7.400"/></svg>Área gourmet externa equipada</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16a8 8 0 0 1-16 0z"/><path d="M8 17l-2 4M16 17l2 4"/><path d="M8 7c-1-1 1-2 0-3M12 7c-1-1 1-2 0-3M16 7c-1-1 1-2 0-3"/></svg>Churrasqueira &amp; cervejeira</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M4 11v9M20 11v9M9 11v9M15 11v9M3 20h18M5 11l7-7 7 7"/></svg>Varandas &amp; decks</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12V6M12 9c-2 0-3-1-3-3 2 0 3 1 3 3zM12 11c2 0 3-1 3-3-2 0-3 1-3 3z"/><path d="M3 16c2-1.500 3.500 1.500 6 0s3.500 1.500 6 0 3.500 1.500 6 0M3 20c2-1.500 3.500 1.500 6 0s3.500 1.500 6 0 3.500 1.500 6 0"/></svg>Jardim com riacho no fundo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Smart TV</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.500a14 14 0 0 1 18 0M6 13a9.500 9.500 0 0 1 12 0M9 16.500a5 5 0 0 1 6 0"/><circle cx="12" cy="20" r=".9"/></svg>Wi-fi (alta velocidade)</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="4" height="16" rx=".8"/><rect x="9.500" y="6" width="4" height="14" rx=".8"/><path d="M15.500 7.500l3.500-1 2 12.500-3.500 1z"/></svg>BioBlioteca</li></ul></div></div>
+
+    <div class="mob">
+      <div class="info">
+        <img class="info-fl" src="assets/flor-trevo.webp" alt="" loading="lazy">
+        <p class="info-t">Informações úteis:</p>
+        <div class="info-h"><p>Check in: 15h<br>Check out: 12h</p><small>*horários flexíveis de acordo com a disponibilidade</small></div>
+        <p>Self checkin com senha<br>Estacionamento no local<br>Aceitamos PETs</p>
+        <small>*Taxa extra aplicável</small>
+      </div>
+      <p class="extras-t">Pergunte nossa equipe sobre os serviços extras:</p>
+      <ul class="extras"><li>Massagens</li><li>Customizações para ocasiões especiais</li><li>Personal chef <span>(vai até o seu loft)</span></li><li>Passeios guiados</li><li>Cestas de café da manhã</li></ul>
+      <div class="preco"><img src="assets/lofts-petalas-rosa.webp" alt="" loading="lazy"><p>Diárias a partir de:<b id="l-preco"></b></p></div>
+      <div id="mob-form"></div>
+    </div>
   </section>
 
   <div class="gal2"><figure><img width="542" height="642" src="assets/spa-foto-a.webp" alt="Matoterapia" loading="lazy"></figure><figure><img width="518" height="632" src="assets/spa-foto-b.webp" alt="Matoterapia" loading="lazy"></figure><figure><img width="498" height="640" src="assets/spa-foto-c.webp" alt="Matoterapia" loading="lazy"></figure><figure><img width="520" height="676" src="assets/spa-foto-d.webp" alt="Matoterapia" loading="lazy"></figure><figure><img width="340" height="475" src="assets/mata-rede.jpg" alt="Rede entre as árvores da mata" loading="lazy"></figure><figure><img width="340" height="453" src="assets/mata-troncos.webp" alt="Troncos na mata" loading="lazy"></figure></div>
@@ -193,11 +317,12 @@ html body .others a[aria-current] { background: #8FB08A; border-color: #8FB08A; 
   var K = window.KAA, $ = function (i) { return document.getElementById(i); };
   var q = document.body.getAttribute("data-loft") || new URLSearchParams(location.search).get("loft"); if (!K.LOFTS[q]) q = "1";
   var L = K.LOFTS[q];
-  $("l-nome").textContent = L.nome; $("l-titulo").textContent = L.nome.replace("Loft-Spa ", ""); $("l-texto").textContent = L.texto; $("l-ficha").textContent = ({"1": "Nosso loft-spa mais amplo, com mais de 130 m², área gourmet externa, ofurô aquecido e fogo de chão, tudo privativo.", "2": "São 110 m² com área gourmet externa, ofurô aquecido e fogo de chão privativos.", "3": "São 110 m² com área gourmet externa, ofurô aquecido e fogo de chão privativos."})[q]; $("l-prat").lastChild.textContent = " no " + L.nome;
+  $("l-nome").textContent = L.nome; $("l-titulo").textContent = L.nome.replace("Loft-Spa ", ""); $("l-texto").textContent = L.texto; $("l-prat").lastChild.textContent = " no " + L.nome;
 
-  $("l-gal").innerHTML = L.fotos.map(function (f) { return '<figure><img src="assets/' + f[0] + '" alt="' + f[1] + '" loading="lazy"></figure>'; }).join("");
+  if (!$("l-gal").children.length) $("l-gal").innerHTML = L.fotos.map(function (f) { return '<figure><img src="assets/' + f[0] + '" alt="' + f[1] + '" loading="lazy"></figure>'; }).join("");
   $("others").innerHTML = Object.keys(K.LOFTS).map(function (k) { return '<a href="' + K.LOFTS[k].slug + '.html"' + (k === q ? ' aria-current="page"' : '') + '>' + K.LOFTS[k].nome + '</a>'; }).join("");
   $("x-loft").value = q;
+  $("mob-form").append($("f"), $("res"));
   if (K.WHATSAPP) $("fale").href = "https://wa.me/" + K.WHATSAPP; else $("fale").removeAttribute("target");
   // datas sugeridas
   function iso(d) { return d.toISOString().slice(0, 10); }

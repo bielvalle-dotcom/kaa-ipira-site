@@ -28,6 +28,11 @@ SEO = {
     "3": ("Loft-Spa Kaápuchinha · para 2 hóspedes em Gonçalves, MG | Kaá Ipira",
           "Loft-spa para 2 hóspedes, com cama, bancada e poltronas num só ambiente, banheira Air Massage e ofurô privativo, na Serra da Mantiqueira, em Gonçalves (MG)."),
 }
+# Abertura de cada loft (frase em destaque, descrição) e diária inicial ("" = ainda não informada)
+FICHA = {"1": ("Nosso loft-spa mais amplo e completo.", "São mais de 200 m² de área privativa, com ampla vista para as montanhas e som relaxante de queda d'água do riacho."),
+         "2": ("O tempo de cuidar do amor.", "São 110 m² com área gourmet externa, ofurô aquecido e fogo de chão privativos."),
+         "3": ("O tempo de florescer juntos.", "São 110 m² com área gourmet externa, ofurô aquecido e fogo de chão privativos.")}
+PRECO = {"1": "R$ 1.250,00", "2": "R$ 1.100,00", "3": "R$ 1.100,00"}
 OG = {"1": "og-kaapim.jpg", "2": "og-kaamomila.jpg", "3": "og-kaapuchinha.jpg"}
 
 
@@ -269,7 +274,11 @@ def gerar():
         fig = ('\n      <figure class="l-aq"><img src="assets/%s" alt="Aquarela do %s" width="1100" height="877" loading="eager"></figure>' % (aq, a(L["nome"]))) if os.path.exists(os.path.join(SITE, "assets", aq)) else ""
         t = t.replace('<h1 id="l-titulo"></h1>', '<h1 id="l-titulo">%s</h1>%s' % (a(L["nome"].replace("Loft-Spa ", "")), fig))
         t = t.replace('<p class="lede" id="l-texto"></p>', '<p class="lede" id="l-texto">%s</p>' % a(L["texto"]))
+        t = t.replace('<p class="lede ficha" id="l-ficha"></p>', '<p class="lede ficha" id="l-ficha"><b>%s</b><span>%s</span></p>' % (FICHA[k][0], FICHA[k][1]))
+        t = t.replace('<b id="l-preco"></b>', '<b id="l-preco">%s</b>' % (PRECO[k] or "sob consulta"))
         gal = "".join('<figure><img src="assets/%s" alt="%s" loading="lazy"></figure>' % (f, a(alt)) for f, alt in L["fotos"])
+        # no celular a galeria segue o Canva: depois das 4 fotos, repete 2+3, 2+3 e 4 (escondidas no computador)
+        gal += "".join('<figure class="rep"><img src="assets/%s" alt="" loading="lazy"></figure>' % L["fotos"][i][0] for i in (1, 2, 1, 2, 3))
         t = t.replace('<div class="gal" id="l-gal"></div>', '<div class="gal" id="l-gal">%s</div>' % gal)
         t = t.replace('<br class="mbr"> no Loft-Spa</h2>', '<br class="mbr"> no %s</h2>' % a(L["nome"]))
         outros = "".join('<a href="%s.html"%s>%s</a>' % (o["slug"], ' aria-current="page"' if ok == k else "", a(o["nome"])) for ok, o in lofts.items())

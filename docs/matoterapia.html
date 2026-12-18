@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/logo-verde.webp">
 <link rel="preload" href="assets/fonts/playfair-display-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css?v=1">
-<link rel="stylesheet" href="assets/paginas.min.css?v=9415285e">
+<link rel="stylesheet" href="assets/paginas.min.css?v=5f78734c">
 <link rel="stylesheet" href="assets/menu.css?v=3">
 </head>
 <body>
@@ -125,6 +125,19 @@
 </div>
 <script>
 (function(){document.querySelectorAll('.car-track').forEach(function(t){var s=[].slice.call(t.children);function up(){var c=t.scrollLeft+t.clientWidth/2,best=0,d=1e9;s.forEach(function(e,i){var m=Math.abs(e.offsetLeft+e.offsetWidth/2-c);if(m<d){d=m;best=i}});s.forEach(function(e,i){e.classList.toggle('on',i===best)})}var c=t.querySelector('.car-capa');if(c){t.style.scrollBehavior='auto';t.scrollLeft=c.offsetLeft+c.offsetWidth/2-t.clientWidth/2;t.style.scrollBehavior=''}t.addEventListener('scroll',function(){requestAnimationFrame(up)},{passive:true});up()})})();
+</script>
+<script>
+/* computador: uma linha por ritual, com a aquarela (e o texto embaixo) num lado e o carrossel de fotos no outro */
+(function(){var mold=document.querySelector('.mt-mold');if(!mold)return;var box=document.createElement('div');box.className='md-linhas';
+document.querySelectorAll('.k-rito').forEach(function(r){var capa=r.querySelector('.car-capa'),row=document.createElement('article');row.className='md-row';
+row.innerHTML='<div class="md-aq"><div class="md-capa"></div></div><div class="md-car"><div class="md-track" tabindex="0"></div><button type="button" class="md-seta ant" aria-label="Foto anterior">&#8249;</button><button type="button" class="md-seta prox" aria-label="Próxima foto">&#8250;</button></div>';
+row.querySelector('.md-capa').innerHTML=capa.innerHTML;row.querySelector('.md-car').appendChild(r.querySelector('.k-card p').cloneNode(true));
+var t=row.querySelector('.md-track');r.querySelectorAll('.car-s:not(.car-capa) img').forEach(function(i){t.appendChild(i.cloneNode(true))});
+function vai(d){var passo=t.firstElementChild.offsetWidth+16,fim=t.scrollWidth-t.clientWidth,x=t.scrollLeft+d*passo;if(d>0&&t.scrollLeft>=fim-4)x=0;else if(d<0&&t.scrollLeft<=4)x=fim;t.scrollTo({left:x,behavior:'smooth'})}
+row.querySelector('.ant').onclick=function(){vai(-1)};row.querySelector('.prox').onclick=function(){vai(1)};box.appendChild(row)});
+var fim=document.createElement('div');fim.className='md-fim';fim.setAttribute('aria-hidden','true');
+mold.querySelectorAll('.mt-cam,.mt-bb,.mt-sentada').forEach(function(i){fim.appendChild(i.cloneNode(true))});
+mold.after(box,fim)})();
 </script>
 <script src="assets/disp.js?v=4"></script>
 <script src="assets/consulta.js?v=3"></script>
