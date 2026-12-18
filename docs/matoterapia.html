@@ -21,7 +21,7 @@
 <link rel="icon" href="assets/logo-verde.webp">
 <link rel="preload" href="assets/fonts/playfair-display-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css?v=1">
-<link rel="stylesheet" href="assets/paginas.min.css?v=07f6dedb">
+<link rel="stylesheet" href="assets/paginas.min.css?v=4d4e964b">
 <link rel="stylesheet" href="assets/menu.css?v=3">
 </head>
 <body>
@@ -134,7 +134,7 @@ row.innerHTML='<div class="md-aq"><div class="md-capa"></div></div><div class="m
 row.querySelector('.md-capa').innerHTML=capa.innerHTML;row.querySelector('.md-car').appendChild(r.querySelector('.k-card p').cloneNode(true));
 var t=row.querySelector('.md-track');r.querySelectorAll('.car-s:not(.car-capa) img').forEach(function(i){t.appendChild(i.cloneNode(true))});
 /* celular: primeiro item do carrossel é um bloco de papel com título, aquarela e texto; depois vêm as fotos */
-var bloco=document.createElement('div');bloco.className='md-bloco';bloco.append(capa.querySelector('h3').cloneNode(true),capa.querySelector('img').cloneNode(true),r.querySelector('.k-card p').cloneNode(true));t.prepend(bloco);
+var bloco=document.createElement('div');bloco.className='md-bloco';bloco.append(capa.querySelector('img').cloneNode(true),capa.querySelector('h3').cloneNode(true),r.querySelector('.k-card p').cloneNode(true));t.prepend(bloco);
 function vai(d){var passo=t.lastElementChild.offsetWidth+16,fim=t.scrollWidth-t.clientWidth,x=t.scrollLeft+d*passo;if(d>0&&t.scrollLeft>=fim-4)x=0;else if(d<0&&t.scrollLeft<=4)x=fim;t.scrollTo({left:x,behavior:'smooth'})}
 row.querySelector('.ant').onclick=function(){vai(-1)};row.querySelector('.prox').onclick=function(){vai(1)};box.appendChild(row)});
 var fim=document.createElement('div');fim.className='md-fim';fim.setAttribute('aria-hidden','true');
