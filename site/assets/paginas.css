@@ -2767,7 +2767,7 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
 @media (min-width: 761px) {
   .mato-pg .mt-mold { aspect-ratio: 1440 / 530; }
   .mato-pg .mt-mold :is(.mt-moldura, .mt-foto, .mt-card, .mt-cam, .mt-bb, .mt-sentada) { display: none !important; }
-  .mato-pg .md-linhas { display: flex; flex-direction: column; gap: 110px; position: relative; z-index: 0; max-width: 1440px; margin: 0 auto; padding: 190px 0 320px; }
+  .mato-pg .md-linhas { display: flex; flex-direction: column; gap: 46px; position: relative; z-index: 0; max-width: 1440px; margin: 0 auto; padding: 190px 0 320px; }
   /* duas folhas iguais: a de cima na frente; a de baixo, por trás, desce até a mulher sentada */
   .mato-pg .md-linhas::before, .mato-pg .md-linhas::after { content: ""; position: absolute; width: 84.5%; height: 60%; background: url(mato-folha.webp) center / 100% 100% no-repeat; }
   .mato-pg .md-linhas::before { z-index: -1; top: 0; left: 7%; }
@@ -2784,8 +2784,8 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   .md-row:nth-child(even) .md-aq { order: 2; }
   /* forma orgânica: as linhas vão alternando para a esquerda e para a direita */
   .md-row { position: relative; }
-  .md-row:nth-child(odd) { left: calc(-1 * min(6vw, 12vw - 76px)); }
-  .md-row:nth-child(even) { left: min(6vw, 12vw - 76px); }
+  .md-row:nth-child(odd) { left: -1.8%; }
+  .md-row:nth-child(even) { left: 1.8%; }
   .md-capa { display: flex; flex-direction: column; align-items: center; height: clamp(200px, 23vw, 290px); box-sizing: border-box; padding: 14px 12px 16px; background: #F3EEDC; clip-path: var(--wob-a); }
   .md-capa img { flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain; }
   .md-capa h3 { flex: none; margin: 8px 0 0; font: 400 1.05rem/1.3 var(--script); color: #6a7444; text-align: center; }
@@ -2798,4 +2798,13 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   .md-seta { position: absolute; top: calc(clamp(200px, 23vw, 290px) / 2 - 18px); width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(251,248,238,.94); color: #6a7444; font: 400 23px/1 var(--serif); cursor: pointer; box-shadow: 0 3px 10px rgba(50,60,35,.25); }
   .md-seta.ant { left: 10px; }
   .md-seta.prox { right: 10px; }
+}
+
+/* Gonçalves, computador: fila de fotos pequenas abaixo do texto e chamada antes da seção sobre a cidade */
+.gv-fila, .gv-conheca { display: none; }
+@media (min-width: 801px) {
+  html body main .gv-abre > .wrap > .gv-fila { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 14px; margin: 14px 0 44px; }
+  .gv-fila img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+  html body main section.gv-abre.gv-abre { height: auto !important; max-height: none !important; overflow: visible !important; padding-bottom: 48px !important; }
+  html body main .gv-fazer > .gv-conheca { display: block; margin: 0; padding: 0 0 34px; text-align: center; font: 400 1.9rem/1.3 var(--script); color: #6a7444; }
 }
