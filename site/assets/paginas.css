@@ -2537,3 +2537,15 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   html body:has(main .gv-abre) main > section.hero-p.gv-abre.gv-abre { background: #F3F0E0 !important; }
   html body:has(main .gv-abre) main > section.hero-p.gv-abre.gv-abre::before { display: none !important; }
 }
+
+/* Gonçalves no celular: a mulher sentada com as borboletas abre a página, logo acima do raminho e do título (maior) */
+@media (max-width: 800px) {
+  html body main .gv-mold .gv-intro img.gv-senta { display: block; position: static; order: -2; width: 62%; max-width: 250px; height: auto; margin: 14px auto -4px; transform: none; mix-blend-mode: multiply; z-index: 2; }
+  html body main .gv-mold .gv-intro .gv-vine { order: -1; }
+  html body main .gv-mold .gv-intro h2 { font-size: 27px !important; line-height: 1.25; }
+  html body main .gv-mold .gv-bf { display: block; z-index: 3; }
+  html body main .gv-mold .gv-bf.b1 { left: 8%; top: 30px; right: auto; width: 40px; }
+  html body main .gv-mold .gv-bf.b2 { left: auto; right: 9%; top: 18px; width: 38px; }
+  html body main .gv-mold .gv-bf.b3 { left: auto; right: 5%; top: 128px; width: 46px; }
+  html body main .gv-mold .gv-bf.b4 { left: 6%; top: 150px; right: auto; width: 42px; }
+}
