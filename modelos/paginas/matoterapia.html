@@ -101,10 +101,9 @@
 document.querySelectorAll('.k-rito').forEach(function(r){var capa=r.querySelector('.car-capa'),row=document.createElement('article');row.className='md-row';
 row.innerHTML='<div class="md-aq"><div class="md-capa"></div></div><div class="md-car"><div class="md-track" tabindex="0"></div><button type="button" class="md-seta ant" aria-label="Foto anterior">&#8249;</button><button type="button" class="md-seta prox" aria-label="Próxima foto">&#8250;</button></div>';
 row.querySelector('.md-capa').innerHTML=capa.innerHTML;row.querySelector('.md-car').appendChild(r.querySelector('.k-card p').cloneNode(true));
-/* celular: papel com título e texto; a aquarela é o primeiro item do carrossel */
-var cel=document.createElement('div');cel.className='md-cel';var papel=document.createElement('div');papel.className='md-papel';papel.append(capa.querySelector('h3').cloneNode(true),r.querySelector('.k-card p').cloneNode(true));cel.appendChild(papel);row.prepend(cel);
 var t=row.querySelector('.md-track');r.querySelectorAll('.car-s:not(.car-capa) img').forEach(function(i){t.appendChild(i.cloneNode(true))});
-var aqi=capa.querySelector('img').cloneNode(true);aqi.className='md-aqi';t.prepend(aqi);
+/* celular: primeiro item do carrossel é um bloco de papel com título, aquarela e texto; depois vêm as fotos */
+var bloco=document.createElement('div');bloco.className='md-bloco';bloco.append(capa.querySelector('h3').cloneNode(true),capa.querySelector('img').cloneNode(true),r.querySelector('.k-card p').cloneNode(true));t.prepend(bloco);
 function vai(d){var passo=t.lastElementChild.offsetWidth+16,fim=t.scrollWidth-t.clientWidth,x=t.scrollLeft+d*passo;if(d>0&&t.scrollLeft>=fim-4)x=0;else if(d<0&&t.scrollLeft<=4)x=fim;t.scrollTo({left:x,behavior:'smooth'})}
 row.querySelector('.ant').onclick=function(){vai(-1)};row.querySelector('.prox').onclick=function(){vai(1)};box.appendChild(row)});
 var fim=document.createElement('div');fim.className='md-fim';fim.setAttribute('aria-hidden','true');

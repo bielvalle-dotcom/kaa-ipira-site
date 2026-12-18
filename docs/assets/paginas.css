@@ -2763,7 +2763,7 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
 @media (min-width: 761px) { html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-tit p.lp-resto { color: #232b1e !important; opacity: 1 !important; } }
 
 /* Computador: Matoterapia com o casal e os textos no topo e, abaixo, uma linha por ritual (aquarela + carrossel de fotos, alternando os lados) */
-.md-linhas, .md-fim, .md-cel, html .md-track img.md-aqi { display: none; }
+.md-linhas, .md-fim, .md-cel, html .md-track .md-bloco { display: none; }
 @media (min-width: 761px) {
   .mato-pg .mt-mold { aspect-ratio: 1440 / 530; }
   .mato-pg .mt-mold :is(.mt-moldura, .mt-foto, .mt-card, .mt-cam, .mt-bb, .mt-sentada) { display: none !important; }
@@ -2831,24 +2831,22 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   .mato-pg .md-linhas::before { content: ""; position: absolute; z-index: -1; inset: 0 2px; opacity: .8; background-image: url(mato-folha.webp), url(mato-folha.webp), url(mato-folha.webp), url(mato-folha.webp); background-position: 0 0, 0 33.33%, 0 66.67%, 0 100%; background-size: 100% 32%; background-repeat: no-repeat; }
   .mato-pg .md-row { display: flex; flex-direction: column; gap: 12px; }
   .mato-pg .md-aq, .mato-pg .md-car > p { display: none; }
-  /* carrossel em cima, com a aquarela como primeira imagem; papel rasgado com título e texto embaixo */
-  .mato-pg .md-car { order: -1; }
-  .mato-pg .md-track img:not(.md-aqi) { height: 224px; }
-  .mato-pg .md-track img.md-aqi { display: block; flex-basis: 68%; width: 68%; height: 260px; object-position: center 45%; }
-  .mato-pg .md-row:nth-child(4) .md-track img.md-aqi { object-position: center 25%; }
-  .mato-pg .md-cel { display: block; position: relative; width: 68%; margin-top: -50px; }
-  .mato-pg .md-papel { position: relative; isolation: isolate; margin: 0; padding: 32px 11px 18px; text-align: center; }
-  .mato-pg .md-papel::before { content: ""; position: absolute; z-index: -1; inset: 0; background: url(gv-papel-abertura.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 8px 14px rgba(60,70,35,.16)); }
-  .mato-pg .md-cel h3 { margin: 0 0 4px; font: italic 700 .88rem/1.3 var(--serif); color: #6a7444; }
-  .mato-pg .md-cel p { margin: 0; max-width: none; font: italic 400 .76rem/1.55 var(--serif); color: #5d6640; text-align: center; }
+  /* um bloco só de papel (título, aquarela, texto), que desliza inteiro e dá lugar às fotos */
+  .mato-pg .md-track .md-bloco { display: block; flex: 0 0 68%; box-sizing: border-box; scroll-snap-align: start; position: relative; isolation: isolate; padding: 34px 11px 22px; text-align: center; }
+  .mato-pg .md-bloco::before { content: ""; position: absolute; z-index: -1; inset: 0; border: 0 solid transparent; border-image: url(gv-papel-abertura.webp) 90 0 40 0 fill / 34px 0 15px 0 stretch; }
+  .mato-pg .md-track .md-bloco img { display: block; width: 72%; height: auto; margin: 2px auto 8px; clip-path: var(--wob-a); }
+  .mato-pg .md-track .md-bloco h3 { margin: 0 0 6px; font: italic 700 .92rem/1.3 var(--serif); color: #6a7444; }
+  .mato-pg .md-bloco p { margin: 0; max-width: none; font: italic 400 .78rem/1.55 var(--serif); color: #5d6640; text-align: center; }
+  /* as fotos acompanham a altura do bloco */
+  .mato-pg .md-track > img { height: auto !important; align-self: stretch; contain: size; }
   /* ramo entre um ritual e outro */
   .mato-pg .md-row:not(:last-child)::after { content: ""; height: 26px; margin-top: 16px; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20220%2026%22%3E%3Cpath%20d%3D%22M3%2014C28%202%2050%2025%2080%2014S138%203%20168%2014s35%208%2049-3%22%20fill%3D%22none%22%20stroke%3D%22%238a9560%22%20stroke-width%3D%221.3%22%20stroke-linecap%3D%22round%22/%3E%3Cg%20fill%3D%22%238a9560%22%3E%3Cellipse%20cx%3D%2234%22%20cy%3D%228%22%20rx%3D%229%22%20ry%3D%223.2%22%20transform%3D%22rotate%28-28%2034%208%29%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2221%22%20rx%3D%229%22%20ry%3D%223.2%22%20transform%3D%22rotate%2824%2062%2021%29%22/%3E%3Cellipse%20cx%3D%2296%22%20cy%3D%228%22%20rx%3D%229%22%20ry%3D%223.2%22%20transform%3D%22rotate%28-26%2096%208%29%22/%3E%3Cellipse%20cx%3D%22128%22%20cy%3D%2220%22%20rx%3D%229%22%20ry%3D%223.2%22%20transform%3D%22rotate%2822%20128%2020%29%22/%3E%3Cellipse%20cx%3D%22160%22%20cy%3D%228%22%20rx%3D%229%22%20ry%3D%223.2%22%20transform%3D%22rotate%28-28%20160%208%29%22/%3E%3Cellipse%20cx%3D%22192%22%20cy%3D%2220%22%20rx%3D%229%22%20ry%3D%223.2%22%20transform%3D%22rotate%2820%20192%2020%29%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2213.5%22%20r%3D%222.4%22/%3E%3C/g%3E%3C/svg%3E") center / 190px 100% no-repeat; }
   .mato-pg .md-car { position: relative; min-width: 0; }
-  .mato-pg .md-track { display: flex; gap: 8px; align-items: flex-start; height: 260px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .mato-pg .md-track { display: flex; gap: 8px; align-items: stretch; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .mato-pg .md-track::-webkit-scrollbar { display: none; }
   .mato-pg .md-track img { flex: 0 0 88%; width: 88%; height: 100%; object-fit: cover; scroll-snap-align: start; clip-path: var(--wob-a); }
   .mato-pg .md-track img:last-child { scroll-snap-align: end; }
-  .mato-pg .md-seta { position: absolute; top: 98px; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: rgba(251,248,238,.94); color: #6a7444; font: 400 19px/1 var(--serif); }
+  .mato-pg .md-seta { position: absolute; top: calc(50% - 14px); width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: rgba(251,248,238,.94); color: #6a7444; font: 400 19px/1 var(--serif); }
   .mato-pg .md-seta.ant { left: 6px; }
   .mato-pg .md-seta.prox { right: 6px; }
 
