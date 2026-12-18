@@ -109,9 +109,12 @@ def rodape_nav():
 
 
 def rodape_html():
-    return ('<footer><span class="lg">Kaá Ipira Vila Spa · Gonçalves, Minas Gerais</span>%s'
-            '<small class="rodape-leg"><span>Estrada do Sertão do Cantagalo, KM 7 · Gonçalves – MG</span>'
-            '<span>E-mail: <a href="mailto:reservas@kaaipira.com.br">reservas@kaaipira.com.br</a></span></small></footer>' % rodape_nav())
+    return ('<footer><div class="wrap">'
+            '<span class="rodape-logo"><img src="assets/logo-branca.webp" alt="Kaá Ipira" width="340" height="114"><span class="vila-f">Vila Spa</span></span>'
+            '<p class="tag">Onde o amor encontra o tempo do mato</p>%s'
+            '<small class="rodape-leg"><span>Kaá Ipira Matoterapia LTDA.</span><span>Estrada do Sertão do Cantagalo, KM 7. Gonçalves – MG</span>'
+            '<span>CNPJ: (a informar)</span>'
+            '<span>E-mail: <a href="mailto:reservas@kaaipira.com.br">reservas@kaaipira.com.br</a></span></small></div></footer>' % rodape_nav())
 
 
 def trocar_marcador(texto, nome, conteudo):
@@ -152,16 +155,15 @@ BASE_HTML = """<!doctype html>
 <script src="assets/lightbox.js?v=1" defer></script>
 <title>{TITLE}</title>
 {SEO}
-<link rel="icon" href="assets/logo-verde.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
-<link rel="stylesheet" href="assets/paginas.css?v=556">
-<link rel="stylesheet" href="assets/menu.css?v=2">
+<link rel="icon" href="assets/logo-verde.webp">
+<link rel="preload" href="assets/fonts/playfair-display-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=1">
+<link rel="stylesheet" href="assets/paginas.min.css?v={CSSV}">
+<link rel="stylesheet" href="assets/menu.css?v=3">
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <div class="nav-left"><!--MENU--><!--/MENU--><a class="logo" href="index.html" aria-label="Kaá Ipira Vila Spa, início"><img src="assets/logo-verde.png" alt="Kaá Ipira"><span class="vila-h">Vila Spa</span></a></div>
+  <div class="nav-left"><!--MENU--><!--/MENU--><a class="logo" href="index.html" aria-label="Kaá Ipira Vila Spa, início"><img src="assets/logo-verde.webp" alt="Kaá Ipira"><span class="vila-h">Vila Spa</span></a></div>
   <!--LINKS--><!--/LINKS-->
   <a class="btn" href="reservar.html">Reserve Já</a>
 </div></header>
@@ -225,14 +227,27 @@ def gerar_paginas_internas(lofts, amen):
             '<meta property="og:image" content="%sassets/%s">' % (BASE, meta.get("og", "og-home.jpg")),
             '<meta name="twitter:card" content="summary_large_image">',
         ] + ['<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False) for x in ld])
-        pagina = BASE_HTML.replace("{TITLE}", a(meta["title"])).replace("{SEO}", seo).replace("{CONTEUDO}", corpo)
+        pagina = BASE_HTML.replace("{TITLE}", a(meta["title"])).replace("{SEO}", seo).replace("{CONTEUDO}", corpo).replace("{CSSV}", CSSV)
         pagina = aplicar_marcadores(pagina)
         open(os.path.join(SITE, meta["path"]), "w", encoding="utf-8").write(pagina)
         gerados.append(meta["path"])
     return gerados
 
 
+def minificar_css():
+    """Escreve site/assets/paginas.min.css (sem comentários e espaços) e devolve um código de versão pelo conteúdo."""
+    import hashlib
+    css = open(os.path.join(SITE, "assets", "paginas.css"), encoding="utf-8").read()
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};,])\s*", r"\1", css).replace(";}", "}").strip()
+    open(os.path.join(SITE, "assets", "paginas.min.css"), "w", encoding="utf-8").write(css)
+    return hashlib.md5(css.encode("utf-8")).hexdigest()[:8]
+
+
 def gerar():
+    global CSSV
+    CSSV = minificar_css()
     lofts = ler_lofts()
     modelo = open(MODELO, encoding="utf-8").read()
     amen = amenidades(modelo)
@@ -264,13 +279,26 @@ def gerar():
 
     # sitemap e robots
     urls = [(BASE, "1.0")] + [(BASE + p, "0.9") for p in ("lofts.html", "matoterapia.html")] + [(BASE + L["slug"] + ".html", "0.8") for L in lofts.values()] + [(BASE + p, "0.6") for p in ("como-chegar.html", "perguntas-frequentes.html")]
+    import subprocess
+    def data_do_arquivo(url):
+        # data real: do último commit do arquivo; se tem mudança não salva, a de hoje
+        arq = "site/" + (url[len(BASE):] or "index.html")
+        try:
+            sujo = subprocess.run(["git", "status", "--porcelain", "--", arq], capture_output=True, text=True, cwd=os.path.dirname(os.path.abspath(__file__))).stdout.strip()
+            d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", arq], capture_output=True, text=True, cwd=os.path.dirname(os.path.abspath(__file__))).stdout.strip()
+            return HOJE if (sujo or not d) else d
+        except Exception:
+            return HOJE
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, p in urls:
-        sm.append("  <url><loc>%s</loc><lastmod>%s</lastmod><priority>%s</priority></url>" % (u, HOJE, p))
+        sm.append("  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (u, data_do_arquivo(u)))
     sm.append("</urlset>")
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm) + "\n")
-    open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8").write(
-        "User-agent: *\nAllow: /\nDisallow: /reservar.html\n\nSitemap: %ssitemap.xml\n" % BASE)
+    robots = "# Tudo liberado, inclusive os robôs de busca e de IA (a página de reserva fica fora do índice pela marcação noindex dela).\n"
+    for bot in ("*", "Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Google-Extended", "Applebot", "Applebot-Extended"):
+        robots += "User-agent: %s\nAllow: /\n\n" % bot
+    robots += "Sitemap: %ssitemap.xml\n" % BASE
+    open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8").write(robots)
     print("Geradas:", ", ".join([L["slug"] + ".html" for L in lofts.values()] + internas), "+ sitemap.xml, robots.txt")
 
 

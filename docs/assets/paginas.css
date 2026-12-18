@@ -1550,7 +1550,7 @@ body:has(.lofts-pg) .lofts-pg, body:has(.lofts-pg) .cta-band { background: #f4ef
   .mato-pg .k-ritos { padding-top: 22px; }
 }
 /* Chamada no estilo "Localizacao" de Goncalves e frase no tamanho dos titulos, de ponta a ponta */
-.mato-pg .k-metades h1.eyebrow { grid-column: 1 / -1; font-family: var(--serif); font-size: .72rem; line-height: 1.8; letter-spacing: .24em; text-transform: uppercase; color: var(--olive); }
+.mato-pg .k-metades :is(h1,p).eyebrow { grid-column: 1 / -1; font-family: var(--serif); font-size: .72rem; line-height: 1.8; letter-spacing: .24em; text-transform: uppercase; color: var(--olive); }
 .mato-pg .k-metades .k-frase { grid-column: 1 / -1; margin: -12px 0 0; text-align: center; text-wrap: balance; }
 @media (max-width: 700px) {
   .mato-pg .k-metades .k-frase { margin-top: -10px; }
@@ -1646,7 +1646,7 @@ html body:has(main .hero-p) main section.hero-p.gv-abre { background: linear-gra
 }
 /* Computador, todas as páginas: eyebrows com a mesma fonte dos que abrem os boxes de Gonçalves */
 @media (min-width: 801px) {
-  html body .eyebrow.eyebrow.eyebrow, html body .mato-pg .k-metades h1.eyebrow.eyebrow { font-family: var(--serif) !important; font-size: 1rem !important; font-weight: 700 !important; letter-spacing: .02em !important; text-transform: uppercase !important; color: #4d5a26 !important; }
+  html body .eyebrow.eyebrow.eyebrow, html body .mato-pg .k-metades :is(h1,p).eyebrow.eyebrow { font-family: var(--serif) !important; font-size: 1rem !important; font-weight: 700 !important; letter-spacing: .02em !important; text-transform: uppercase !important; color: #4d5a26 !important; }
 }
 /* Matoterapia no computador: abertura toda bege, verde suave a partir do fim do texto (como em Gonçalves) */
 @media (min-width: 801px) {
@@ -1799,7 +1799,7 @@ html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { overflow: hidde
 /* computador, design novo do Canva (2026-12-15): fundo aquarelado de montanhas, foto menor, texto de Gonçalves à esquerda, mulher ao lado, mapa com a frase em cima */
 .gv-bf.b4 { display: none; }
 @media (min-width: 801px) {
-  html body:has(main .hero-p) main { --k0: calc(min(100vw, 1440px) / 1440); background: #F3F0E0 url(gv-fundo-aquarela7.jpg) no-repeat !important; background-size: min(100%, 1440px) auto !important; background-position: center calc(-90 * var(--k0)) !important; }
+  html body:has(main .hero-p) main { --k0: calc(min(100vw, 1440px) / 1440); background: #F3F0E0 url(gv-fundo-aquarela7.webp) no-repeat !important; background-size: min(100%, 1440px) auto !important; background-position: center calc(-90 * var(--k0)) !important; }
   html body:has(main .hero-p) main section.hero-p.gv-abre.gv-abre { background: none !important; box-sizing: border-box; height: calc(690 * var(--k0)); padding: calc(50 * var(--k0)) 0 0 !important; }
   html body:has(main .gv-abre) main .gv-abre .wrap { max-width: none; width: calc(922 * var(--k0)); margin: 0 0 0 calc(50% - 510 * var(--k0)); padding: 0; grid-template-columns: calc(440 * var(--k0)) calc(430 * var(--k0)); gap: calc(43 * var(--k0)) calc(52 * var(--k0)); }
   .gv-abre .gv-lado .gv-foto-pc { align-self: start; height: calc(627 * var(--k0)); min-height: 0; object-position: 55% 50%; box-shadow: none; }
@@ -1932,7 +1932,7 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 /* Gonçalves (computador): começo sem fundo; as montanhas entram na altura do meio do texto inicial */
 @media (min-width: 801px) {
   html body:has(main .gv-abre) main {
-    background-image: linear-gradient(to bottom, #F3F0E0 0, #F3F0E0 calc(170 * var(--k0)), rgba(243,240,224,0) calc(300 * var(--k0))), url("gv-fundo-aquarela7.jpg") !important;
+    background-image: linear-gradient(to bottom, #F3F0E0 0, #F3F0E0 calc(170 * var(--k0)), rgba(243,240,224,0) calc(300 * var(--k0))), url("gv-fundo-aquarela7.webp") !important;
     background-size: 100% 100%, min(100%, 1440px) auto !important;
     background-position: 0 0, center calc(-740 * var(--k0)) !important;
     background-repeat: no-repeat, no-repeat !important;
@@ -1949,7 +1949,7 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 /* Gonçalves (computador): montanhas descem até o fim do quadro do mapa e somem suave no bege; a abertura fica no bege */
 @media (min-width: 801px) {
   html body:has(main .gv-abre) main {
-    background-image: linear-gradient(to bottom, #F3F0E0 0, #F3F0E0 calc(170 * var(--k0)), rgba(243,240,224,0) calc(300 * var(--k0)), rgba(243,240,224,0) calc(2230 * var(--k0)), #F3F0E0 calc(2437 * var(--k0))), url("gv-fundo-aquarela7.jpg") !important;
+    background-image: linear-gradient(to bottom, #F3F0E0 0, #F3F0E0 calc(170 * var(--k0)), rgba(243,240,224,0) calc(300 * var(--k0)), rgba(243,240,224,0) calc(2230 * var(--k0)), #F3F0E0 calc(2437 * var(--k0))), url("gv-fundo-aquarela7.webp") !important;
     background-size: 100% 100%, calc(1440 * var(--k0)) calc(4026 * var(--k0)) !important;
     background-position: 0 0, center calc(-929 * var(--k0)) !important;
   }
@@ -1977,7 +1977,7 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
     background-size: 100% 100%, calc(1555 * var(--k0)) calc(4348 * var(--k0)) !important;
     background-position: 0 0, calc(50% + 36 * var(--k0)) calc(-1029 * var(--k0)) !important;
   }
-  .gv-mold .gv-quadro::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url("gv-papel-textura.webp") 0 0 / calc(300 * var(--k)) auto repeat; mix-blend-mode: multiply; opacity: .38; -webkit-mask: url("gv-quadro-claro2.webp") center / 100% 100% no-repeat; mask: url("gv-quadro-claro2.webp") center / 100% 100% no-repeat; }
+  .gv-mold .gv-quadro::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: url("gv-papel-textura.webp") 0 0 / calc(300 * var(--k)) auto repeat; mix-blend-mode: multiply; opacity: .38; -webkit-mask: url("gv-quadro-claro2-c.webp") center / 100% 100% no-repeat; mask: url("gv-quadro-claro2-c.webp") center / 100% 100% no-repeat; }
   .gv-mold .gv-quadro > .gv-grade { position: relative; z-index: 1; }
 }
 
@@ -2081,7 +2081,7 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 
 /* Lofts, computador: folha de papel antigo atrás do título e do texto da abertura, como uma página arrancada do livro */
 @media (min-width: 761px) {
-  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { display: block !important; content: ""; position: absolute; z-index: -1; left: -38px; top: -30px; width: calc(var(--tw, 382px) + 76px); height: calc(100% + 50px); background: url("gv-papel-folha2.webp") center / 100% 100% no-repeat; transform: rotate(-1.6deg); filter: drop-shadow(0 8px 14px rgba(90, 70, 30, .16)); pointer-events: none; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { display: block !important; content: ""; position: absolute; z-index: -1; left: -38px; top: -30px; width: calc(var(--tw, 382px) + 76px); height: calc(100% + 50px); background: url("gv-papel-bege.webp?v=1") center / 100% 100% no-repeat; transform: rotate(-1.6deg); filter: drop-shadow(0 8px 14px rgba(90, 70, 30, .16)); pointer-events: none; }
 }
 @media (min-width: 761px) {
   html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { top: -20px; height: calc(100% + 40px); opacity: .92; }
@@ -2109,7 +2109,7 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 
 /* Lofts, computador: design novo do Canva (fundo creme com três manchas de aquarela; rodapé na ordem do Canva) */
 @media (min-width: 761px) {
-  html body:has(.lofts-pg) { background: #f5f0e1 url("lofts-fundo-canva.webp?v=3") center top / 1440px 1704px no-repeat !important; }
+  html body:has(.lofts-pg) { background: #f5f0e1 url("lofts-fundo-canva-bege.webp?v=1") center top / 1440px 1704px no-repeat !important; }
   html body:has(.lofts-pg) section.lofts-pg > .wrap::before, html body:has(.lofts-pg) section.lofts-pg > .wrap::after { display: none !important; }
   html body:has(.lofts-pg) section.lofts-pg .lp-pergunta .lp-vine-m { order: -1 !important; margin: 96px auto -4px !important; width: 156px !important; height: 19px !important; opacity: 1 !important; color: var(--olive); }
   html body:has(.lofts-pg) section.lofts-pg .lp-pergunta { margin-bottom: 0; }
@@ -2152,7 +2152,7 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
   html body:has(.lofts-pg) section.lofts-pg .lp-jardim::after {
     content: ""; position: absolute; z-index: 5; pointer-events: none;
     left: var(--ox, 6px); top: var(--oy, 21px); width: 992px; height: 220px;
-    background: url("lofts-jardim-2x.png?v=2") 0 0 / 992px 220px no-repeat;
+    background: url("lofts-jardim-2x.webp?v=2") 0 0 / 992px 220px no-repeat;
   }
 }
 
@@ -2178,7 +2178,7 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 @media (min-width: 801px) {
   html body:has(main .gv-abre) main {
     background-color: #F3F0E0 !important;
-    background-image: url("gv-fundo-canva2.webp") !important;
+    background-image: url("gv-fundo-canva2.webp?v=2") !important;
     background-size: calc(1440 * var(--k0)) auto !important;
     background-position: center calc(190 * var(--k0)) !important;
     background-repeat: no-repeat !important;
@@ -2205,3 +2205,276 @@ main:has(.faq)::before { content: ""; position: absolute; inset: 0 0 auto 0; hei
 
 /* Gonçalves (computador): três fotos provisórias no lugar dos quadros "Foto 1/2/3" */
 .gv-minis img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 4px; }
+
+/* ===== Gonçalves no celular, igual ao design do computador (2026-12-17) ===== */
+.gv-fim-cel { display: contents; }
+@media (max-width: 800px) {
+  /* fundo: bege com a aquarela de montanhas atrás da abertura; faixa invertida atrás do mapa */
+  html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer { background: #F3F0E0 !important; position: relative; }
+  html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 640px; background: url("gv-fundo-canva2.webp?v=2") center top / 150% auto no-repeat; opacity: .9; pointer-events: none; z-index: 0; -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
+  .gv-mold { position: relative; z-index: 1; }
+  .gv-mold .gv-bf.b1 { content: url("borb-amarela-a.webp"); object-fit: contain; }
+  /* papel de flores some: o jardim e a aquarela já abrem a seção */
+  .gv-papel { display: none; }
+  .gv-mold .gv-intro { padding-bottom: 26px; }
+  /* cartões: papel claro com moldura bege, como no computador */
+  .gv-quadro { background: #F4EEE0; border-image-source: url(gv-moldura-cel-bege.webp); }
+  /* mapa, guia e flor dentro de um cartão de moldura bege */
+  .gv-fim-cel { display: flex; flex-direction: column; align-items: center; gap: 14px; margin: 8px 6px 34px; padding: 22px 18px 24px; background: #F4EEE0; background-clip: padding-box; border-style: solid; border-color: transparent; border-width: 16px 14px 18px 22px; border-image: url(gv-moldura-cel-bege.webp) 88 72 86 190 / 16px 14px 18px 22px round; position: relative; }
+  .gv-fim-cel .gv-mapa-cel { width: 100%; padding: 0; margin: 0; }
+  .gv-fim-cel .mapa-w { display: flex; flex-direction: column-reverse; gap: 10px; align-items: center; }
+  .gv-fim-cel .gv-legenda { font-style: italic; text-align: center; margin: 0; font-size: .98rem; line-height: 1.35; text-wrap: balance; }
+  .gv-fim-cel .gv-mapa-cel .mapa { background: #B5DCBB; width: 100%; }
+  .gv-fim-cel .gv-arte-flor { display: block; position: static; width: 74px; height: auto; margin: 0; }
+  .gv-fim-cel .gv-guia { display: block; text-align: center; margin: 0; font-style: italic; font-size: .98rem; line-height: 1.35; text-wrap: balance; }
+  .gv-fim-cel .gv-arte-cartas { display: block; position: static; width: 78%; max-width: 280px; height: auto; margin: 0; }
+  .gv-pc-so { display: inline; }
+}
+@media (max-width: 800px) {
+  .gv-fim-cel .gv-arte-flor { order: 1; }
+  .gv-fim-cel .gv-guia { order: 2; }
+  .gv-fim-cel .gv-arte-cartas { order: 3; }
+  .gv-fim-cel .gv-mapa-btn { display: block; order: -1; align-self: center; padding: 5px 16px; font-size: .78rem; line-height: 1.2; letter-spacing: .02em; color: #3f5a3a; background: #CFE6CC; border-radius: 999px; text-decoration: none; }
+}
+@media (max-width: 800px) {
+  html body:has(main .hero-p) main section.sec.gv-fazer.gv-fazer::before { opacity: .55; }
+  .gv-fim-cel .gv-arte-flor { width: 62px; margin: -12px 0 -14px; }
+  .gv-abre .gv-minis { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; width: 100%; margin: 6px 0 0; height: auto; }
+  .gv-abre .gv-minis img { aspect-ratio: 1 / 1; height: auto; }
+}
+/* computador: título e texto de "O que fazer" com o mesmo tamanho das outras páginas, centralizados */
+@media (min-width: 801px) {
+  .gv-mold .gv-intro h2 { font-size: calc(27 * var(--k)) !important; line-height: 1.3; }
+  .gv-mold .gv-intro p.gv-linhas { font-size: calc(15.6 * var(--k)) !important; line-height: 1.85; text-align: center; text-align-last: center; }
+}
+
+/* Lofts, computador: título e texto do cartão com o mesmo tamanho das outras páginas, centralizados no box */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .lp-d-tit1 { font-size: 27px; line-height: 1.3; letter-spacing: 0; text-align: center; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit { justify-content: center; margin-left: 0; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1, html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 p { font-size: 15.6px !important; line-height: 1.85 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1, html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 > .lp-p1a { text-align: center; text-align-last: center; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit { display: block; width: 100%; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .lp-d-tit1 { width: 100%; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit { width: 396px; margin-left: 56px; }
+}
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit .lp-d-tit1 { font-size: 23px; }
+}
+/* Gonçalves (computador): vinha, título e borboleta um pouco abaixo; texto desce para dentro do fundo de montanhas */
+@media (min-width: 801px) {
+  .gv-mold .gv-intro .gv-vine { top: calc(67 * var(--k)); }
+  .gv-mold .gv-intro h2 { top: calc(109 * var(--k)); }
+  .gv-mold .gv-bf.b1 { top: calc(40 * var(--k)); }
+  .gv-mold .gv-intro p.gv-linhas { top: calc(252 * var(--k)); }
+}
+@media (min-width: 801px) { .gv-mold .gv-bf.b2 { left: calc(600 * var(--k)); top: calc(392 * var(--k)); } }
+/* Lofts, computador: cartão um pouco mais à esquerda e mais baixo menor */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { left: -14px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { height: 238px; }
+}
+/* Lofts, computador: cartão mais baixo em cima (a montanha azul aparece mais) e acima do jardim, para a borda de baixo ficar rasgada */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { z-index: 2 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { top: 72px; height: 226px; z-index: -1; }
+}
+/* Gonçalves (computador): título mais embaixo e texto um pouco mais alto */
+@media (min-width: 801px) {
+  .gv-mold .gv-intro h2 { top: calc(151 * var(--k)); }
+  .gv-mold .gv-intro p.gv-linhas { top: calc(215 * var(--k)); }
+}
+/* Lofts, computador: título e texto do cartão um pouco mais para baixo, cartão menor; frase de baixo entre o jardim e os cards */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit { position: relative; top: 14px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 { margin-top: 14px; margin-bottom: -14px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { left: 42px; width: calc(var(--tw, 382px) + 28px); top: 72px; height: 214px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit p.lp-resto { position: relative; z-index: 3; top: 22px; }
+}
+/* Lofts, computador: jardim um pouco mais alto; mais espaço entre o jardim, a frase e os cards */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit p.lp-resto { top: 42px; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap > .cards-area { margin-top: 64px !important; }
+}
+/* Gonçalves (computador): vinha e borboleta junto, mais perto do título; texto da largura exata do título */
+@media (min-width: 801px) {
+  .gv-mold .gv-intro .gv-vine { top: calc(108 * var(--k)); }
+  .gv-mold .gv-bf.b1 { left: calc(652 * var(--k)); top: calc(78 * var(--k)); }
+  .gv-mold .gv-intro p.gv-linhas { left: calc(392 * var(--k)); width: calc(318 * var(--k)); top: calc(200 * var(--k)); text-align: justify; text-align-last: center; }
+}
+/* Lofts, computador: folha do cartão reta; frase "Três Lofts-spa" menor e do tamanho do formulário; bloco com o formulário mais perto dos cards */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { transform: none; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap > .lp-pergunta .lp-corpo { font-size: min(20.8px, -1.46341px + 2.43902vw) !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-pergunta { margin-top: -36px !important; }
+}
+
+/* ===== Matoterapia · desktop · refeita a partir do design do Canva (1440 de base) ===== */
+.mato-pg .mt-mold { display: none; }
+@media (min-width: 761px) {
+  .mato-pg > section { display: none !important; }
+  .mato-pg .mt-mold { display: block; position: relative; container-type: inline-size; width: min(1440px, 100%); margin: 0 auto; aspect-ratio: 1440 / 2790; overflow: hidden; }
+  .mt-mold > * { --k: calc(100cqi / 1440); position: absolute; margin: 0; }
+  .mt-mold .mt-moldura { left: calc(120 * var(--k)); top: calc(414 * var(--k)); width: calc(1296 * var(--k)); height: auto; z-index: 0; }
+  .mt-mold .mt-t1 { left: calc(414.7 * var(--k)); top: calc(60 * var(--k)); width: calc(451 * var(--k)); text-align: center; z-index: 2; }
+  .mt-mold .mt-t1 :is(h1,p).eyebrow { margin: 0; font: 400 calc(16 * var(--k))/1.593 var(--serif); letter-spacing: .01em; text-transform: uppercase; color: #4d5a26; }
+  .mt-mold .mt-t1 h2 { margin: 0; font: 400 calc(27 * var(--k))/1.593 var(--script); letter-spacing: .019em; color: #6a7444; }
+  .mt-mold .mt-t2 { left: calc(407 * var(--k)); top: calc(279 * var(--k)); width: calc(458.6 * var(--k)); text-align: center; font: 400 calc(25.67 * var(--k))/1.185 var(--script); letter-spacing: .019em; color: #6a7444; z-index: 2; }
+  .mt-mold p { font: 400 calc(15.6 * var(--k))/1.795 var(--serif); letter-spacing: .031em; color: #232b1e; z-index: 2; }
+  .mt-mold .mt-p1 { left: calc(414.7 * var(--k)); top: calc(131 * var(--k)); width: calc(447.7 * var(--k)); text-align: justify; }
+  .mt-mold .mt-p2 { left: calc(407 * var(--k)); top: calc(350.6 * var(--k)); width: calc(458.6 * var(--k)); text-align: justify; }
+  .mt-mold .mt-casal { left: calc(893 * var(--k)); top: calc(90.6 * var(--k)); width: calc(314.3 * var(--k)); height: auto; z-index: 1; }
+  .mt-mold .mt-foto { object-fit: cover; z-index: 1; display: block; }
+  .mt-mold .f1 { left: calc(274 * var(--k)); top: calc(812 * var(--k)); width: calc(452 * var(--k)); height: calc(316 * var(--k)); }
+  .mt-mold .f2 { left: calc(814 * var(--k)); top: calc(600 * var(--k)); width: calc(412 * var(--k)); height: calc(440 * var(--k)); }
+  .mt-mold .f3 { left: calc(298 * var(--k)); top: calc(1476 * var(--k)); width: calc(392 * var(--k)); height: calc(420 * var(--k)); }
+  .mt-mold .f4 { left: calc(730 * var(--k)); top: calc(1318 * var(--k)); width: calc(520 * var(--k)); height: calc(358 * var(--k)); }
+  .mt-mold .mt-card { z-index: 3; background: rgba(246,241,222,.94); text-align: center; display: flex; flex-direction: column; align-items: center; padding: calc(24 * var(--k)) calc(16 * var(--k)) 0; box-sizing: border-box; }
+  .mt-mold .mt-card h3 { margin: 0 0 calc(12 * var(--k)); font: 400 calc(27 * var(--k))/1.3 var(--script); letter-spacing: .019em; color: #6a7444; }
+  .mt-mold .mt-card p { margin: 0; text-align: center; line-height: 1.7; }
+  .mt-mold .c1 { left: calc(303 * var(--k)); top: calc(1069 * var(--k)); width: calc(410 * var(--k)); height: calc(237 * var(--k)); }
+  .mt-mold .c2 { left: calc(847 * var(--k)); top: calc(1000 * var(--k)); width: calc(351 * var(--k)); height: calc(219 * var(--k)); }
+  .mt-mold .c3 { left: calc(318 * var(--k)); top: calc(1831 * var(--k)); width: calc(351 * var(--k)); height: calc(244 * var(--k)); }
+  .mt-mold .c4 { left: calc(769 * var(--k)); top: calc(1598 * var(--k)); width: calc(440 * var(--k)); height: calc(277 * var(--k)); }
+  .mt-mold .c4 h3 { font-size: calc(25 * var(--k)); }
+  .mt-mold .mt-cam { left: calc(573 * var(--k)); top: calc(2148 * var(--k)); width: calc(717 * var(--k)); height: auto; transform: rotate(-8.6deg); z-index: 1; pointer-events: none; }
+  .mt-mold .mt-bb { width: calc(46 * var(--k)); height: auto; z-index: 3; }
+  .mt-mold .mt-bb.b1 { left: calc(659 * var(--k)); top: calc(2169 * var(--k)); }
+  .mt-mold .mt-bb.b2 { left: calc(402 * var(--k)); top: calc(2127 * var(--k)); }
+  .mt-mold .mt-sentada { left: calc(228 * var(--k)); top: calc(2166 * var(--k)); width: calc(532 * var(--k)); height: auto; z-index: 2; }
+  .mt-mold .mt-cta { left: 50%; top: calc(2638 * var(--k)); transform: translateX(-50%); z-index: 3; white-space: nowrap; }
+}
+/* fundo bege liso (do Canva) em Matoterapia, Gonçalves e Perguntas; os Lofts mantêm o cenário de montanhas */
+html:has(main .hero-p) { background-color: #F2F0E1 !important; }
+html body:has(main .hero-p), html body:has(main .mato-pg) { background-color: #F2F0E1 !important; background-image: none !important; }
+html body:has(main .hero-p) main { background-image: none !important; background-color: transparent !important; }
+html body:has(main .hero-p) main::before, html body:has(main .hero-p) main::after { background-image: none !important; }
+/* fundo mais bege (menos claro) em Matoterapia, Gonçalves e Perguntas frequentes; caixas das perguntas também mais quentes */
+html:has(main .hero-p), html body:has(main .hero-p), html body:has(main .mato-pg) { background-color: #EAE4CB !important; }
+html body:has(main .hero-p) .faq details { background: rgba(244,239,219,.9) !important; }
+html body:has(main .hero-p) .faq details[open] { background: rgba(246,241,222,.96) !important; }
+/* Lofts: mesmo bege das outras páginas por trás do cenário */
+html:has(.lofts-pg) { background-color: #EAE4CB !important; }
+html body:has(.lofts-pg) { background-color: #EAE4CB !important; }
+/* Gonçalves, computador: todo o bloco (ilustração, textos e cards) menor, cabendo entre o logo e o botão Reserve Já */
+@media (min-width: 801px) {
+  html body main .gv-mold { width: min(88.4%, 1273px); position: relative; left: .5%; }
+}
+/* o texto do topo mantém o tamanho de antes (só a mulher e o bloco encolhem) */
+@media (min-width: 801px) {
+  html body main .gv-mold { --z: .884; }
+  html body main .gv-mold .gv-intro h2 { font-size: calc(27 * var(--k) / var(--z)) !important; width: calc(400 * var(--k) / var(--z)); left: calc((551 - 200 / var(--z)) * var(--k)); }
+  html body main .gv-mold .gv-intro p.gv-linhas { font-size: calc(15.6 * var(--k) / var(--z)) !important; width: calc(318 * var(--k) / var(--z)); left: calc((551 - 159 / var(--z)) * var(--k)); }
+}
+/* Lofts, computador: bloco do papel com título e texto mais para baixo, entre as flores roxas */
+@media (min-width: 761px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto { transform: none !important; z-index: auto !important; top: 26px; }
+  /* papel e textos acima do jardim; a casinha (taipa) fica atrás do jardim, como antes */
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto::before { z-index: 2 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto .lp-box-tit, html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto .lp-p1a { position: relative; z-index: 3; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-open .lp-intro .lp-texto .lp-taipa-m { z-index: 0 !important; }
+}
+
+/* casal: um pouco menor, com a cabeça inteira (arte original do Canva) */
+@media (min-width: 761px) { .mt-mold .mt-casal { left: calc(917 * var(--k)); top: calc(98 * var(--k)); width: calc(270 * var(--k)); } }
+
+/* Gonçalves, computador: manchas claras atrás da mulher e flores pequenas na frente do cartão, no pé dela */
+.gv-mc, .gv-pe { display: none; }
+@media (min-width: 801px) {
+  .gv-mold > .gv-mc { --k: calc(100cqi / 1440); display: block; position: absolute; z-index: 1; border-radius: 50%; filter: blur(16px); pointer-events: none; }
+  .gv-mold > .gv-mc1 { left: calc(590 * var(--k)); top: calc(100 * var(--k)); width: calc(680 * var(--k)); height: calc(500 * var(--k)); background: radial-gradient(closest-side, rgba(245,212,130,.75), rgba(245,212,130,0)); }
+  .gv-mold > .gv-mc2 { left: calc(560 * var(--k)); top: calc(300 * var(--k)); width: calc(620 * var(--k)); height: calc(300 * var(--k)); background: radial-gradient(closest-side, rgba(176,208,150,.18), rgba(176,208,150,0)); }
+  .gv-mold > .gv-pe { --k: calc(100cqi / 1440); display: block; position: absolute; z-index: 3; left: calc(640 * var(--k)); top: calc(432 * var(--k)); width: calc(520 * var(--k)); height: auto; pointer-events: none; opacity: .8; }
+}
+
+/* Matoterapia, computador: parte de baixo (moldura, fotos, cartões, ilustrações) um pouco menor */
+@media (min-width: 761px) {
+  .mt-mold { aspect-ratio: 1440 / 2500; }
+  .mt-mold .mt-moldura { left: calc(180 * var(--k)); top: calc(414 * var(--k)); width: calc(1166.4 * var(--k)); }
+  .mt-mold .f1 { left: calc(318.6 * var(--k)); top: calc(772.2 * var(--k)); width: calc(406.8 * var(--k)); height: calc(284.4 * var(--k)); }
+  .mt-mold .f2 { left: calc(804.6 * var(--k)); top: calc(581.4 * var(--k)); width: calc(370.8 * var(--k)); height: calc(396 * var(--k)); }
+  .mt-mold .f3 { left: calc(340.2 * var(--k)); top: calc(1369.8 * var(--k)); width: calc(352.8 * var(--k)); height: calc(378 * var(--k)); }
+  .mt-mold .f4 { left: calc(729 * var(--k)); top: calc(1227.6 * var(--k)); width: calc(468 * var(--k)); height: calc(322.2 * var(--k)); }
+  .mt-mold .c1 { left: calc(344.7 * var(--k)); top: calc(1003.5 * var(--k)); width: calc(369 * var(--k)); height: calc(213.3 * var(--k)); }
+  .mt-mold .c2 { left: calc(834.3 * var(--k)); top: calc(941.4 * var(--k)); width: calc(315.9 * var(--k)); height: calc(197.1 * var(--k)); }
+  .mt-mold .c3 { left: calc(358.2 * var(--k)); top: calc(1689.3 * var(--k)); width: calc(315.9 * var(--k)); height: calc(219.6 * var(--k)); }
+  .mt-mold .c4 { left: calc(764.1 * var(--k)); top: calc(1479.6 * var(--k)); width: calc(396 * var(--k)); height: calc(249.3 * var(--k)); }
+  .mt-mold .mt-cam { left: calc(587.7 * var(--k)); top: calc(1974.6 * var(--k)); width: calc(645.3 * var(--k)); }
+  .mt-mold .mt-bb { width: calc(41.4 * var(--k)); }
+  .mt-mold .mt-bb.b1 { left: calc(665.1 * var(--k)); top: calc(1993.5 * var(--k)); }
+  .mt-mold .mt-bb.b2 { left: calc(433.8 * var(--k)); top: calc(1955.7 * var(--k)); }
+  .mt-mold .mt-sentada { left: calc(277.2 * var(--k)); top: calc(1990.8 * var(--k)); width: calc(478.8 * var(--k)); }
+  .mt-mold .mt-card { padding: calc(21.6 * var(--k)) calc(14.4 * var(--k)) 0; }
+  .mt-mold .mt-card h3 { margin-bottom: calc(10.8 * var(--k)); font-size: calc(24.3 * var(--k)); }
+  .mt-mold .c4 h3 { font-size: calc(22.5 * var(--k)); }
+  .mt-mold .mt-card p { font-size: calc(14 * var(--k)); }
+  .mt-mold .mt-cta { top: calc(2415.6 * var(--k)); }
+}
+
+/* títulos de Gonçalves na mesma cor dos demais; eyebrows de Matoterapia e Dúvidas mais claros */
+html body main .gv-mold .gv-intro h2 { color: #6a7444 !important; }
+html body main .mt-mold .mt-t1 :is(h1,p).eyebrow, html body main .mato-pg .k-metades :is(h1,p).eyebrow { color: #7d8a57 !important; }
+html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebrow.eyebrow { color: #7d8a57 !important; }
+
+/* Matoterapia, computador: textos do topo um pouco mais para a esquerda, longe da aquarela */
+@media (min-width: 761px) {
+  .mt-mold .mt-t1 { left: calc(372 * var(--k)); }
+  .mt-mold .mt-p1 { left: calc(372 * var(--k)); }
+  .mt-mold .mt-t2 { left: calc(364 * var(--k)); }
+  .mt-mold .mt-p2 { left: calc(364 * var(--k)); }
+}
+
+/* Gonçalves, computador: borboleta do meio perto da mulher */
+@media (min-width: 801px) { html body main .gv-mold .gv-bf.b2 { left: calc(736 * var(--k)); top: calc(380 * var(--k)); } }
+
+/* Matoterapia, computador: formulário de reserva igual ao dos Lofts no lugar do botão */
+.mt-consulta { display: none; }
+@media (min-width: 761px) {
+  .mato-pg .mt-mold { aspect-ratio: 1440 / 2420; }
+  .mt-consulta { display: block; width: min(1080px, 92%); margin: 6px auto 70px; }
+  .mt-consulta .bres p { max-width: none; }
+}
+
+/* formulário de Matoterapia alinhado entre as linhas verdes (307 a 1257 na base de 1440) */
+@media (min-width: 761px) {
+  .mt-consulta { width: calc(950 / 1440 * 100%); max-width: 950px; margin: 6px 0 56px calc(307 / 1440 * 100%); }
+  .mt-consulta-nota { margin: 18px 0 0; text-align: center; font-size: .82rem; color: var(--ink, #232b1e); }
+}
+@media (min-width: 761px) and (max-width: 1100px) { .mt-consulta { width: 86%; margin-left: 7%; } }
+@media (min-width: 761px) {
+  .mt-consulta .bar { padding: 10px 12px 10px 14px; }
+  .mt-consulta .bar .f { gap: 8px; padding: 4px 10px; }
+  .mt-consulta .bar svg { width: 20px; height: 20px; }
+  .mt-consulta .bar select, .mt-consulta .bar input { font-size: .9rem; letter-spacing: 0; }
+  .mt-consulta .bar label { letter-spacing: .12em; }
+  .mt-consulta .bar-act { gap: 8px; }
+  .mt-consulta .bar-act .btn { padding: 12px 16px; font-size: .74rem; }
+}
+
+/* Gonçalves, computador: cartão das seis dicas bege, da cor do fundo da página */
+@media (min-width: 801px) { .gv-mold .gv-quadro::before { display: none !important; } }
+
+/* Gonçalves, computador: papéis e boxes do mapa e do guia bege, da cor do fundo, e boxes um pouco menores */
+@media (min-width: 801px) {
+  .gv-mold .gv-bx { background: #EAE4CB; width: calc(304 * var(--k)); height: calc(317 * var(--k)); top: calc(1964 * var(--k)); }
+  .gv-mold .gv-bx::after { display: none; }
+  .gv-mold .gv-bx1 { left: calc(315 * var(--k)); }
+  .gv-mold .gv-bx2 { left: calc(821 * var(--k)); }
+}
+@media (min-width: 801px) { .gv-mold .gv-intro img.gv-jardim { opacity: .6; } }
+
+/* Lofts, computador: ilustração do loft um pouco mais alta, menos colada no jardim */
+@media (min-width: 761px) { html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-taipa-m { top: 44px !important; } }
+
+/* Lofts, computador: jardim da abertura um pouco mais transparente */
+@media (min-width: 761px) { html body:has(.lofts-pg) section.lofts-pg > .wrap > .lp-jardim::after { opacity: .8; } }
+
+/* texto só para Google e leitores de tela */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* o "Bem-estar a dois" da Matoterapia deixou de ser h1 (virou p): mesmas margens e alinhamento de antes */
+.mato-pg .k-metades p.eyebrow, .mt-mold .mt-t1 p.eyebrow { margin: 0; text-align: center; }
+.mt-mold .mt-t1 p.eyebrow { text-align: inherit; }

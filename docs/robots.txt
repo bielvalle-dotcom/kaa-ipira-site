@@ -1,5 +1,41 @@
+# Tudo liberado, inclusive os robôs de busca e de IA (a página de reserva fica fora do índice pela marcação noindex dela).
 User-agent: *
 Allow: /
-Disallow: /reservar.html
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 Sitemap: https://bielvalle-dotcom.github.io/kaa-ipira-site/sitemap.xml

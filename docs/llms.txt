@@ -1,19 +1,25 @@
 # Kaá Ipira Vila Spa
 
-> Mini vila spa na Serra da Mantiqueira, em Gonçalves (MG), Brasil, a 1.600 m de altitude e cercada por uma reserva florestal. São 3 lofts-spa para casal e a prática da Matoterapia.
+> Mini vila spa para casais na Serra da Mantiqueira, em Gonçalves (MG), Brasil, a 1.600 m de altitude e cercada por uma reserva florestal. São 3 lofts-spa para 2 hóspedes cada, com banheira Air Massage e ofurô privativo, e a prática da Matoterapia (o contato da pele com o mato).
 
 ## Fatos
-- Endereço: Estrada do Sertão do Cantagalo, KM 7, Gonçalves, MG.
-- Lofts-spa: Kaápim, Kaámomila e Kaápuchinha.
-- Cada loft tem banheira com 200 microfuros de air massagem, ofurô para escalda-pés e cosméticos vegetais.
+- Nome: do tupi, Kaá = mato e Aipira = pele. Grafia da marca: Kaá Ipira Vila Spa.
+- Endereço: Estrada do Sertão do Cantagalo, KM 7, Gonçalves, MG, Brasil.
+- Público: casais. Cada loft-spa acomoda 2 hóspedes.
+- Em cada loft: banheira com 200 microfuros de air massagem, ofurô para escalda-pés, cosméticos vegetais artesanais, lareira, cozinha equipada, Wi-Fi.
 - Área externa: ofurô terapêutico, sauna a vapor, piscina natural, lagos, riachos, bosques e trilhas.
-- Experiências disponíveis: massagem relaxante, bambuterapia, drenagem e esfoliação, celebrações especiais e cestas de café da manhã.
-- Nome: do tupi, Kaá = mato e Aipira = pele.
-- Contato: reservas@kaaipira.com.br
+- Experiências: massagem relaxante, bambuterapia, drenagem e esfoliação, celebrações especiais e cestas de café da manhã.
+- Reservas diretas: pela página de reserva do site ou por e-mail (reservas@kaaipira.com.br). Valores e disponibilidade são confirmados na reserva.
+
+## Os lofts-spa
+- [Kaápim](https://bielvalle-dotcom.github.io/kaa-ipira-site/loft-spa-kaapim.html): paredes de pedra e de terra (taipa de pilão), para 2 hóspedes.
+- [Kaámomila](https://bielvalle-dotcom.github.io/kaa-ipira-site/loft-spa-kaamomila.html): painel verde sálvia na cabeceira e forro de madeira, para 2 hóspedes.
+- [Kaápuchinha](https://bielvalle-dotcom.github.io/kaa-ipira-site/loft-spa-kaapuchinha.html): cama, bancada e poltronas num só ambiente, para 2 hóspedes.
 
 ## Páginas
-- [Início](https://bielvalle-dotcom.github.io/kaa-ipira-site/)
-- [Nossos Lofts-Spa](https://bielvalle-dotcom.github.io/kaa-ipira-site/lofts.html)
-- [Matoterapia](https://bielvalle-dotcom.github.io/kaa-ipira-site/matoterapia.html)
-- [Como chegar](https://bielvalle-dotcom.github.io/kaa-ipira-site/como-chegar.html)
-- [Perguntas frequentes](https://bielvalle-dotcom.github.io/kaa-ipira-site/perguntas-frequentes.html)
+- [Início](https://bielvalle-dotcom.github.io/kaa-ipira-site/): visão geral da vila spa.
+- [Nossos Lofts-Spa](https://bielvalle-dotcom.github.io/kaa-ipira-site/lofts.html): os três lofts lado a lado.
+- [Matoterapia](https://bielvalle-dotcom.github.io/kaa-ipira-site/matoterapia.html): banho de bosque, banhos aromáticos e cosméticos vegetais.
+- [Gonçalves - MG](https://bielvalle-dotcom.github.io/kaa-ipira-site/como-chegar.html): o que fazer na Serra da Mantiqueira (vinhos, arte, gastronomia, cachoeiras, trilhas), com mapa.
+- [Perguntas frequentes](https://bielvalle-dotcom.github.io/kaa-ipira-site/perguntas-frequentes.html): respostas curtas sobre localização, lofts, Matoterapia e reservas.
+- [Reservar](https://bielvalle-dotcom.github.io/kaa-ipira-site/reservar.html): formulário de reserva e pagamento do sinal.

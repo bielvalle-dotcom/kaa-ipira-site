@@ -6,11 +6,10 @@
 <script src="assets/tablet.js?v=2"></script>
 <meta name="robots" content="noindex">
 <title>Finalizar reserva · Kaá Ipira Vila Spa</title>
-<link rel="icon" href="assets/logo-verde.png">
-<link rel="stylesheet" href="assets/menu.css?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courgette&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Sacramento&display=swap">
+<link rel="icon" href="assets/logo-verde.webp">
+<link rel="stylesheet" href="assets/menu.css?v=3">
+<link rel="preload" href="assets/fonts/playfair-display-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css?v=1">
 <style>
 :root { --paper:#FBF8EE; --paper-2:#F4EFDF; --label:#FDFBF4; --ink:#232B1E; --muted:#566049; --moss:#2E7637; --olive:#6A7444; --line:rgba(35,43,30,.14); --bad:#8A3B2C; --green:#8FB08A; --rose:#D6A9AC;
   --script:"Courgette","Segoe Script",cursive; --serif:"Playfair Display","Didot",Georgia,serif; }
@@ -120,14 +119,13 @@ h1, h2, h3, .card h2, .sum-in h3 { font-size: var(--tt); }
 @media (max-width: 700px) { :root { --tt: calc(3.3vw + 3px); } }
 </style>
 <style>
-/* mesmo fundo manchado dos Lofts-spa, no computador e no celular */
-html body { background-color: #f3f0e0; background-image: linear-gradient(#f3f0e0 0, rgba(243,240,224,0) 220px, rgba(243,240,224,0) calc(100% - 220px), #f3f0e0 100%), url("assets/lofts-fundo-d.webp?v=2"); background-size: 100% calc(100vw * 1.7469); background-position: center top; background-repeat: repeat-y; }
-@media (max-width: 760px) { html body { background-size: 220vw calc(220vw * 1.7469); } }
+/* fundo bege liso, o mesmo das outras páginas */
+html, html body { background: #EAE4CB !important; }
 </style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <div class="nav-left"><!--MENU--><details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></summary><div class="menu-panel" role="navigation" aria-label="Menu principal"><a href="index.html">Início</a><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a class="cta" href="reservar.html">Reserve Já</a></div></details><!--/MENU--><a class="logo" href="index.html" aria-label="Kaá Ipira Vila Spa, início"><img src="assets/logo-verde.png" alt="Kaá Ipira"><span class="vila-h">Vila Spa</span></a></div>
+  <div class="nav-left"><!--MENU--><details class="menu"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="lbl">Menu</span></summary><div class="menu-panel" role="navigation" aria-label="Menu principal"><a href="index.html">Início</a><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a class="cta" href="reservar.html">Reserve Já</a></div></details><!--/MENU--><a class="logo" href="index.html" aria-label="Kaá Ipira Vila Spa, início"><img width="1000" height="334" src="assets/logo-verde.webp" alt="Kaá Ipira"><span class="vila-h">Vila Spa</span></a></div>
   <!--LINKS--><div class="hlinks" role="navigation" aria-label="Páginas"><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a></div><!--/LINKS-->
   <div class="nav-right"><a class="back" href="index.html">&larr; Voltar ao site</a></div>
 </div></header>
@@ -202,7 +200,7 @@ html body { background-color: #f3f0e0; background-image: linear-gradient(#f3f0e0
     <aside aria-label="Resumo da reserva">
       <div class="card">
         <div class="sum-top ph" id="s-top">
-          <img class="sum-img" id="s-img" src="assets/logo-verde.png" alt="Kaá Ipira">
+          <img width="1000" height="334" class="sum-img" id="s-img" src="assets/logo-verde.webp" alt="Kaá Ipira">
           <span class="sum-vila" id="s-vila">Vila Spa</span>
         </div>
         <div class="sum-in">
@@ -229,7 +227,7 @@ html body { background-color: #f3f0e0; background-image: linear-gradient(#f3f0e0
     </aside>
   </div>
 </main>
-<footer>Kaá Ipira Vila Spa · Gonçalves, Minas Gerais</footer>
+<!--RODAPE--><footer><div class="wrap"><span class="rodape-logo"><img src="assets/logo-branca.webp" alt="Kaá Ipira" width="340" height="114"><span class="vila-f">Vila Spa</span></span><p class="tag">Onde o amor encontra o tempo do mato</p><nav class="rodape-nav" aria-label="Rodapé"><a href="index.html">Início</a><a href="lofts.html">Os Lofts-Spa</a><a href="matoterapia.html">Matoterapia</a><a href="como-chegar.html">Gonçalves - MG</a><a href="perguntas-frequentes.html">Perguntas frequentes</a><a href="lofts.html#calendario">Reservar</a></nav><small class="rodape-leg"><span>Kaá Ipira Matoterapia LTDA.</span><span>Estrada do Sertão do Cantagalo, KM 7. Gonçalves – MG</span><span>CNPJ: (a informar)</span><span>E-mail: <a href="mailto:reservas@kaaipira.com.br">reservas@kaaipira.com.br</a></span></small></div></footer><!--/RODAPE-->
 
 <script src="assets/disp.js?v=4"></script>
 <script src="assets/menu.js?v=2" defer></script>
@@ -274,7 +272,7 @@ html body { background-color: #f3f0e0; background-image: linear-gradient(#f3f0e0
     var k = $("r-loft").value, A = $("r-in").value, B = $("r-out").value, G = +$("r-g").value, st = $("r-st");
     state.ok = false;
     ["s-dv", "s-lv", "s-tv", "s-nv", "s-sv"].forEach(function (i) { $(i).textContent = "—"; }); $("p-amt").textContent = "—"; $("c-amt").textContent = "—"; $("s-dl").textContent = "Diárias";
-    if (!k) { $("s-nome").textContent = "Escolha o loft"; $("s-top").className = "sum-top ph"; $("s-img").src = "assets/logo-verde.png"; $("s-img").alt = "Kaá Ipira"; st.className = "st info"; st.textContent = "Escolha o loft e as datas."; return; }
+    if (!k) { $("s-nome").textContent = "Escolha o loft"; $("s-top").className = "sum-top ph"; $("s-img").src = "assets/logo-verde.webp"; $("s-img").alt = "Kaá Ipira"; st.className = "st info"; st.textContent = "Escolha o loft e as datas."; return; }
     var L = K.LOFTS[k], r = K.check(k, A, B);
     $("s-nome").textContent = L.nome; $("s-top").className = "sum-top"; $("s-img").src = "assets/" + L.fotos[0][0]; $("s-img").alt = L.fotos[0][1];
     if (r.erro) { st.className = "st no"; st.textContent = r.erro; return; }
