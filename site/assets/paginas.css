@@ -2604,3 +2604,154 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
   html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { margin-bottom: -108px !important; }
   html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 45%; }
 }
+
+/* Lofts no celular: topo montado como no design ajustado no Canva (página 1, 390 x 640) */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) { background-position: -274px 51.6px !important; background-size: 800px auto !important; }
+  html body:has(.lofts-pg) section.lofts-pg { overflow-x: clip; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap { padding-top: 640px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { position: absolute !important; top: 77px; left: 225px; width: 176px; margin: 0 !important; z-index: 5 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 176px !important; margin: 0 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { position: absolute !important; left: 22px; top: 200px !important; width: 346px; height: 401px; margin: 0 !important; padding: 0 !important; z-index: 2 !important; box-sizing: border-box; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto::before { inset: 0 !important; transform: none !important; background-size: 100% 100% !important; filter: none; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-box-tit, html body:has(.lofts-pg) section.lofts-pg .lp-texto .lp-parte1 { position: static !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit { position: absolute !important; left: 32px; top: 21px; width: 171px !important; margin: 0 !important; font-size: 20px; line-height: 1.3; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto p.lp-m-txt { position: absolute !important; left: 32px; top: 87px; width: 276px; margin: 0 !important; font-size: 14.5px; line-height: 1.85; text-align: justify; text-align-last: auto; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { position: absolute !important; left: 8px; top: 330px; width: 330px; margin: 0 !important; font-size: 18.667px; line-height: 1.4; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto p.lp-m-txt { font-size: 13.5px; line-height: 1.8; hyphens: manual; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { top: 324px; }
+}
+/* Lofts no celular: elementos ancorados no centro (valem para qualquer largura) e montanhas mais à direita, passando atrás da casa */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) { background-position: calc(50vw - 379px) 51.6px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { left: calc(50% + 30px) !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { left: calc(50% - 173px) !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { top: 295px; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { height: 372px; }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap { padding-top: 611px !important; }
+}
+/* box com a mesma largura dos cards (8% de cada lado) */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { left: 8% !important; width: 84% !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit { left: 22px; width: 62% !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto p.lp-m-txt { left: 22px; width: calc(100% - 44px); }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { left: 0; width: 100%; }
+}
+/* box com altura que acompanha o texto (qualquer largura) */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { height: auto !important; padding: 21px 22px 26px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit, html body:has(.lofts-pg) section.lofts-pg .lp-texto p.lp-m-txt, html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { position: static !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit { width: 62% !important; margin: 0 0 14px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto p.lp-m-txt { width: auto !important; margin: 0 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { width: auto !important; margin: 14px 0 0 !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg > .wrap { padding-top: 200px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { position: relative !important; left: auto !important; top: 0 !important; width: auto !important; margin: 0 8% 39px !important; }
+}
+/* casa encostada na direita da tela, título maior */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { left: auto !important; right: -15px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit { font-size: 23px; width: 72% !important; line-height: 1.28; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { right: 4px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h1.lp-m-tit { font-size: 23px !important; width: 72% !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m { width: 190px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-hero-m .hm-casa { width: 190px !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { font-size: min(21.5px, 5.1vw) !important; white-space: nowrap; }
+}
+
+/* TESTE: h2 "Há lugares…" fora do box, abaixo, em branco sobre o fundo azulado */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { padding-bottom: 22px !important; margin-bottom: 104px !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { position: absolute !important; top: calc(100% + 20px); left: 0; right: 0; width: auto !important; margin: 0 !important; color: #fff !important; text-shadow: 0 1px 8px rgba(50,62,40,.55); }
+}
+
+/* h2 fora do box: cor e fonte do texto "Três Lofts-spa…" e raminho embaixo */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { color: #6b7560 !important; text-shadow: none !important; font-family: "Playfair Display", Georgia, serif !important; font-size: min(20px, 4.7vw) !important; line-height: 1.55 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 .vine { display: block !important; width: 120px; height: 14px; margin: 10px auto 0; color: #6b7560; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-bottom: 140px !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { --hf: min(20px, 4.7vw); margin-bottom: calc(26px + 3.1 * var(--hf)) !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { top: calc(100% + 14px) !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { --hf: 17px; margin-bottom: calc(26px + 3.4 * var(--hf)) !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 { font-size: 17px !important; line-height: 1.7 !important; }
+}
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto h2.lp-m-h2 .vine.vine-up { display: block !important; width: 120px; height: 14px; margin: 0 auto 8px; color: #6b7560; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-texto { margin-bottom: calc(50px + 3.4 * var(--hf)) !important; }
+}
+
+.lp-pergunta .lp-vine-m3 { display: none; }
+/* Lofts no celular: raminho também embaixo da frase "Três Lofts-spa…" (mesma distância do de cima) */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-pergunta .lp-corpo { margin-bottom: 0 !important; }
+  html body:has(.lofts-pg) section.lofts-pg .lp-pergunta svg.lp-vine-m3 { display: block !important; order: 10; width: 100px; height: 13px; margin: 16px auto 22px; color: var(--olive); opacity: 1; }
+}
+
+/* Lofts no celular: aviso sob o formulário maior e em até 2 linhas */
+@media (max-width: 760px) {
+  html body:has(.lofts-pg) section.lofts-pg #calendario > .wrap > p { white-space: normal !important; text-wrap: balance; font-size: 15px !important; line-height: 1.5 !important; }
+}
+
+/* Formulário de consulta no celular: campos bege (cor do botão Consultar) dentro da moldura clara, como na página de reserva */
+@media (max-width: 760px) {
+  html body form.bar .f, html body .consulta form .f { background: #F4EFDF !important; border: 1px solid rgba(106,116,68,.22) !important; border-radius: 12px !important; }
+}
+
+/* Formulário de consulta no celular: moldura bege e campos claros, como o formulário de contato */
+@media (max-width: 760px) {
+  html body form.bar, html body .consulta form { background: #F7F1DE !important; }
+  html body form.bar .f, html body .consulta form .f { background: #FBF8EE !important; border: 1px solid rgba(106,116,68,.25) !important; border-radius: 12px !important; }
+}
+@media (max-width: 760px) {
+  html body form.bar button[type="submit"], html body .consulta form button[type="submit"] { background: #FBF8EE !important; }
+}
+
+/* Carrossel das fotos da Matoterapia: capa (ilustração) à frente, fotos espiando ao lado */
+.mato-pg .ph.car { filter: none; }
+.mato-pg .car-track { display: flex; gap: 12px; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 0 14%; scroll-padding: 0 14%; align-items: center; }
+.mato-pg .car-track::-webkit-scrollbar { display: none; }
+.mato-pg .car-s { flex: 0 0 84%; height: 100%; scroll-snap-align: center; position: relative; transform: scale(.9); opacity: .95; z-index: 1; transition: transform .45s ease, opacity .45s ease; filter: drop-shadow(0 10px 16px rgba(50,60,35,.22)); }
+.mato-pg .car-s.on { transform: scale(1); opacity: 1; z-index: 2; }
+.mato-pg .car-s img { width: 100%; height: 100%; object-fit: cover; clip-path: var(--wob-a); }
+.mato-pg .car-capa { background: #F3EEDC; clip-path: var(--wob-a); }
+.mato-pg .car-capa img { object-fit: contain; clip-path: none; padding: 6%; }
+
+.mato-pg .car-s + .car-s { margin-left: -22%; }
+.mato-pg .car-s:first-child { margin-left: 0; }
+
+/* Matoterapia (celular): título dentro do card da aquarela; texto explicativo sem moldura, fora do carrossel */
+.mato-pg .car-capa { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px 10px 16px; }
+.mato-pg .car-capa img { flex: 1 1 0; min-height: 0; width: 100%; padding: 0; }
+.mato-pg .car-capa h3 { flex: none; margin: 8px 0 0; font-size: 1.1rem; line-height: 1.25; text-align: center; color: #6a7444; font-weight: 400; }
+@media (max-width: 760px) {
+  .mato-pg .k-rito .k-card { margin: 18px 6px 0 !important; padding: 0 !important; background: transparent !important; box-shadow: none !important; border: 0 !important; border-radius: 0 !important; text-align: center; }
+  .mato-pg .k-rito .k-card::before, .mato-pg .k-rito .k-card::after { display: none !important; }
+}
+
+/* Matoterapia (celular): sem o bloco "Onde o amor encontra o tempo do mato" e a foto da piscina */
+.mato-pg .k-fecho .k-duas { display: none !important; }
+
+/* Matoterapia (celular): sem a seção final das camomilas/mulher sentada; casal pequeno no canto com o texto ao redor */
+.mato-pg .k-fecho { display: none !important; }
+@media (max-width: 760px) {
+  .mato-pg .k-casalfim .k-metades { display: block !important; overflow: hidden; }
+  .mato-pg .k-casalfim .k-casal { float: right; width: 38% !important; max-width: 150px !important; margin: 4px 0 6px 14px !important; min-height: 0; }
+  .mato-pg .k-casalfim .k-txt { display: contents !important; }
+  .mato-pg .k-casalfim .k-txt h2 { margin: 0 0 10px !important; text-align: left; text-wrap: pretty; }
+  .mato-pg .k-casalfim .k-txt p { max-width: none; text-align: left; font-size: .95rem; line-height: 1.7; }
+}

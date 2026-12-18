@@ -46,6 +46,11 @@ img { max-width: 100%; height: auto; display: block; } p { margin: 0; } a { colo
 h1 { margin: 0; font-family: var(--script); font-weight: 400; color: var(--olive); font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.15; }
 .lede { max-width: 56ch; }
 .lede.ficha { margin-top: 10px; font-weight: 600; color: var(--olive, #6b7a45); }
+.l-aq { margin: 6px auto 8px; width: 100%; max-width: 760px; } .l-aq img { width: 100%; height: auto; mix-blend-mode: multiply; }
+.gal figure::after { display: none !important; }
+.head #l-texto { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.head .lede.ficha { position: relative; isolation: isolate; max-width: 520px; width: 100%; margin: 4px auto 18px; padding: 38px 34px 40px; font-size: 1.05rem; line-height: 1.8; }
+.head .lede.ficha::before { content: ""; position: absolute; z-index: -1; inset: 0; background: url(assets/gv-papel-bege.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 8px 14px rgba(60,70,35,.16)); }
 .gal { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 8px; }
 .gal figure { margin: 0; filter: drop-shadow(0 12px 18px rgba(50,60,35,.2)); position: relative; }
 .gal figure:first-child { grid-column: 1 / -1; }
@@ -166,6 +171,7 @@ html body .others a[aria-current] { background: #8FB08A; border-color: #8FB08A; 
     <div class="head">
       <span class="eyebrow" id="l-nome">Loft-Spa Kaápuchinha</span>
       <h1 id="l-titulo">Kaápuchinha</h1>
+      <figure class="l-aq"><img src="assets/aq-loft-kaapuchinha.webp" alt="Aquarela do Loft-Spa Kaápuchinha" width="1100" height="877" loading="eager"></figure>
       <p class="lede" id="l-texto">Cama, bancada e poltronas num só ambiente, com tapete de crochê e janelas para o verde. Pensado para ficar à vontade, a dois.</p>
       <p class="lede ficha" id="l-ficha"></p>
     </div>

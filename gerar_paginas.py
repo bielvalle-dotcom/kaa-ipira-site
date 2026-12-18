@@ -265,7 +265,9 @@ def gerar():
         t = t.replace("<title>Loft-spa · Kaá Ipira Vila Spa</title>", "<title>%s</title>\n%s" % (a(titulo), head_seo(k, L, amen)))
         t = t.replace("<body{{BODYATTR}}>", '<body data-loft="%s">' % k)
         t = t.replace('<span class="eyebrow" id="l-nome"></span>', '<span class="eyebrow" id="l-nome">%s</span>' % a(L["nome"]))
-        t = t.replace('<h1 id="l-titulo"></h1>', '<h1 id="l-titulo">%s</h1>' % a(L["nome"].replace("Loft-Spa ", "")))
+        aq = "aq-loft-%s.webp" % L["slug"].replace("loft-spa-", "")
+        fig = ('\n      <figure class="l-aq"><img src="assets/%s" alt="Aquarela do %s" width="1100" height="877" loading="eager"></figure>' % (aq, a(L["nome"]))) if os.path.exists(os.path.join(SITE, "assets", aq)) else ""
+        t = t.replace('<h1 id="l-titulo"></h1>', '<h1 id="l-titulo">%s</h1>%s' % (a(L["nome"].replace("Loft-Spa ", "")), fig))
         t = t.replace('<p class="lede" id="l-texto"></p>', '<p class="lede" id="l-texto">%s</p>' % a(L["texto"]))
         gal = "".join('<figure><img src="assets/%s" alt="%s" loading="lazy"></figure>' % (f, a(alt)) for f, alt in L["fotos"])
         t = t.replace('<div class="gal" id="l-gal"></div>', '<div class="gal" id="l-gal">%s</div>' % gal)
