@@ -2478,3 +2478,8 @@ html body:has(main .faq) main .eyebrow, html body:has(main .faq) .eyebrow.eyebro
 /* o "Bem-estar a dois" da Matoterapia deixou de ser h1 (virou p): mesmas margens e alinhamento de antes */
 .mato-pg .k-metades p.eyebrow, .mt-mold .mt-t1 p.eyebrow { margin: 0; text-align: center; }
 .mt-mold .mt-t1 p.eyebrow { text-align: inherit; }
+/* Lofts, tablet em pé (de 761px a 1060px): a frase de baixo desce, sai de cima das flores e os cards descem junto (sem efeito de 1060px para cima) */
+@media (min-width: 761px) and (max-width: 1060px) {
+  html body:has(.lofts-pg) section.lofts-pg .lp-tit p.lp-resto { top: calc(42px + (1060px - 100vw) * .16); }
+  html body:has(.lofts-pg) section.lofts-pg > .wrap > .cards-area { margin-top: calc(64px + (1060px - 100vw) * .24) !important; }
+}
