@@ -47,7 +47,7 @@
   .mato-pg .md-galeria-pontos button::before{content:"";width:7px;height:7px;border-radius:50%;border:1px solid #84905f;background:transparent;box-sizing:border-box}
   .mato-pg .md-galeria-pontos button[aria-current="true"]::before{background:#6a7444;border-color:#6a7444}
   .mato-pg .md-mobile-nav:focus-visible,.mato-pg .md-galeria-pontos button:focus-visible,.mato-pg .md-mobile-track:focus-visible{outline:2px solid #6a7444;outline-offset:2px}
-  .mato-pg .md-row > .md-bloco h3{margin:0 auto 10px;max-width:270px;font:400 1.67rem/1.2 var(--script);color:#6a7444;text-wrap:balance}
+  .mato-pg .md-row > .md-bloco h3{margin:0 auto 12px;max-width:100%;font:400 calc((100vw - 40px) / 16.7)/1.3 var(--script);color:#6a7444;text-wrap:balance}
   .mato-pg .md-row > .md-bloco p{margin:0 auto;max-width:275px;font:400 .95rem/1.62 var(--serif);color:#414a31;text-align:center}
   .mato-pg .md-row:not(:last-child)::after{margin-top:7px}
 }
@@ -179,7 +179,7 @@ slides.forEach(function(im,i){var b=document.createElement('button');b.type='but
 prev.onclick=function(){vaiMobile(atual-1)};next.onclick=function(){vaiMobile(atual+1)};
 mt.addEventListener('scroll',function(){requestAnimationFrame(function(){if(!mt.clientWidth)return;var melhor=0,dist=Infinity;slides.forEach(function(im,i){var d=Math.abs(mt.scrollLeft-alvo(i));if(d<dist){dist=d;melhor=i}});marca(melhor)})},{passive:true});
 mt.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();vaiMobile(atual+(e.key==='ArrowRight'?1:-1))}});
-visual.append(mt,prev,next);indica.append(dica,pontos);bloco.append(visual,indica,titulo.cloneNode(true),r.querySelector('.k-card p').cloneNode(true));marca(0);
+visual.append(mt,prev,next);indica.append(dica,pontos);bloco.append(titulo.cloneNode(true),visual,indica,r.querySelector('.k-card p').cloneNode(true));marca(0);
 row.insertBefore(bloco,row.querySelector('.md-car'));
 t.setAttribute('aria-label','Fotos: '+titulo.textContent);
 function vai(d){var passo=t.lastElementChild.offsetWidth+16,fim=t.scrollWidth-t.clientWidth,x=t.scrollLeft+d*passo;if(d>0&&t.scrollLeft>=fim-4)x=0;else if(d<0&&t.scrollLeft<=4)x=fim;t.scrollTo({left:x,behavior:'smooth'})}
