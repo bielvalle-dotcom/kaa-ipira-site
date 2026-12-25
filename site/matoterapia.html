@@ -23,6 +23,27 @@
 <link rel="stylesheet" href="assets/fonts.css?v=1">
 <link rel="stylesheet" href="assets/paginas.min.css?v=6d4c2cab">
 <link rel="stylesheet" href="assets/menu.css?v=3">
+<style id="matoterapia-ritos-mobile">
+/* A composição desktop permanece intacta. */
+.mato-pg .md-row > .md-bloco,.mato-pg .md-car > .md-galeria-label{display:none}
+@media (max-width:760px){
+  .mato-pg .md-linhas{gap:28px;padding-left:25px;padding-right:25px}
+  .mato-pg .md-row{width:100%;align-items:stretch;gap:14px}
+  .mato-pg .md-row > .md-bloco{display:block;position:relative;isolation:isolate;width:100%;box-sizing:border-box;padding:24px 19px 25px;text-align:center}
+  .mato-pg .md-row > .md-bloco img{display:block;width:100%;max-width:278px;height:auto;max-height:310px;object-fit:contain;margin:0 auto 15px;clip-path:var(--wob-a)}
+  .mato-pg .md-row > .md-bloco h3{margin:0 auto 12px;max-width:270px;font:400 1.75rem/1.21 var(--script);color:#6a7444;text-wrap:balance}
+  .mato-pg .md-row > .md-bloco p{margin:0 auto;max-width:270px;font:400 .96rem/1.65 var(--serif);color:#414a31;text-align:center}
+  .mato-pg .md-car{width:100%;--md-galeria-altura:clamp(126px,40vw,180px)}
+  .mato-pg .md-car > .md-galeria-label{display:block;margin:0 0 9px;text-align:center;font:italic 400 .86rem/1.4 var(--serif);color:#5d6640}
+  .mato-pg .md-track{height:var(--md-galeria-altura);gap:10px;align-items:center;scroll-snap-type:x mandatory}
+  .mato-pg .md-track > img{flex:0 0 75%;width:75%;height:100% !important;object-fit:cover;contain:none;align-self:stretch;scroll-snap-align:start;clip-path:var(--wob-a)}
+  .mato-pg .md-track > img:last-child{scroll-snap-align:end}
+  .mato-pg .md-seta{top:calc(1.2rem + 9px + var(--md-galeria-altura)/2 - 22px);width:44px;height:44px;font-size:23px;line-height:1;display:grid;place-items:center;cursor:pointer}
+  .mato-pg .md-seta.ant{left:5px}.mato-pg .md-seta.prox{right:5px}
+  .mato-pg .md-seta:focus-visible,.mato-pg .md-track:focus-visible{outline:2px solid #6a7444;outline-offset:2px}
+  .mato-pg .md-row:not(:last-child)::after{margin-top:8px}
+}
+</style>
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -133,8 +154,11 @@ document.querySelectorAll('.k-rito').forEach(function(r){var capa=r.querySelecto
 row.innerHTML='<div class="md-aq"><div class="md-capa"></div></div><div class="md-car"><div class="md-track" tabindex="0"></div><button type="button" class="md-seta ant" aria-label="Foto anterior">&#8249;</button><button type="button" class="md-seta prox" aria-label="Próxima foto">&#8250;</button></div>';
 row.querySelector('.md-capa').innerHTML=capa.innerHTML;row.querySelector('.md-car').appendChild(r.querySelector('.k-card p').cloneNode(true));
 var t=row.querySelector('.md-track');r.querySelectorAll('.car-s:not(.car-capa) img').forEach(function(i){t.appendChild(i.cloneNode(true))});
-/* celular: primeiro item do carrossel é um bloco de papel com título, aquarela e texto; depois vêm as fotos */
-var bloco=document.createElement('div');bloco.className='md-bloco';bloco.append(capa.querySelector('img').cloneNode(true),capa.querySelector('h3').cloneNode(true),r.querySelector('.k-card p').cloneNode(true));t.prepend(bloco);
+/* celular: aquarela, título e texto fixos no papel; apenas as fotos rolam horizontalmente */
+var bloco=document.createElement('div');bloco.className='md-bloco';bloco.append(capa.querySelector('img').cloneNode(true),capa.querySelector('h3').cloneNode(true),r.querySelector('.k-card p').cloneNode(true));
+row.insertBefore(bloco,row.querySelector('.md-car'));
+var legenda=document.createElement('p');legenda.className='md-galeria-label';legenda.textContent='O ritual em imagens';row.querySelector('.md-car').insertBefore(legenda,t);
+t.setAttribute('aria-label','Fotos: '+capa.querySelector('h3').textContent);
 function vai(d){var passo=t.lastElementChild.offsetWidth+16,fim=t.scrollWidth-t.clientWidth,x=t.scrollLeft+d*passo;if(d>0&&t.scrollLeft>=fim-4)x=0;else if(d<0&&t.scrollLeft<=4)x=fim;t.scrollTo({left:x,behavior:'smooth'})}
 row.querySelector('.ant').onclick=function(){vai(-1)};row.querySelector('.prox').onclick=function(){vai(1)};box.appendChild(row)});
 var fim=document.createElement('div');fim.className='md-fim';fim.setAttribute('aria-hidden','true');
