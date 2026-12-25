@@ -24,24 +24,32 @@
 <link rel="stylesheet" href="assets/paginas.min.css?v=6d4c2cab">
 <link rel="stylesheet" href="assets/menu.css?v=3">
 <style id="matoterapia-ritos-mobile">
-/* A composição desktop permanece intacta. */
-.mato-pg .md-row > .md-bloco,.mato-pg .md-car > .md-galeria-label{display:none}
+/* Mobile: o papel e o texto são fixos; apenas a composição de imagens desliza. */
+.mato-pg .md-row > .md-bloco{display:none}
 @media (max-width:760px){
-  .mato-pg .md-linhas{gap:28px;padding-left:25px;padding-right:25px}
-  .mato-pg .md-row{width:100%;align-items:stretch;gap:14px}
-  .mato-pg .md-row > .md-bloco{display:block;position:relative;isolation:isolate;width:100%;box-sizing:border-box;padding:24px 19px 25px;text-align:center}
-  .mato-pg .md-row > .md-bloco img{display:block;width:100%;max-width:278px;height:auto;max-height:310px;object-fit:contain;margin:0 auto 15px;clip-path:var(--wob-a)}
-  .mato-pg .md-row > .md-bloco h3{margin:0 auto 12px;max-width:270px;font:400 1.75rem/1.21 var(--script);color:#6a7444;text-wrap:balance}
-  .mato-pg .md-row > .md-bloco p{margin:0 auto;max-width:270px;font:400 .96rem/1.65 var(--serif);color:#414a31;text-align:center}
-  .mato-pg .md-car{width:100%;--md-galeria-altura:clamp(126px,40vw,180px)}
-  .mato-pg .md-car > .md-galeria-label{display:block;margin:0 0 9px;text-align:center;font:italic 400 .86rem/1.4 var(--serif);color:#5d6640}
-  .mato-pg .md-track{height:var(--md-galeria-altura);gap:10px;align-items:center;scroll-snap-type:x mandatory}
-  .mato-pg .md-track > img{flex:0 0 75%;width:75%;height:100% !important;object-fit:cover;contain:none;align-self:stretch;scroll-snap-align:start;clip-path:var(--wob-a)}
-  .mato-pg .md-track > img:last-child{scroll-snap-align:end}
-  .mato-pg .md-seta{top:calc(1.2rem + 9px + var(--md-galeria-altura)/2 - 22px);width:44px;height:44px;font-size:23px;line-height:1;display:grid;place-items:center;cursor:pointer}
-  .mato-pg .md-seta.ant{left:5px}.mato-pg .md-seta.prox{right:5px}
-  .mato-pg .md-seta:focus-visible,.mato-pg .md-track:focus-visible{outline:2px solid #6a7444;outline-offset:2px}
-  .mato-pg .md-row:not(:last-child)::after{margin-top:8px}
+  .mato-pg .md-linhas{gap:24px;padding-left:25px;padding-right:25px}
+  .mato-pg .md-row{width:100%;align-items:stretch;gap:10px}
+  .mato-pg .md-row > .md-car{display:none}
+  .mato-pg .md-row > .md-bloco{display:block;position:relative;isolation:isolate;width:100%;box-sizing:border-box;padding:24px 17px 22px;text-align:center}
+  .mato-pg .md-visuais{position:relative;--md-altura:clamp(210px,65vw,276px);margin:0 0 10px}
+  .mato-pg .md-mobile-track{display:flex;width:100%;height:var(--md-altura);gap:9px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:center}
+  .mato-pg .md-mobile-track::-webkit-scrollbar{display:none}
+  .mato-pg .md-mobile-track > img{display:block;flex:0 0 85%;width:85%;height:100%;margin:0;object-fit:cover;clip-path:var(--wob-a);scroll-snap-align:start}
+  .mato-pg .md-mobile-track > img:first-child{object-fit:contain;object-position:center}
+  .mato-pg .md-mobile-track > img:last-child{scroll-snap-align:end}
+  .mato-pg .md-mobile-nav{position:absolute;top:calc(var(--md-altura)/2 - 22px);width:44px;height:44px;display:grid;place-items:center;background:rgba(251,248,238,.94);border:0;border-radius:50%;padding:0;color:#6a7444;font:400 24px/1 var(--serif);cursor:pointer;box-shadow:0 2px 8px #39462a33}
+  .mato-pg .md-mobile-nav.prev{left:3px}.mato-pg .md-mobile-nav.next{right:3px}
+  .mato-pg .md-mobile-nav:disabled{visibility:hidden}
+  .mato-pg .md-galeria-indica{display:flex;justify-content:center;align-items:center;gap:9px;margin:4px auto 8px;color:#5d6640}
+  .mato-pg .md-galeria-indica span{font:italic 400 .79rem/1.3 var(--serif)}
+  .mato-pg .md-galeria-pontos{display:flex;gap:0}
+  .mato-pg .md-galeria-pontos button{display:grid;place-items:center;width:25px;height:26px;border:0;background:none;padding:0;cursor:pointer}
+  .mato-pg .md-galeria-pontos button::before{content:"";width:7px;height:7px;border-radius:50%;border:1px solid #84905f;background:transparent;box-sizing:border-box}
+  .mato-pg .md-galeria-pontos button[aria-current="true"]::before{background:#6a7444;border-color:#6a7444}
+  .mato-pg .md-mobile-nav:focus-visible,.mato-pg .md-galeria-pontos button:focus-visible,.mato-pg .md-mobile-track:focus-visible{outline:2px solid #6a7444;outline-offset:2px}
+  .mato-pg .md-row > .md-bloco h3{margin:0 auto 10px;max-width:270px;font:400 1.67rem/1.2 var(--script);color:#6a7444;text-wrap:balance}
+  .mato-pg .md-row > .md-bloco p{margin:0 auto;max-width:275px;font:400 .95rem/1.62 var(--serif);color:#414a31;text-align:center}
+  .mato-pg .md-row:not(:last-child)::after{margin-top:7px}
 }
 </style>
 </head>
@@ -154,11 +162,26 @@ document.querySelectorAll('.k-rito').forEach(function(r){var capa=r.querySelecto
 row.innerHTML='<div class="md-aq"><div class="md-capa"></div></div><div class="md-car"><div class="md-track" tabindex="0"></div><button type="button" class="md-seta ant" aria-label="Foto anterior">&#8249;</button><button type="button" class="md-seta prox" aria-label="Próxima foto">&#8250;</button></div>';
 row.querySelector('.md-capa').innerHTML=capa.innerHTML;row.querySelector('.md-car').appendChild(r.querySelector('.k-card p').cloneNode(true));
 var t=row.querySelector('.md-track');r.querySelectorAll('.car-s:not(.car-capa) img').forEach(function(i){t.appendChild(i.cloneNode(true))});
-/* celular: aquarela, título e texto fixos no papel; apenas as fotos rolam horizontalmente */
-var bloco=document.createElement('div');bloco.className='md-bloco';bloco.append(capa.querySelector('img').cloneNode(true),capa.querySelector('h3').cloneNode(true),r.querySelector('.k-card p').cloneNode(true));
+/* celular: aquarela como slide inicial; título e texto ficam no papel, fora da galeria. */
+var titulo=capa.querySelector('h3'),bloco=document.createElement('div');bloco.className='md-bloco';
+var visual=document.createElement('div');visual.className='md-visuais';
+var mt=document.createElement('div');mt.className='md-mobile-track';mt.tabIndex=0;mt.setAttribute('role','region');mt.setAttribute('aria-label','Imagens: '+titulo.textContent);
+mt.appendChild(capa.querySelector('img').cloneNode(true));
+r.querySelectorAll('.car-s:not(.car-capa) img').forEach(function(i){mt.appendChild(i.cloneNode(true))});
+var slides=Array.from(mt.children),prev=document.createElement('button'),next=document.createElement('button');
+prev.type=next.type='button';prev.className='md-mobile-nav prev';next.className='md-mobile-nav next';prev.textContent='‹';next.textContent='›';prev.setAttribute('aria-label','Imagem anterior');next.setAttribute('aria-label','Próxima imagem');prev.disabled=true;
+var indica=document.createElement('div');indica.className='md-galeria-indica';var dica=document.createElement('span');dica.textContent='Deslize para ver as fotos';var pontos=document.createElement('div');pontos.className='md-galeria-pontos';
+var atual=0,bs=[];
+function marca(i){atual=i;bs.forEach(function(b,j){b.setAttribute('aria-current',String(i===j))});prev.disabled=i===0;next.disabled=i===slides.length-1}
+function alvo(i){return Math.min(slides[i].offsetLeft-slides[0].offsetLeft,mt.scrollWidth-mt.clientWidth)}
+function vaiMobile(i){i=Math.max(0,Math.min(slides.length-1,i));mt.scrollTo({left:alvo(i),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});marca(i)}
+slides.forEach(function(im,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ver '+(i===0?'aquarela':'foto '+i)+' de '+titulo.textContent);b.onclick=function(){vaiMobile(i)};pontos.appendChild(b);bs.push(b)});
+prev.onclick=function(){vaiMobile(atual-1)};next.onclick=function(){vaiMobile(atual+1)};
+mt.addEventListener('scroll',function(){requestAnimationFrame(function(){if(!mt.clientWidth)return;var melhor=0,dist=Infinity;slides.forEach(function(im,i){var d=Math.abs(mt.scrollLeft-alvo(i));if(d<dist){dist=d;melhor=i}});marca(melhor)})},{passive:true});
+mt.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();vaiMobile(atual+(e.key==='ArrowRight'?1:-1))}});
+visual.append(mt,prev,next);indica.append(dica,pontos);bloco.append(visual,indica,titulo.cloneNode(true),r.querySelector('.k-card p').cloneNode(true));marca(0);
 row.insertBefore(bloco,row.querySelector('.md-car'));
-var legenda=document.createElement('p');legenda.className='md-galeria-label';legenda.textContent='O ritual em imagens';row.querySelector('.md-car').insertBefore(legenda,t);
-t.setAttribute('aria-label','Fotos: '+capa.querySelector('h3').textContent);
+t.setAttribute('aria-label','Fotos: '+titulo.textContent);
 function vai(d){var passo=t.lastElementChild.offsetWidth+16,fim=t.scrollWidth-t.clientWidth,x=t.scrollLeft+d*passo;if(d>0&&t.scrollLeft>=fim-4)x=0;else if(d<0&&t.scrollLeft<=4)x=fim;t.scrollTo({left:x,behavior:'smooth'})}
 row.querySelector('.ant').onclick=function(){vai(-1)};row.querySelector('.prox').onclick=function(){vai(1)};box.appendChild(row)});
 var fim=document.createElement('div');fim.className='md-fim';fim.setAttribute('aria-hidden','true');
